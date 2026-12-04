@@ -1,4 +1,4 @@
-# 依赖
+﻿# 依赖
 node_modules/
 
 # 构建产物
@@ -25,3 +25,5 @@ tools/crawl/work/cat-raw/
 # 食谱原始 JSON（可用 12-recipes.cjs 重新拉取）
 tools/crawl/work/raw/recipes/
 
+# wrangler 本地构建临时目录（每次 pages dev 都会重建）
+.wrangler/

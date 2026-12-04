@@ -1,4 +1,4 @@
-﻿# 部署说明（GitHub + Cloudflare Pages）
+# 部署说明（GitHub + Cloudflare Pages）
 
 ## 一、本地已验证的命令
 
@@ -63,6 +63,23 @@ git push -u origin main            # 只推 main
 | Functions handler（用真实 `Request` 直接调用，等价 CF 运行时） | `/api/cart` 200 骨架 · `/api/checkout` 200+JSON（urlencoded 与 JSON 两种编码、幂等、单号复用）· `/img` 代理 —— 共 54 项全过 |
 
 > ✅ 本地跑 `npx wrangler pages dev dist` 现在能正常构建 Functions（`✨ Compiled Worker successfully`）
+
+### ⚠️ 部署踩坑：Cloudflare 的「Retry（重试部署）」会重跑**同一个提交**
+
+如果你在某次构建失败后点 **Retry deployment**，Cloudflare 会**重跑那次失败的同一个 commit**，不会自动跳到最新。
+表现就是：你明明已经推了修复，构建日志里却还是
+
+```
+HEAD is now at <旧 SHA>            ← 看这行
+...
+PASS  Functions functions/img/[[...path]].js   ← 这行还是旧路径，说明跑的是旧代码
+✘ Invalid Pages function route parameter - "[[...path]]"
+```
+
+**正确做法**：确认日志首行 `HEAD is now at <最新 SHA>`，并确认体检输出里有
+`PASS  Functions functions/img-proxy/[[path]].js`。要跑最新代码，就**推一个新提交**（或在 Deployments 列表里
+选最新那条提交创建新部署），不要用旧失败构建上的 Retry。
+
 > —— 三个 function 都是**零 import 的纯 JS**（48/92 行），esbuild 打包不可能失败；handler 已由 `test-functions-smoke.mjs`
 > 用真实 `Request` 逐个调用验证。Cloudflare 线上构建不受影响；本地要看效果用 `node tools/preview.cjs 4180`。
 
