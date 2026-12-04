@@ -1,4 +1,4 @@
-# 部署说明（GitHub + Cloudflare Pages）
+﻿# 部署说明（GitHub + Cloudflare Pages）
 
 ## 一、本地已验证的命令
 
