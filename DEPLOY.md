@@ -47,7 +47,11 @@ git push -u origin main            # 只推 main
 | **环境变量** | `NODE_VERSION=22` |
 | 可选环境变量 | `VITE_FB_PIXEL_ID=<你的像素 ID>` |
 
-* `functions/` 会被自动识别为 Pages Functions：`/api/cart`、`/api/checkout`、`/img/*`。
+* `functions/` 会被自动识别为 Pages Functions：`/api/cart`、`/api/checkout`、`/img-proxy/*`。
+  ⚠️ 图片代理**必须挂在 `/img-proxy/*`**，不能挂 `/img/*`：Pages 里 Functions 优先于静态资源，
+  挂在 `/img/*` 会把 `dist/img/` 里 18560 张镜像图全部抢走（实测那些图会变成 403）。
+  另一个坑：Pages Functions **只接受字母/数字/下划线的路由参数名**，Next 风格的 `[[...path]].js` 会被直接拒（报 
+  `Parameters names must only contain alphanumeric and underscore characters`），catch-all 要用 `[[path]].js`。
   纯静态与 Functions 两种形态都兼容（`/api/cart` 在没有后端时也返回合法空骨架）。
 
 **部署路径已按 Cloudflare 的真实条件验证过**（在干净克隆里）：
@@ -58,7 +62,7 @@ git push -u origin main            # 只推 main
 | `CI=true NODE_VERSION=22 npm run build` | **25.6 秒** → dist 18,758 文件 / 887.7 MB，构建期体检 50/0 |
 | Functions handler（用真实 `Request` 直接调用，等价 CF 运行时） | `/api/cart` 200 骨架 · `/api/checkout` 200+JSON（urlencoded 与 JSON 两种编码、幂等、单号复用）· `/img` 代理 —— 共 54 项全过 |
 
-> ⚠️ **本地跑 `npx wrangler pages dev` 会报 `Failed to build Functions at ./functions`**：这是 wrangler 在 Windows 上的本地打包毛病，与代码无关
+> ✅ 本地跑 `npx wrangler pages dev dist` 现在能正常构建 Functions（`✨ Compiled Worker successfully`）
 > —— 三个 function 都是**零 import 的纯 JS**（48/92 行），esbuild 打包不可能失败；handler 已由 `test-functions-smoke.mjs`
 > 用真实 `Request` 逐个调用验证。Cloudflare 线上构建不受影响；本地要看效果用 `node tools/preview.cjs 4180`。
 

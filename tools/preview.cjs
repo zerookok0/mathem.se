@@ -1,4 +1,4 @@
-// 本地静态预览（模拟 Cloudflare Pages 的行为：静态资源 → Functions → SPA 回退）
+﻿// 本地静态预览（模拟 Cloudflare Pages 的行为：静态资源 → Functions → SPA 回退）
 // 用法: node tools/preview.cjs [port] [distDir]
 const http = require('http');
 const fs = require('fs');
@@ -28,7 +28,7 @@ function send(res, file) {
 const MODULES = {
   '/api/cart': path.join(ROOT, '..', 'functions', 'api', 'cart.js'),
   '/api/checkout': path.join(ROOT, '..', 'functions', 'api', 'checkout.js'),
-  '/img': path.join(ROOT, '..', 'functions', 'img', '[[...path]].js'),
+  '/img-proxy': path.join(ROOT, '..', 'functions', 'img-proxy', '[[path]].js'),
 };
 const loaded = new Map();
 

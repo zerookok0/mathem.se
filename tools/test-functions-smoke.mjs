@@ -1,4 +1,4 @@
-/**
+﻿/**
  * 云端 Functions 冒烟测试（本地直接跑 handler，模拟 Cloudflare Pages 的请求/响应）
  * 覆盖：/api/cart、/api/checkout、/img/<path>，以及 dist 产物里页面/数据的真实可访问性
  */
@@ -7,7 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { onRequestGet as cartGet } from '../functions/api/cart.js';
 import { onRequestPost as checkoutPost } from '../functions/api/checkout.js';
-import { onRequestGet as imgGet } from '../functions/img/[[...path]].js';
+import { onRequestGet as imgGet } from '../functions/img-proxy/[[path]].js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');

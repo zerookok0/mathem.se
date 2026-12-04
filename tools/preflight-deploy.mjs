@@ -1,4 +1,4 @@
-/**
+﻿/**
  * 部署前体检：把 Cloudflare Pages 的硬性限制与本站的关键交付物逐条检查。
  *   node tools/preflight-deploy.mjs [distDir]
  * 有 FAIL 时退出码 1。
@@ -105,7 +105,7 @@ check('CSP 无 nonce/hash（保 unsafe-inline 生效）', !/nonce-|sha256-/.test
 check('未发 X-Frame-Options', !/X-Frame-Options/i.test(hdr));
 
 /* ---------- 7. Functions ---------- */
-for (const f of ['functions/api/cart.js', 'functions/api/checkout.js', 'functions/img/[[...path]].js']) {
+for (const f of ['functions/api/cart.js', 'functions/api/checkout.js', 'functions/img-proxy/[[path]].js']) {
   check(`Functions ${f}`, fs.existsSync(path.join(ROOT, f)));
 }
 
