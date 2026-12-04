@@ -1,0 +1,76 @@
+{
+ "note": "原站首页真实模块（浏览器 DOM 精确抽取，2026-12-05）。hero=第 1 个 5/7 分栏；job=第 2 个；allt=4 张 hugeCard；redo/fler 见下。",
+ "hero": [
+  {
+   "headingTag": "h1",
+   "heading": "Ny deal varje dag fram till jul",
+   "texts": ["Klicka hem populära varor med upp till 80% rabatt och leverans direkt till dörren. Men skynda innan dagens lucka stängs eller varan säljer slut."],
+   "ctaText": "Fynda nu",
+   "ctaHref": "https://www.mathem.se/se/seasonal/julkalender",
+   "images": [
+    {"src": "https://cdn.sanity.io/images/1teetjp9/production/f468b54456ec1c38463a5556e86d0ad43f313ddf-500x300.png", "alt": "På bilden syns delar av en julkalender från Mathem. Den innehåller luckor med varor på upp till 80% rabatt.", "use": "sm"},
+    {"src": "https://cdn.sanity.io/images/1teetjp9/production/3d8fccefdf7c5e73576646f18f749e97caa40cfc-1243x844.png", "alt": "På bilden syns delar av en julkalender från Mathem. Den innehåller luckor med varor på upp till 80% rabatt.", "use": "lg"}
+   ]
+  }
+ ],
+ "job": {
+  "headingTag": "h1",
+  "heading": "Handla till jobbet. Få gratis leverans i tre månader.",
+  "texts": ["Nu bjuder vi på leveransen i tre månader när du blir kund och handlar minst varannan vecka."],
+  "ctaText": "Bli företagskund",
+  "ctaHref": "https://www.mathem.se/se/organization/signup/",
+  "images": [
+   {"src": "https://cdn.sanity.io/images/1teetjp9/production/cda8f719c918d36d1d21c76997210526d57fb016-1440x960.png", "alt": "På bilden syns en fruktlåda från Mathem, mot en ljus orange bakgrund", "use": "sm"},
+   {"src": "https://cdn.sanity.io/images/1teetjp9/production/cda8f719c918d36d1d21c76997210526d57fb016-1440x960.png", "alt": "På bilden syns en fruktlåda från Mathem, mot en ljus orange bakgrund", "use": "lg"}
+  ]
+ },
+ "allt": [
+  {
+   "title": "Julfeeling i butiken",
+   "text": "Skippa julrushen, köerna och bångstyriga kundvagnar. Slå dig ner och få julen till dörren istället.",
+   "image": {"src": "https://cdn.sanity.io/images/1teetjp9/production/feb309035d7dba114e17d0b258f3996c1d10b73b-1243x844.png", "alt": "På bilden syns massor av inslagna julklappar och Mathemlådor."},
+   "href": "/se/categories/1130/"
+  },
+  {
+   "title": "Vår delikatessdisk",
+   "text": "Duka upp för myskväll med extra god ost- och charkbricka. Klicka hem dina favoriter här.",
+   "image": {"src": "https://cdn.sanity.io/images/1teetjp9/production/cb50fadce3a429ae8cc6beb411d001ec0db97654-3416x2277.jpg", "alt": "På bilden syns en stor skärbräda full med charkprodukter, delikatesser och ostar."},
+   "href": "/se/categories/1231/"
+  },
+  {
+   "title": "Prismatch med garanti",
+   "text": "Här får du samma varor till samma lägsta pris som i matbutiken. Men utan att gå till matbutiken.",
+   "image": {"src": "https://cdn.sanity.io/images/1teetjp9/production/7d01e453a987f1c3c7e2afd0715df0cf86f16d09-900x690.png", "alt": "På bilden ser man en Mathemlåda mot en orange bakgrund."},
+   "href": "/se/categories/911/"
+  },
+  {
+   "title": "Frukt- & grönthtyllan",
+   "text": "Inte en klämd avokado så långt ögat kan nå. Vi kör hem den fräschaste frukten och grönsakerna.",
+   "image": {"src": "https://cdn.sanity.io/images/1teetjp9/production/0b337e9be989be20b14a1849135d7798d1108053-900x690.jpg", "alt": "På bilden syns olika sorters frukt och grönsaker, mot en greige bakgrund"},
+   "href": "/se/categories/1/"
+  }
+ ],
+ "redo": {
+  "heading": "Redo för ett nytt sätt att handla?",
+  "texts": ["Skapa konto och säg hejdå till din gamla matbutik nu. Vi kommer med allt du behöver."],
+  "ctas": [
+   {"text": "Bli kund nu", "href": "https://www.mathem.se/se/user/signup/"},
+   {"text": "Logga in", "href": "https://www.mathem.se/se/user/login/"}
+  ],
+  "images": [
+   {"src": "https://cdn.sanity.io/images/1teetjp9/production/a965e7e39789515ac58963a772d29041096ed2c1-2560x1440.png", "alt": ""}
+  ]
+ },
+ "fler": {
+  "heading": "Fler anledningar",
+  "items": [
+   {"title": "Garanterat fräscht", "text": "Vi garanterar alltid fräscha varor. De slipper dessutom ta omvägen genom butiken."},
+   {"title": "Panta hemifrån", "text": "Beställ en pantpåse, fyll den och lämna till vår chaufför och få pantpengarna på Mathemkontot."},
+   {"title": "Billig och bra mat i låda", "text": "Lådor skyddar dina varor och gör att vi kan leverera effektivare, och därför pressa priserna."},
+   {"title": "Schyssta leveranser", "text": "Boka en leverans som passar dig. Välj efter bästa tid, lägsta pris eller snällast mot klimatet."}
+  ],
+  "ctaText": "Vanliga frågor",
+  "ctaHref": "https://support.mathem.se/sv"
+ },
+ "fetchedAt": "2026-12-05T05:20:00+08:00"
+}

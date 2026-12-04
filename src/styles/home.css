@@ -1,0 +1,107 @@
+﻿/* 首页 —— 严格按原站 2026-12-05 真实 DOM / 计算样式还原
+   数值来源：原站渲染后实测（hero h1 41px/700、CTA 48px 高红橙 #FFA424、卡片边框 #C3BDB6 圆角 16、
+   商品行 406×110 图 89、Allt 卡 260×367 图 258×194、区块标题 36px/700） */
+
+/* ---------- hero / 求职 模块：12 栏里的 5 / 7 分栏 ---------- */
+.split { display: grid; grid-template-columns: 1fr; gap: 16px; }
+@media (min-width: 768px) {
+  .split { grid-template-columns: 5fr 7fr; align-items: center; }
+}
+.split__text { display: flex; flex-direction: column; gap: 16px; }
+.split__title { font-size: 28px; line-height: 1.3; font-weight: 700; margin: 0; color: var(--color-semantic-text-default); }
+@media (min-width: 768px) { .split__title { font-size: 34px; } }
+@media (min-width: 1280px) { .split__title { font-size: 41px; line-height: 53px; } }
+.split__lead { font-size: 18px; line-height: 1.55; margin: 0; color: var(--color-semantic-text-default); }
+@media (min-width: 1280px) { .split__lead { font-size: 20px; line-height: 30px; } }
+.split__cta { align-self: flex-start; padding: 11px 20px; font-size: 16px; line-height: 16px; }
+.split__img { border-radius: 16px; overflow: hidden; background: #fff; }
+.split__img img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+@media (min-width: 768px) { .split__img img { aspect-ratio: 4 / 3; } }
+/* 原站对同一模块准备了移动 16:9 与桌面 4:3 两张图 */
+.split__img--sm { display: block; }
+.split__img--lg { display: none; }
+@media (min-width: 768px) { .split__img--sm { display: none; } .split__img--lg { display: block; } }
+
+/* ---------- 区块标题（原站 title-l / 36px 700） ---------- */
+.sec-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 12px; }
+.sec-title { font-size: 22px; font-weight: 600; line-height: 1.4; margin: 0; color: var(--color-semantic-text-default); }
+.sec-title--lg { font-size: 28px; font-weight: 700; }
+@media (min-width: 1024px) { .sec-title--lg { font-size: 36px; line-height: 47px; } }
+.sec-link { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; padding: 3px 12px; min-height: 32px;
+  border-radius: 99px; color: var(--color-semantic-text-default); text-decoration: none; white-space: nowrap; }
+.sec-link:hover { background: var(--color-semantic-surface-subdued); }
+
+/* ---------- 商品行卡（406×110，图 89，边框 #C3BDB6 圆角 16） ---------- */
+.kcard { border: 1px solid #c3bdb6; border-radius: 16px; background: #fff; padding: 4px; }
+.prow { display: flex; gap: 8px; padding: 4px 8px 8px 4px; border-radius: 12px; position: relative; }
+.prow__media { position: relative; flex: 0 0 auto; width: 89px; }
+.prow__media img { width: 89px; height: 89px; border-radius: 12px; object-fit: contain; background: #fff; display: block; }
+.prow__ph { display: block; width: 89px; height: 89px; border-radius: 12px; background: var(--color-semantic-surface-subdued); }
+.prow__pill { position: absolute; top: 4px; left: 4px; z-index: 2;
+  background: var(--color-semantic-surface-sale); color: #fff;
+  font-size: 12px; line-height: 1.4; padding: 0 8px; border-radius: 99px; }
+.prow__classifiers { position: absolute; left: 0; bottom: 0; display: flex; gap: 4px; }
+.prow__cls { width: 12px; height: 12px; border-radius: 3px; background: rgba(72, 69, 65, .18); }
+.prow__body { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.prow__name { font-size: 14px; line-height: 19.6px; font-weight: 600; color: var(--color-semantic-text-default);
+  text-decoration: none; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.prow__sub { font-size: 14px; line-height: 19.6px; color: var(--color-semantic-text-subdued);
+  overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.prow__foot { display: flex; align-items: flex-end; justify-content: space-between; gap: 8px; margin-top: auto; }
+.prow__price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; min-width: 0; }
+.prow__now { font-size: 16px; line-height: 24px; font-weight: 600; color: var(--color-semantic-text-default); }
+.prow__now.is-sale { color: var(--color-semantic-text-sale); }
+.prow__was { font-size: 13px; color: var(--color-semantic-text-subdued); text-decoration: line-through; }
+.prow__unit { font-size: 12px; color: var(--color-semantic-text-subdued); width: 100%; }
+.prow__add { flex: 0 0 auto; width: 32px; height: 32px; min-width: 32px; min-height: 32px; border: 0; border-radius: 99px;
+  background: var(--color-semantic-surface-highlight); color: #17001e; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center; }
+.prow__add[disabled] { opacity: .45; cursor: default; }
+.prow__stepper { display: inline-flex; align-items: center; gap: 6px; flex: 0 0 auto; }
+.prow__stepper button { width: 32px; height: 32px; border: 1px solid var(--color-semantic-border-default); border-radius: 99px;
+  background: #fff; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+.prow__stepper span { min-width: 18px; text-align: center; font-weight: 600; font-size: 14px; }
+
+.prow-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+@media (min-width: 1024px) { .prow-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1280px) { .prow-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.prow-grid--2 { grid-template-columns: 1fr; }
+@media (min-width: 1024px) { .prow-grid--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* ---------- "Allt du kan behöva…" 卡片行（260×367，图 258×194） ---------- */
+.allt-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(258px, 1fr)); gap: 16px; margin: 16px 0; }
+@media (min-width: 1280px) { .allt-grid { grid-template-columns: repeat(4, 260px); justify-content: center; } }
+.allt-card { border: 1px solid #c3bdb6; border-radius: 16px; background: #fff; overflow: hidden;
+  display: flex; flex-direction: column; text-decoration: none; color: inherit; }
+.allt-card img { width: 100%; height: auto; aspect-ratio: 258 / 194; object-fit: cover; display: block; }
+.allt-card__body { display: flex; flex-direction: column; gap: 6px; padding: 12px 16px 16px; }
+.allt-card__title { font-size: 18px; line-height: 27px; font-weight: 600; margin: 0; }
+.allt-card__text { font-size: 14px; line-height: 1.5; color: var(--color-semantic-text-subdued); margin: 0; }
+
+/* ---------- "Redo för ett nytt sätt att handla?"：通栏背景图 ---------- */
+.redo { position: relative; margin: 32px 0 0; }
+.redo__bg { width: 100%; height: auto; aspect-ratio: 2560 / 1440; object-fit: cover; display: block; max-height: 642px; }
+.redo__inner { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 16px; text-align: center; padding: 24px; }
+.redo__title { font-size: 28px; font-weight: 700; margin: 0; color: #fff; text-shadow: 0 1px 12px rgba(0,0,0,.35); }
+@media (min-width: 1024px) { .redo__title { font-size: 36px; } }
+.redo__lead { font-size: 18px; margin: 0; color: #fff; max-width: 620px; text-shadow: 0 1px 12px rgba(0,0,0,.35); }
+.redo__ctas { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+
+/* ---------- "Fler anledningar" ---------- */
+.fler-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+@media (min-width: 768px) { .fler-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1280px) { .fler-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.fler-item { display: flex; flex-direction: column; gap: 8px; }
+.fler-item__icon { width: 40px; height: 40px; border-radius: 99px; background: var(--color-semantic-surface-brand-lavendel);
+  display: inline-flex; align-items: center; justify-content: center; }
+.fler-item__title { font-size: 18px; font-weight: 600; margin: 0; }
+.fler-item__text { font-size: 14px; line-height: 1.55; color: var(--color-semantic-text-subdued); margin: 0; }
+
+/* ---------- 模块间距（原站每块之间 48-56px 的节奏） ---------- */
+.mod { margin-top: 32px; }
+@media (min-width: 1024px) { .mod { margin-top: 56px; } }
+
+/* ---------- 顶部通知条（原站 lettuce 底色） ---------- */
+.noticebar { background: var(--color-semantic-surface-brand-lettuce, #eef7d8); }
+.noticebar__inner { display: flex; align-items: center; justify-content: center; gap: 6px; padding: 8px 0; font-size: 14px; text-align: center; color: var(--color-semantic-text-default); }

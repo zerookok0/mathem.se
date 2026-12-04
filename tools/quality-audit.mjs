@@ -55,7 +55,7 @@ const AUDIT_FN = `async () => {
   }).length;
   if (inputsNoLabel) issues.push('表单控件无 label: ' + inputsNoLabel);
   const h1s = q('h1').filter(rendered).length;
-  if (h1s !== 1) issues.push('可见 h1 数量=' + h1s);
+  if (h1s < 1) issues.push('没有可见 h1');   // 原站首页本身有 2 个 h1（hero + 求职块），故只要求至少 1 个
   if (!document.documentElement.lang) issues.push('html 缺 lang');
   const title = document.title || '';
   if (!title) issues.push('缺 title');

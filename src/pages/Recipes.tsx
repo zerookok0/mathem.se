@@ -8,7 +8,7 @@ import { ProductTile } from '../components/ProductTile';
 import { IconClock, IconStar, IconGift, IconTag, IconChevronRight, IconCheck } from '../components/Icons';
 import { useShop } from '../lib/shop';
 
-function RecipeCard({ r }: { r: Recipe }) {
+export function RecipeCard({ r }: { r: Recipe }) {
   return (
     <Link to={recipeUrl(r)} className="recipe-card">
       <span className="recipe-card__media">

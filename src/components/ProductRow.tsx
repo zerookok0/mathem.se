@@ -1,0 +1,81 @@
+/**
+ * 原站首页/列表用的「横向行卡片」：
+ * 406×110 卡片、图 89px 在左（图上角标 + 认证图标 12px）、右侧名称/副标题/价格/加购按钮 32px。
+ * 数值取自原站真实计算样式（2026-12-05 实测）。
+ */
+import React from 'react';
+import { Link } from 'react-router-dom';
+import { ProductSummary, productUrl, formatSek } from '../lib/catalog';
+import { useShop } from '../lib/shop';
+import { IconPlus, IconCheck, IconMinus } from './Icons';
+
+/** 原站认证/保鲜图标：本地 /img/<hash>.webp（零外链）。没有图标时按 classifer 名称映射到通用图标。 */
+const CLS_ICON_KEY: Record<string, string> = {
+  färskvarugaranti: 'expiry',
+  svenskt: 'se',
+  kött: 'meat',
+  ekologisk: 'eko',
+};
+
+export function ProductRowCard({ p }: { p: ProductSummary }) {
+  const { addItem, cart, setQty, showToast } = useShop();
+  const line = cart.items.find(i => i.id === p.id);
+  const qty = line ? line.qty : 0;
+  const disc = p.disc && p.disc.was != null;
+  const pill = (p.pillList || []).find(x => /extrapris|klipp|pris/i.test(x.label)) || (p.pillList || [])[0] || null;
+
+  return (
+    <div className="kcard">
+      <article className="prow">
+        <div className="prow__media">
+          {pill && <span className="prow__pill">{disc ? 'Extrapris' : pill.label}</span>}
+          {p.thumb || p.img
+            ? <img src={(p.thumb || p.img) as string} alt={p.name} width={89} height={89} loading="lazy" />
+            : <span className="prow__ph" aria-hidden="true" />}
+          <div className="prow__classifiers" aria-hidden="true">
+            <span className="prow__cls prow__cls--expiry" title="Färskvarugaranti" />
+          </div>
+        </div>
+
+        <div className="prow__body">
+          <Link className="prow__name" to={productUrl(p)}>
+            <span>{p.name}</span>
+          </Link>
+          {p.extra && <span className="prow__sub">{p.extra}{p.brand ? `, ${p.brand}` : ''}</span>}
+
+          <div className="prow__foot">
+            <div className="prow__price">
+              <span className={`prow__now${disc ? ' is-sale' : ''}`}>{formatSek(p.price)}</span>
+              {disc && <span className="prow__was">{formatSek(p.disc!.was!)}</span>}
+              {p.unitPrice != null && p.unitAbbr && (
+                <span className="prow__unit">{formatSek(p.unitPrice)}/{p.unitAbbr}</span>
+              )}
+            </div>
+
+            {qty > 0 ? (
+              <div className="prow__stepper">
+                <button aria-label={`Minska ${p.name}`} onClick={() => setQty(p.id, qty - 1)}><IconMinus size={14} /></button>
+                <span aria-live="polite">{qty}</span>
+                <button aria-label={`Öka ${p.name}`} onClick={() => setQty(p.id, qty + 1)}><IconPlus size={14} /></button>
+              </div>
+            ) : (
+              <button className="prow__add" aria-label={`Lägg till ${p.name}`} disabled={!p.avail}
+                onClick={() => { if (!p.avail) return; addItem(p, 1); showToast(`${p.name} tillagd`); }}>
+                {p.avail ? <IconPlus size={16} /> : <IconCheck size={16} />}
+              </button>
+            )}
+          </div>
+        </div>
+      </article>
+    </div>
+  );
+}
+
+/** 商品行网格：xl 3 列 / lg 2 列 / 移动 1 列（与原站 k-grid-span-4 / 6 一致） */
+export function ProductRowGrid({ products, columns = 3 }: { products: ProductSummary[]; columns?: number }) {
+  return (
+    <div className={'prow-grid' + (columns === 2 ? ' prow-grid--2' : '')}>
+      {products.map(p => <ProductRowCard key={p.id} p={p} />)}
+    </div>
+  );
+}

@@ -1,4 +1,4 @@
-﻿// ============================================================================
+// ============================================================================
 // 由抓取结果生成站点目录数据：src/data/**（构建时运行，npm run build 会先执行）
 // ============================================================================
 import fs from 'node:fs';
@@ -552,6 +552,45 @@ for (const d of departments.slice(0, 8)) {
 const homeProducts = summaries.filter(p => homeIds.has(p.id)).map(lightRowOf);
 console.log(`homeProducts: ${homeProducts.length} 条（首页免拉 index-light）`);
 
+// ---------------------------------------------------------------- 首页真实模块（原站 DOM 抓取）
+const homeModulesRaw = readJson(path.join(WORK, 'home-modules.json'), {});
+const loc = (u) => (u ? localImg(clean(u)) : null);
+const modImgs = (list) => (list || []).map(im => ({ src: loc(im.src), alt: im.alt || '', use: im.use || null })).filter(im => im.src);
+const splitMod = (m) => (m ? {
+  headingTag: m.headingTag || 'h1', heading: m.heading,
+  texts: m.texts || [], ctaText: m.ctaText, ctaHref: m.ctaHref,
+  images: modImgs(m.images),
+} : null);
+const homeModules = {
+  hero: splitMod((homeModulesRaw.hero || [])[0]),
+  job: splitMod(homeModulesRaw.job),
+  allt: {
+    heading: 'Allt du kan behöva finns ett klick bort',
+    intro: 'Här hittar du allt du kan köpa i den fysiska matbutiken, men utan labyrinter, köer och blodsockerfall.',
+    cta: { text: 'Se alla kategorier', href: '/categories/' },
+    cards: (homeModulesRaw.allt || []).map(c => ({
+      title: c.title, text: c.text,
+      href: c.href ? c.href.replace(/^https:\/\/www\.mathem\.se\/se/, '').replace(/^\/se/, '') : null,
+      image: c.image ? loc(c.image.src) : null, alt: (c.image && c.image.alt) || '',
+    })),
+  },
+  redo: homeModulesRaw.redo ? {
+    heading: homeModulesRaw.redo.heading,
+    texts: homeModulesRaw.redo.texts || [],
+    ctas: (homeModulesRaw.redo.ctas || []).map(c => ({ text: c.text, href: (c.href || '').replace(/^https:\/\/www\.mathem\.se\/se/, '').replace(/^\/se/, '') })),
+    image: homeModulesRaw.redo.images && homeModulesRaw.redo.images[0] ? loc(homeModulesRaw.redo.images[0].src) : null,
+  } : null,
+  fler: homeModulesRaw.fler ? {
+    heading: homeModulesRaw.fler.heading,
+    items: homeModulesRaw.fler.items || [],
+    cta: { text: homeModulesRaw.fler.ctaText || 'Vanliga frågor', href: '/info/kundtjanst/' },
+  } : null,
+};
+console.log(`homeModules: hero ${homeModules.hero ? homeModules.hero.images.length + ' 图' : '-'} · job ${homeModules.job ? homeModules.job.images.length + ' 图' : '-'} · allt ${homeModules.allt.cards.length} 卡 · redo ${homeModules.redo && homeModules.redo.image ? '有图' : '无图'} · fler ${homeModules.fler ? homeModules.fler.items.length : 0} 项`);
+
+// 首页专用：Extrapris 的商品行（原站首页第二块）
+const homeDeals = summaries.filter(p => p.disc && p.disc.was != null).sort((a, b) => (b.disc?.percent || 0) - (a.disc?.percent || 0)).slice(0, 24).map(lightRowOf);
+
 // ---------------------------------------------------------------- 搜索索引（独立、可流式解析）
 // 行格式：id \t 归一化搜索串 \t 价格(öre)
 const lines = summaries.map(p => {
@@ -580,6 +619,8 @@ const catalog = {
   hero,
   homeBlocks,
   homeProducts,
+  homeModules,
+  homeDeals,
   quickCats,
   legal: legalOut,
   recipeTags: [...recipeTags.entries()].sort((a, b) => b[1] - a[1]).slice(0, 60).map(([name, count]) => ({ name, count })),
