@@ -1,0 +1,10 @@
+﻿import fs from "node:fs";
+const light = JSON.parse(fs.readFileSync("src/data/index-light.json","utf8"));
+const withLocal = light.filter(r => (r[12]||"").startsWith("/img/"));
+console.log("local rows:", withLocal.length);
+const sample = withLocal[0][12];
+console.log("sample path:", sample);
+console.log("exists in dist:", fs.existsSync("dist" + sample));
+console.log("exists in public:", fs.existsSync("public" + sample));
+const missing = withLocal.filter(r => !fs.existsSync("dist" + r[12])).length;
+console.log("missing in dist:", missing);

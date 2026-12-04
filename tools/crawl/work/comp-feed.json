@@ -1,0 +1,143 @@
+{
+ "blocks": [
+  {
+   "type": "anonymous_signup_or_login_block_header",
+   "blocks": [
+    {
+     "id": "anonymous-create-account-header",
+     "component": "info-action",
+     "title": "Nya kunder får gratis leverans i 3 månader.",
+     "subtitle": null,
+     "image": null,
+     "description": "Så länge du handlar varannan vecka eller oftare.",
+     "button": {
+      "title": "Bli kund nu",
+      "target": {
+       "resolved_page": {
+        "type": "signup",
+        "experiment": true
+       },
+       "uri": "https://www.mathem.se/se/user/signup/",
+       "method": "modal",
+       "title": "Bli kund"
+      },
+      "style": "primary",
+      "size": "medium"
+     }
+    },
+    {
+     "id": "anonymous-login-header",
+     "component": "header",
+     "title": null,
+     "description": null,
+     "button": {
+      "title": "Logga in",
+      "target": {
+       "resolved_page": {
+        "type": "login"
+       },
+       "uri": "https://www.mathem.se/se/user/login/",
+       "method": "modal",
+       "title": "Logga in"
+      },
+      "style": "secondary",
+      "size": "medium"
+     }
+    }
+   ]
+  },
+  {
+   "type": "new_user_faq_link_list",
+   "blocks": [
+    {
+     "id": "link-list-anonymous-faq",
+     "component": "link-list",
+     "links": [
+      {
+       "title": "Är varorna färska?",
+       "target": {
+        "resolved_page": null,
+        "uri": "https://www.mathem.se/se/about/farskvarugaranti/",
+        "method": "push",
+        "title": "Färskvarugaranti"
+       },
+       "subtitle": "Vi garanterar att varorna är färska i 7 dagar",
+       "pill": null,
+       "icon": null,
+       "badge_text": null,
+       "icon_name": null,
+       "image": {
+        "uri": "https://www.mathem.se/static/img/app/icon-pear-48@3x.300f8542f048.png"
+       },
+       "tracking_properties": null
+      },
+      {
+       "title": "Så handlar du på Mathem",
+       "target": {
+        "resolved_page": null,
+        "uri": "https://www.mathem.se/se/about/handla-pa-mathem/",
+        "method": "push",
+        "title": "Så handlar du på Mathem"
+       },
+       "subtitle": "Tips på hur du enklast får hem mat, utan att gå till butiken",
+       "pill": null,
+       "icon": null,
+       "badge_text": null,
+       "icon_name": null,
+       "image": {
+        "uri": "https://www.mathem.se/static/img/app/icon-phone-hand-48@3x.66bff61f334c.png"
+       },
+       "tracking_properties": null
+      }
+     ],
+     "title": "Vanliga frågor och svar",
+     "description": null,
+     "card": null
+    }
+   ]
+  },
+  {
+   "type": "theme_block_5084869143035904",
+   "blocks": null
+  },
+  {
+   "type": "theme_block_5688142262697984",
+   "blocks": null
+  },
+  {
+   "type": "theme_block_5726649328861184",
+   "blocks": null
+  },
+  {
+   "type": "theme_block_5703653939740672",
+   "blocks": null
+  },
+  {
+   "type": "theme_block_5641896604991488",
+   "blocks": null
+  },
+  {
+   "type": "theme_block_5726763346821120",
+   "blocks": null
+  },
+  {
+   "type": "support_and_delivery_link_list",
+   "blocks": null
+  },
+  {
+   "type": "anonymous_signup_or_login_block_footer",
+   "blocks": null
+  }
+ ],
+ "metadata": {
+  "seo": {
+   "title": "Kom igång - Mathem",
+   "relative_url": "/se/shop/",
+   "description": "Beställ idag och få leverans redan imorgon. På Mathem hittar du tusentals garanterat fräscha varor, ett stort ekologiskt utbud och leveranser från 0 kr kr.",
+   "jsonld_name": ""
+  },
+  "redirect_url": null
+ },
+ "onboarding": null,
+ "show_push_notification_dialog": false
+}

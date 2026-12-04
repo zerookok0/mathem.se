@@ -1,0 +1,5211 @@
+{
+ "title": "Nytt i butiken",
+ "blocks": [
+  {
+   "id": "new-products",
+   "component": "item-list",
+   "title": "",
+   "description": null,
+   "tracking_properties": {
+    "location": "New Products",
+    "location_detail": null,
+    "location_id": null,
+    "location_type": null,
+    "list_name": "Regular New Products",
+    "list_id": null,
+    "list_item_position": null,
+    "recipe_list_name": null,
+    "recipe_list_id": null,
+    "recipe_list_item_position": null,
+    "model_name": null,
+    "model_variant": null,
+    "model_version": null,
+    "model_timestamp": null,
+    "prediction_version": null,
+    "prediction_timestamp": null,
+    "product_collection": null,
+    "purpose_name": null,
+    "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+    "builder_session_uuid": null,
+    "dinner_list_context": null,
+    "click_event": null,
+    "banner_properties": null,
+    "sponsored_products": null,
+    "placement_id": null,
+    "placement_is_promoted": null
+   },
+   "button": null,
+   "items": [
+    {
+     "item_type": "product",
+     "item": {
+      "id": 60685,
+      "full_name": "Hedlundgruppen Partyhatt Paljetter Guld",
+      "brand": "Hedlundgruppen",
+      "brand_id": 44,
+      "brand_slug": "hedlundgruppen",
+      "name": "Partyhatt Paljetter Guld",
+      "name_extra": "5 st",
+      "slug": "hedlundgruppen-partyhatt-paljetter-guld",
+      "gross_price": "59.95",
+      "gross_unit_price": "11.99",
+      "unit_price_quantity_abbreviation": "st",
+      "unit_price_quantity_name": "styck",
+      "client_classifiers": [
+       {
+        "name": "FSC Forest Steward Council Mix",
+        "image_url": "https://images.mathem.se/prod/certifications/78457bed-dbfc-4909-9a0f-ea5d9d1a324f.jpg?fit=bounds&format=auto&optimize=medium&width=58&s=0xf253a03a4c3b2caed3b1c8cee6f96d3f06b47810",
+        "is_important": false,
+        "description": ""
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/0c1556e0-14a3-4c3f-b464-876d30015f3b.jpg?fit=bounds&format=auto&optimize=medium&width=550&s=0x634a6e5771cdb6c9698ebbb9174165402f26ef2a",
+         "width": 550,
+         "height": 520
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/0c1556e0-14a3-4c3f-b464-876d30015f3b.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x9990ca2fe0391fbfe7a5bc0f52801438c56bd009",
+         "width": 550,
+         "height": 520
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/60685-hedlundgruppen-partyhatt-paljetter-guld/",
+      "front_url": "https://www.mathem.se/se/products/60685-hedlundgruppen-partyhatt-paljetter-guld/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 69724,
+      "full_name": "Saturnus 1893 God Jul Glögg Vit Alkoholfri",
+      "brand": "Saturnus 1893",
+      "brand_id": 3836,
+      "brand_slug": "saturnus-1893",
+      "name": "God Jul Glögg Vit Alkoholfri",
+      "name_extra": "750 ml",
+      "slug": "saturnus-1893-god-jul-glogg-vit-alkoholfri",
+      "gross_price": "26.95",
+      "gross_unit_price": "35.93",
+      "unit_price_quantity_abbreviation": "l",
+      "unit_price_quantity_name": "liter",
+      "client_classifiers": [
+       {
+        "name": "Veganskt",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/vegan.c0a8bf457926.png",
+        "is_important": false,
+        "description": "Varan är vegansk"
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": {
+       "title": "Nyhet",
+       "description_short": null,
+       "accessibility_text": "Ny vara",
+       "display_style": "is_new"
+      },
+      "promotions": [
+       {
+        "title": "Nyhet",
+        "description_short": null,
+        "accessibility_text": "Ny vara",
+        "display_style": "is_new"
+       }
+      ],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [
+       {
+        "type": "pill",
+        "placement": "default",
+        "item": {
+         "label": "Nyhet",
+         "variant": "spotlight-subdued",
+         "size": "extra-small",
+         "accessibility_text": "Ny vara"
+        }
+       }
+      ],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/bac9295f-6f85-45b6-a87a-d32cd548534e.jpg?fit=bounds&format=auto&optimize=medium&width=235&s=0x2f74d3111dc09017d951f5ac02e3866f0f5d6829",
+         "width": 889,
+         "height": 3784
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/bac9295f-6f85-45b6-a87a-d32cd548534e.jpg?fit=bounds&format=auto&optimize=medium&width=70&s=0x2014f86d57302de2234c606d847d0de91e5dbdfc",
+         "width": 889,
+         "height": 3784
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/69724-saturnus-1893-god-jul-glogg-vit-alkoholfri/",
+      "front_url": "https://www.mathem.se/se/products/69724-saturnus-1893-god-jul-glogg-vit-alkoholfri/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 8775,
+      "full_name": "Blossa Glögg Sparkling & Spices Classic Red Alkoholfri 0,5%",
+      "brand": "Blossa",
+      "brand_id": 4104,
+      "brand_slug": "blossa",
+      "name": "Glögg Sparkling & Spices Classic Red Alkoholfri 0,5%",
+      "name_extra": "75 cl",
+      "slug": "blossa-glogg-sparkling-spices-classic-red-alkoholf",
+      "gross_price": "43.50",
+      "gross_unit_price": "58.00",
+      "unit_price_quantity_abbreviation": "l",
+      "unit_price_quantity_name": "liter",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": {
+       "title": "Nyhet",
+       "description_short": null,
+       "accessibility_text": "Ny vara",
+       "display_style": "is_new"
+      },
+      "promotions": [
+       {
+        "title": "Nyhet",
+        "description_short": null,
+        "accessibility_text": "Ny vara",
+        "display_style": "is_new"
+       }
+      ],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [
+       {
+        "type": "pill",
+        "placement": "default",
+        "item": {
+         "label": "Nyhet",
+         "variant": "spotlight-subdued",
+         "size": "extra-small",
+         "accessibility_text": "Ny vara"
+        }
+       }
+      ],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/2f9be270-a482-4b2f-96c8-10badfb74c61.jpg?fit=bounds&format=auto&optimize=medium&width=260&s=0xc21ac2e2cbc48b67e1983241d826140bd0fb427c",
+         "width": 1590,
+         "height": 6120
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/2f9be270-a482-4b2f-96c8-10badfb74c61.jpg?fit=bounds&format=auto&optimize=medium&width=78&s=0x3cbbdd0c9b6e47e4d3bb5737a24681f6d8811860",
+         "width": 1590,
+         "height": 6120
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/8775-blossa-glogg-sparkling-spices-classic-red-alkoholf/",
+      "front_url": "https://www.mathem.se/se/products/8775-blossa-glogg-sparkling-spices-classic-red-alkoholf/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 70328,
+      "full_name": "Festive Girlang 2m Happy New Year Silverglittrig",
+      "brand": "Festive",
+      "brand_id": 3727,
+      "brand_slug": "festive",
+      "name": "Girlang 2m Happy New Year Silverglittrig",
+      "name_extra": "1 st",
+      "slug": "festive-girlang-2m-happy-new-year-silverglittrig",
+      "gross_price": "49.95",
+      "gross_unit_price": "49.95",
+      "unit_price_quantity_abbreviation": "st",
+      "unit_price_quantity_name": "styck",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/6b43fc5b-0e20-40f0-b8ad-3cc9273e9e99.jpg?fit=bounds&format=auto&optimize=medium&width=775&s=0xb9347b9943a1ef96752518c630b1541ae74e367e",
+         "width": 3508,
+         "height": 4526
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/6b43fc5b-0e20-40f0-b8ad-3cc9273e9e99.jpg?fit=bounds&format=auto&optimize=medium&width=233&s=0xa9891b38abc6fd9aae9fae2460370636434d4ba0",
+         "width": 3508,
+         "height": 4526
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/70328-festive-girlang-2m-happy-new-year-silverglittrig/",
+      "front_url": "https://www.mathem.se/se/products/70328-festive-girlang-2m-happy-new-year-silverglittrig/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 66811,
+      "full_name": "Hedlundgruppen Diadem med Guldstjärnor",
+      "brand": "Hedlundgruppen",
+      "brand_id": 44,
+      "brand_slug": "hedlundgruppen",
+      "name": "Diadem med Guldstjärnor",
+      "name_extra": "1 st",
+      "slug": "hedlundgruppen-diadem-med-guldstjarnor",
+      "gross_price": "39.95",
+      "gross_unit_price": "39.95",
+      "unit_price_quantity_abbreviation": "st",
+      "unit_price_quantity_name": "styck",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/ce9b268b-874f-42d7-bc1c-a71743f45844.jpg?fit=bounds&format=auto&optimize=medium&width=840&s=0x93b3c48e5ee102d336d77aad7b0cc5f444f9b0b4",
+         "width": 4000,
+         "height": 4763
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/ce9b268b-874f-42d7-bc1c-a71743f45844.jpg?fit=bounds&format=auto&optimize=medium&width=252&s=0x80e06638bafa1b8abb058bff55720c8dc1713d1d",
+         "width": 4000,
+         "height": 4763
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/66811-hedlundgruppen-diadem-med-guldstjarnor/",
+      "front_url": "https://www.mathem.se/se/products/66811-hedlundgruppen-diadem-med-guldstjarnor/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 70157,
+      "full_name": "Schär Pro Knäcke",
+      "brand": "Schär",
+      "brand_id": 1405,
+      "brand_slug": "schar",
+      "name": "Pro Knäcke",
+      "name_extra": "140 g",
+      "slug": "schar-pro-knacke",
+      "gross_price": "31.95",
+      "gross_unit_price": "228.21",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Keyhole",
+        "image_url": "https://images.mathem.se/prod/certifications/5f5c5430-c904-4eac-95c2-0ca3fcd3a22a.png?fit=bounds&format=auto&optimize=medium&width=60&s=0x051f08078c9e1de8442281008925f278a52ae672",
+        "is_important": false,
+        "description": ""
+       },
+       {
+        "name": "Crossed Grain Symbol",
+        "image_url": "https://images.mathem.se/prod/certifications/493104fe-bfb5-4448-aa5c-64b482ee15c0.png?fit=bounds&format=auto&optimize=medium&width=56&s=0x8e028a0c837531f4d0b65fcc7f08b02cd09c1e45",
+        "is_important": false,
+        "description": ""
+       },
+       {
+        "name": "Veganskt",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/vegan.c0a8bf457926.png",
+        "is_important": false,
+        "description": "Varan är vegansk"
+       },
+       {
+        "name": "Lactose free",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/lactose-free.e8340100b1ab.png",
+        "is_important": false,
+        "description": "Varan är laktosfri"
+       },
+       {
+        "name": "Gluten free",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/gluten-free.c0e6d505af85.png",
+        "is_important": false,
+        "description": "Varan är glutenfri"
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": {
+       "title": "Nyhet",
+       "description_short": null,
+       "accessibility_text": "Ny vara",
+       "display_style": "is_new"
+      },
+      "promotions": [
+       {
+        "title": "Nyhet",
+        "description_short": null,
+        "accessibility_text": "Ny vara",
+        "display_style": "is_new"
+       }
+      ],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [
+       {
+        "type": "pill",
+        "placement": "default",
+        "item": {
+         "label": "Nyhet",
+         "variant": "spotlight-subdued",
+         "size": "extra-small",
+         "accessibility_text": "Ny vara"
+        }
+       }
+      ],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/468f5bed-893a-4767-898d-4fc408fa5858.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x21d75703cde92f4f79be95be4276bd96a8afc523",
+         "width": 3999,
+         "height": 2832
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/468f5bed-893a-4767-898d-4fc408fa5858.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0xeed8c87480a9663c20c4304641853b3aaa22d963",
+         "width": 3999,
+         "height": 2832
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/70157-schar-pro-knacke/",
+      "front_url": "https://www.mathem.se/se/products/70157-schar-pro-knacke/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 3232,
+      "full_name": "Potatis Jul Klass1 900g Sverige",
+      "brand": null,
+      "brand_id": null,
+      "brand_slug": null,
+      "name": "Potatis Jul Klass1 900g",
+      "name_extra": "Sverige, 900 g",
+      "slug": "potatis-jul-klass1-900g",
+      "gross_price": "10.00",
+      "gross_unit_price": "11.11",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Färskvarugaranti i 3 dagar",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/expiry-3.b2649eefb5d1.png",
+        "is_important": true,
+        "description": "Färskvarugaranti i 3 dagar"
+       },
+       {
+        "name": "Svenskt Ursprung",
+        "image_url": "https://images.mathem.se/prod/certifications/5e1d6929-a535-499b-9ecc-1a05268df784.jpg?fit=bounds&format=auto&optimize=medium&width=60&s=0x22ece4286f8e58048d8502e8ef95fe53f1665973",
+        "is_important": false,
+        "description": "Svenskt ursprung, minst 70% av artikelns innehåll."
+       }
+      ],
+      "currency": "SEK",
+      "discount": {
+       "is_discounted": true,
+       "discount_source": "CAMPAIGN",
+       "discount_id": 461508,
+       "undiscounted_gross_price": "18.95",
+       "undiscounted_gross_unit_price": "21.06",
+       "description_short": "Extrapris",
+       "discount_type": "price_discount",
+       "maximum_quantity": null,
+       "remaining_quantity": null,
+       "active_until": null,
+       "has_related_discount_products": false,
+       "is_silent": null
+      },
+      "promotion": {
+       "title": "Extrapris",
+       "description_short": "Extrapris",
+       "accessibility_text": "Extrapris",
+       "display_style": "regular_discount"
+      },
+      "promotions": [
+       {
+        "title": "Extrapris",
+        "description_short": "Extrapris",
+        "accessibility_text": "Extrapris",
+        "display_style": "regular_discount"
+       }
+      ],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [
+       {
+        "type": "badge",
+        "placement": "on-image",
+        "item": {
+         "label": "Extrapris",
+         "variant": "sale",
+         "size": "extra-small",
+         "accessibility_text": "Extrapris"
+        }
+       }
+      ],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/4e1175c5-ad2d-493b-b000-5213cd131bdb.jpg?fit=bounds&format=auto&optimize=medium&width=800&s=0x0b4814245772b92f3201daaf2d6d271b32069d3b",
+         "width": 1122,
+         "height": 1402
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/4e1175c5-ad2d-493b-b000-5213cd131bdb.jpg?fit=bounds&format=auto&optimize=medium&width=240&s=0xd5cd7565df8ac55697ec036f3c0a7bd26bdf034e",
+         "width": 1122,
+         "height": 1402
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/3232-potatis-jul-klass1-900g/",
+      "front_url": "https://www.mathem.se/se/products/3232-potatis-jul-klass1-900g/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 70317,
+      "full_name": "PROPUD Kvarg Bärkompott Laktosfri Utan Tillsatt Socker 2,5%",
+      "brand": "PROPUD",
+      "brand_id": 3790,
+      "brand_slug": "propud",
+      "name": "Kvarg Bärkompott Laktosfri Utan Tillsatt Socker 2,5%",
+      "name_extra": "200 g",
+      "slug": "propud-kvarg-barkompott-laktosfri-utan-tillsatt-so",
+      "gross_price": "18.50",
+      "gross_unit_price": "92.50",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Färskvarugaranti i 4 dagar",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/expiry-4.4f3528f72d28.png",
+        "is_important": true,
+        "description": "Färskvarugaranti i 4 dagar"
+       },
+       {
+        "name": "Lactose free",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/lactose-free.e8340100b1ab.png",
+        "is_important": false,
+        "description": "Varan är laktosfri"
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": {
+       "title": "Nyhet",
+       "description_short": null,
+       "accessibility_text": "Ny vara",
+       "display_style": "is_new"
+      },
+      "promotions": [
+       {
+        "title": "Nyhet",
+        "description_short": null,
+        "accessibility_text": "Ny vara",
+        "display_style": "is_new"
+       }
+      ],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [
+       {
+        "type": "pill",
+        "placement": "default",
+        "item": {
+         "label": "Nyhet",
+         "variant": "spotlight-subdued",
+         "size": "extra-small",
+         "accessibility_text": "Ny vara"
+        }
+       }
+      ],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/964346b4-c163-49c5-b082-797fd1a33325.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0xad3d977c45e77e6c67bbd6530e62f207f69ec1b4",
+         "width": 3483,
+         "height": 2148
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/964346b4-c163-49c5-b082-797fd1a33325.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0xfe798d5da185c5212bb01c1a2a1d92810daa0b1c",
+         "width": 3483,
+         "height": 2148
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/70317-propud-kvarg-barkompott-laktosfri-utan-tillsatt-so/",
+      "front_url": "https://www.mathem.se/se/products/70317-propud-kvarg-barkompott-laktosfri-utan-tillsatt-so/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 63195,
+      "full_name": "Exotic Snacks Brända Mandlar",
+      "brand": "Exotic Snacks",
+      "brand_id": 199,
+      "brand_slug": "exotic-snacks",
+      "name": "Brända Mandlar",
+      "name_extra": "150 g",
+      "slug": "exotic-snacks-branda-mandlar",
+      "gross_price": "34.95",
+      "gross_unit_price": "233.00",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": {
+       "title": "Nyhet",
+       "description_short": null,
+       "accessibility_text": "Ny vara",
+       "display_style": "is_new"
+      },
+      "promotions": [
+       {
+        "title": "Nyhet",
+        "description_short": null,
+        "accessibility_text": "Ny vara",
+        "display_style": "is_new"
+       }
+      ],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [
+       {
+        "type": "pill",
+        "placement": "default",
+        "item": {
+         "label": "Nyhet",
+         "variant": "spotlight-subdued",
+         "size": "extra-small",
+         "accessibility_text": "Ny vara"
+        }
+       }
+      ],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/ebdc97b3-71e8-4cb1-beb0-e204ca4710fa.jpg?fit=bounds&format=auto&optimize=medium&width=628&s=0x0ab0ecb915f45223c68674f65af3c1d6663d9727",
+         "width": 1506,
+         "height": 2400
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/ebdc97b3-71e8-4cb1-beb0-e204ca4710fa.jpg?fit=bounds&format=auto&optimize=medium&width=188&s=0x948c5db2a74a18f9c5269ffb14b5e4312aebb977",
+         "width": 1506,
+         "height": 2400
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/63195-exotic-snacks-branda-mandlar/",
+      "front_url": "https://www.mathem.se/se/products/63195-exotic-snacks-branda-mandlar/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 10074,
+      "full_name": "Paprika Carli 400g Klass1 Turkiet",
+      "brand": null,
+      "brand_id": null,
+      "brand_slug": null,
+      "name": "Paprika Carli 400g Klass1",
+      "name_extra": "Turkiet, 400 g",
+      "slug": "paprika-carli-400g-klass1",
+      "gross_price": "26.95",
+      "gross_unit_price": "67.38",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/2ed134ad-ccf7-4d84-9fc8-a51613cc3afd.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0xfca9e6ac05fb19ad1c7090342999ba27db313306",
+         "width": 1000,
+         "height": 1000
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/2ed134ad-ccf7-4d84-9fc8-a51613cc3afd.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x3ec53536e2d70e0426749eb7d0dbf6d9ed830b2d",
+         "width": 1000,
+         "height": 1000
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/10074-paprika-carli-400g-klass1/",
+      "front_url": "https://www.mathem.se/se/products/10074-paprika-carli-400g-klass1/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 70252,
+      "full_name": "Smak av Gotland Revbensspjäll",
+      "brand": "Smak av Gotland",
+      "brand_id": 519,
+      "brand_slug": "smak-av-gotland",
+      "name": "Revbensspjäll",
+      "name_extra": "ca 800 g",
+      "slug": "smak-av-gotland-revbensspjall",
+      "gross_price": "64.95",
+      "gross_unit_price": "81.19",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Färskvarugaranti i 4 dagar",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/expiry-4.4f3528f72d28.png",
+        "is_important": true,
+        "description": "Färskvarugaranti i 4 dagar"
+       },
+       {
+        "name": "Kött från Sverige",
+        "image_url": "https://images.mathem.se/prod/certifications/c8484453-5df7-4d4f-adbf-f407e14564b0.png?fit=bounds&format=auto&optimize=medium&width=56&s=0xeb0ea96291d8a29787176e3f48c9bdae89461349",
+        "is_important": false,
+        "description": ""
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/1e328c38-5e0a-43d7-94fc-2bb2d2acbe6d.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0xf3cae25deecffabf44021710870db415b026e114",
+         "width": 2503,
+         "height": 1825
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/1e328c38-5e0a-43d7-94fc-2bb2d2acbe6d.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0xaec43ff41cb052903f1d38c879afc77ec1347429",
+         "width": 2503,
+         "height": 1825
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/70252-smak-av-gotland-revbensspjall/",
+      "front_url": "https://www.mathem.se/se/products/70252-smak-av-gotland-revbensspjall/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 11185,
+      "full_name": "Frödinge Ostkaka Saffran",
+      "brand": "Frödinge",
+      "brand_id": 824,
+      "brand_slug": "frodinge",
+      "name": "Ostkaka Saffran",
+      "name_extra": "450 g",
+      "slug": "frodinge-ostkaka-saffran",
+      "gross_price": "56.95",
+      "gross_unit_price": "126.56",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Färskvarugaranti i 6 dagar",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/expiry-6.1deeb099efd9.png",
+        "is_important": true,
+        "description": "Färskvarugaranti i 6 dagar"
+       },
+       {
+        "name": "Från Sverige",
+        "image_url": "https://images.mathem.se/prod/certifications/7968cf6d-233c-4876-a819-860952485072.png?fit=bounds&format=auto&optimize=medium&width=60&s=0x0855339f011408d2ed0877723deffa89d2797c26",
+        "is_important": false,
+        "description": ""
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/a3e82d16-6d04-4375-94dd-fc33af6642f6.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x96a013ad5fe44dabe939faf1008fb0bcf697dca1",
+         "width": 3500,
+         "height": 2408
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/a3e82d16-6d04-4375-94dd-fc33af6642f6.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0xb194cc3946ff685d0c365daa011652873f36553a",
+         "width": 3500,
+         "height": 2408
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/11185-frodinge-ostkaka-saffran/",
+      "front_url": "https://www.mathem.se/se/products/11185-frodinge-ostkaka-saffran/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 61332,
+      "full_name": "Hedlundgruppen Placeringskort Dubbelvik Guldglitter",
+      "brand": "Hedlundgruppen",
+      "brand_id": 44,
+      "brand_slug": "hedlundgruppen",
+      "name": "Placeringskort Dubbelvik Guldglitter",
+      "name_extra": "6 st",
+      "slug": "hedlundgruppen-placeringskort-dubbelvik-guldglitte",
+      "gross_price": "19.95",
+      "gross_unit_price": "3.33",
+      "unit_price_quantity_abbreviation": "st",
+      "unit_price_quantity_name": "styck",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/5e176aad-9994-444c-9e69-239b1c0f7255.jpg?fit=bounds&format=auto&optimize=medium&width=550&s=0xe05e5ccfe631744c13f83aa433775a6b402ab37f",
+         "width": 550,
+         "height": 322
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/5e176aad-9994-444c-9e69-239b1c0f7255.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x04ba695d32b3695c0a87caed4bf90f88d03e3573",
+         "width": 550,
+         "height": 322
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/61332-hedlundgruppen-placeringskort-dubbelvik-guldglitte/",
+      "front_url": "https://www.mathem.se/se/products/61332-hedlundgruppen-placeringskort-dubbelvik-guldglitte/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 66370,
+      "full_name": "Hammars Bryggeri Julmust Utan Socker",
+      "brand": "Hammars Bryggeri",
+      "brand_id": 3841,
+      "brand_slug": "hammars-bryggeri",
+      "name": "Julmust Utan Socker",
+      "name_extra": "1000 ml",
+      "slug": "hammars-bryggeri-julmust-utan-socker",
+      "gross_price": "15.95",
+      "gross_unit_price": "15.95",
+      "unit_price_quantity_abbreviation": "l",
+      "unit_price_quantity_name": "liter",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": {
+       "title": "Nyhet",
+       "description_short": null,
+       "accessibility_text": "Ny vara",
+       "display_style": "is_new"
+      },
+      "promotions": [
+       {
+        "title": "Nyhet",
+        "description_short": null,
+        "accessibility_text": "Ny vara",
+        "display_style": "is_new"
+       }
+      ],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [
+       {
+        "type": "pill",
+        "placement": "default",
+        "item": {
+         "label": "Nyhet",
+         "variant": "spotlight-subdued",
+         "size": "extra-small",
+         "accessibility_text": "Ny vara"
+        }
+       }
+      ],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/a414b7ef-575e-483b-b944-69cdc849da20.jpg?fit=bounds&format=auto&optimize=medium&width=294&s=0xb578cde5f4f016651361c897f0e2e7e2cb6c0136",
+         "width": 1121,
+         "height": 3818
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/a414b7ef-575e-483b-b944-69cdc849da20.jpg?fit=bounds&format=auto&optimize=medium&width=88&s=0x3c6a3480fbf71bdd4fe95e09aa8d1bd189e7f9c2",
+         "width": 1121,
+         "height": 3818
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/66370-hammars-bryggeri-julmust-utan-socker/",
+      "front_url": "https://www.mathem.se/se/products/66370-hammars-bryggeri-julmust-utan-socker/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 12977,
+      "full_name": "ASBA Adventskalender Choklad Osorterade",
+      "brand": "ASBA",
+      "brand_id": 3902,
+      "brand_slug": "asba",
+      "name": "Adventskalender Choklad Osorterade",
+      "name_extra": "50 g",
+      "slug": "asba-adventskalender-choklad-osorterade",
+      "gross_price": "18.95",
+      "gross_unit_price": "379.00",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/ea9df457-f5fa-47fb-9ac6-28d3c9a31b6e.jpg?fit=bounds&format=auto&optimize=medium&width=721&s=0x7ca9958c1ebae427a107632db76392219938e18e",
+         "width": 1802,
+         "height": 2500
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/ea9df457-f5fa-47fb-9ac6-28d3c9a31b6e.jpg?fit=bounds&format=auto&optimize=medium&width=216&s=0xeb83ee240dd2f02f8f20fb6432a53bd4f046d32b",
+         "width": 1802,
+         "height": 2500
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/12977-asba-adventskalender-choklad-osorterade/",
+      "front_url": "https://www.mathem.se/se/products/12977-asba-adventskalender-choklad-osorterade/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 35896,
+      "full_name": "Fazer Gröna Kulor Marmelad",
+      "brand": "Fazer",
+      "brand_id": 3673,
+      "brand_slug": "fazer",
+      "name": "Gröna Kulor Marmelad",
+      "name_extra": "260 g",
+      "slug": "fazer-grona-kulor-marmelad",
+      "gross_price": "49.95",
+      "gross_unit_price": "192.12",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Veganskt",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/vegan.c0a8bf457926.png",
+        "is_important": false,
+        "description": "Varan är vegansk"
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": {
+       "title": "Nyhet",
+       "description_short": null,
+       "accessibility_text": "Ny vara",
+       "display_style": "is_new"
+      },
+      "promotions": [
+       {
+        "title": "Nyhet",
+        "description_short": null,
+        "accessibility_text": "Ny vara",
+        "display_style": "is_new"
+       }
+      ],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [
+       {
+        "type": "pill",
+        "placement": "default",
+        "item": {
+         "label": "Nyhet",
+         "variant": "spotlight-subdued",
+         "size": "extra-small",
+         "accessibility_text": "Ny vara"
+        }
+       }
+      ],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/b46019bc-da77-4f00-99de-c573400273c0.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x6830c5709f3d6e29602bb08c4e70fadb7fbd9156",
+         "width": 4618,
+         "height": 3208
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/b46019bc-da77-4f00-99de-c573400273c0.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x807ae28509f6baa21e31e355e2897c38fee3e4db",
+         "width": 4618,
+         "height": 3208
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/35896-fazer-grona-kulor-marmelad/",
+      "front_url": "https://www.mathem.se/se/products/35896-fazer-grona-kulor-marmelad/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 11921,
+      "full_name": "Fazer Dumle Ask",
+      "brand": "Fazer",
+      "brand_id": 3673,
+      "brand_slug": "fazer",
+      "name": "Dumle Ask",
+      "name_extra": "250 g",
+      "slug": "fazer-dumle-ask",
+      "gross_price": "56.95",
+      "gross_unit_price": "227.80",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/60a2c9b7-a740-4f3a-bea6-31788bd6607d.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x07ba075317029a0393091c65fc5d30e23bc005c6",
+         "width": 4800,
+         "height": 2433
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/60a2c9b7-a740-4f3a-bea6-31788bd6607d.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x48a316fa5cdf40e576a2a4502e2e83e8d032b77f",
+         "width": 4800,
+         "height": 2433
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/11921-fazer-dumle-ask/",
+      "front_url": "https://www.mathem.se/se/products/11921-fazer-dumle-ask/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 70387,
+      "full_name": "Sorunda korvfabrik Kycklingprinskorv",
+      "brand": "Sorunda korvfabrik",
+      "brand_id": 4344,
+      "brand_slug": "sorunda-korvfabrik",
+      "name": "Kycklingprinskorv",
+      "name_extra": "390 g",
+      "slug": "sorunda-korvfabrik-kycklingprinskorv",
+      "gross_price": "45.95",
+      "gross_unit_price": "117.82",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Färskvarugaranti i 6 dagar",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/expiry-6.1deeb099efd9.png",
+        "is_important": true,
+        "description": "Färskvarugaranti i 6 dagar"
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/88d1d223-8552-4f02-9cf8-d60c8e0671ba.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0xe629cb59f45afd6922b05479afff689e7462b49f",
+         "width": 1887,
+         "height": 1204
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/88d1d223-8552-4f02-9cf8-d60c8e0671ba.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x06c8ab5d27250eb8033818ec154fb5aa3134229a",
+         "width": 1887,
+         "height": 1204
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/70387-sorunda-korvfabrik-kycklingprinskorv/",
+      "front_url": "https://www.mathem.se/se/products/70387-sorunda-korvfabrik-kycklingprinskorv/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 37983,
+      "full_name": "Jakobsdals Mor Matildas Färdigkokt Julskinka",
+      "brand": "Jakobsdals",
+      "brand_id": 399,
+      "brand_slug": "jakobsdals",
+      "name": "Mor Matildas Färdigkokt Julskinka",
+      "name_extra": "ca 3500 g",
+      "slug": "jakobsdals-mor-matildas-fardigkokt-julskinka",
+      "gross_price": "529.00",
+      "gross_unit_price": "151.14",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Färskvarugaranti i 6 dagar",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/expiry-6.1deeb099efd9.png",
+        "is_important": true,
+        "description": "Färskvarugaranti i 6 dagar"
+       },
+       {
+        "name": "Kött från Sverige",
+        "image_url": "https://images.mathem.se/prod/certifications/c8484453-5df7-4d4f-adbf-f407e14564b0.png?fit=bounds&format=auto&optimize=medium&width=56&s=0xeb0ea96291d8a29787176e3f48c9bdae89461349",
+        "is_important": false,
+        "description": ""
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/5fe0a814-3703-4350-83a8-9c13182b48c8.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x08f0231b43899681424bf44d8c07a371cf184409",
+         "width": 3678,
+         "height": 3000
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/5fe0a814-3703-4350-83a8-9c13182b48c8.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x4de4b42690f38c808baecbe4896902737aaa8c13",
+         "width": 3678,
+         "height": 3000
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/37983-jakobsdals-mor-matildas-fardigkokt-julskinka/",
+      "front_url": "https://www.mathem.se/se/products/37983-jakobsdals-mor-matildas-fardigkokt-julskinka/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 15020,
+      "full_name": "Carolines Kök Janssons Frestelse",
+      "brand": "Carolines Kök",
+      "brand_id": 65,
+      "brand_slug": "carolines-kok",
+      "name": "Janssons Frestelse",
+      "name_extra": "350 g",
+      "slug": "carolines-kok-janssons-frestelse",
+      "gross_price": "49.95",
+      "gross_unit_price": "142.71",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Färskvarugaranti i 3 dagar",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/expiry-3.b2649eefb5d1.png",
+        "is_important": true,
+        "description": "Färskvarugaranti i 3 dagar"
+       },
+       {
+        "name": "MSC marked fish",
+        "image_url": "https://images.mathem.se/prod/certifications/ccd493e8-ebf0-4269-b080-a17ff4f4f884.png?fit=bounds&format=auto&optimize=medium&width=56&s=0x21ff25ca6e136da4544ab77498d1ac67ba8e7208",
+        "is_important": false,
+        "description": ""
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/c974cb8c-d312-442d-b1c8-7d4f1aaffe90.jpg?fit=bounds&format=auto&optimize=medium&width=754&s=0xd5a3c499709863478a4875d55f8e4aba757cf426",
+         "width": 2835,
+         "height": 3762
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/c974cb8c-d312-442d-b1c8-7d4f1aaffe90.jpg?fit=bounds&format=auto&optimize=medium&width=226&s=0x8c16e7eac64f456cb7bd03fed91ca6c767ba5490",
+         "width": 2835,
+         "height": 3762
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/15020-carolines-kok-janssons-frestelse/",
+      "front_url": "https://www.mathem.se/se/products/15020-carolines-kok-janssons-frestelse/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 70390,
+      "full_name": "Arla Unika® Gammel Knas Creme",
+      "brand": "Arla Unika®",
+      "brand_id": 5116,
+      "brand_slug": "arla-unika-r",
+      "name": "Gammel Knas Creme",
+      "name_extra": "270 g",
+      "slug": "arla-unika-r-gammel-knas-creme",
+      "gross_price": "109.00",
+      "gross_unit_price": "403.70",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": {
+       "title": "Nyhet",
+       "description_short": null,
+       "accessibility_text": "Ny vara",
+       "display_style": "is_new"
+      },
+      "promotions": [
+       {
+        "title": "Nyhet",
+        "description_short": null,
+        "accessibility_text": "Ny vara",
+        "display_style": "is_new"
+       },
+       {
+        "title": "Noga utvald",
+        "description_short": null,
+        "accessibility_text": "Noga utvald",
+        "display_style": "recommended"
+       }
+      ],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [
+       {
+        "type": "pill",
+        "placement": "default",
+        "item": {
+         "label": "Nyhet",
+         "variant": "spotlight-subdued",
+         "size": "extra-small",
+         "accessibility_text": "Ny vara"
+        }
+       },
+       {
+        "type": "pill",
+        "placement": "default",
+        "item": {
+         "label": "Noga utvald",
+         "variant": "spotlight",
+         "size": "extra-small",
+         "accessibility_text": "Noga utvald"
+        }
+       }
+      ],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/32e416e2-b453-41e7-913d-56163af07d7b.jpg?fit=bounds&format=auto&optimize=medium&width=500&s=0x8206164833dc41855bb295cf335575264a70469b",
+         "width": 500,
+         "height": 500
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/32e416e2-b453-41e7-913d-56163af07d7b.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0xf8dc42860c3f7f686fed1b43c1fb751f0176643e",
+         "width": 500,
+         "height": 500
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/70390-arla-unika-r-gammel-knas-creme/",
+      "front_url": "https://www.mathem.se/se/products/70390-arla-unika-r-gammel-knas-creme/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 70327,
+      "full_name": "Hedlundgruppen Fluga med Paljetter Silver Polyester",
+      "brand": "Hedlundgruppen",
+      "brand_id": 44,
+      "brand_slug": "hedlundgruppen",
+      "name": "Fluga med Paljetter Silver Polyester",
+      "name_extra": "1 st",
+      "slug": "hedlundgruppen-fluga-med-paljetter-silver-polyeste",
+      "gross_price": "29.95",
+      "gross_unit_price": "29.95",
+      "unit_price_quantity_abbreviation": "st",
+      "unit_price_quantity_name": "styck",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/a964f610-a942-45f7-b6ef-e91552e2076f.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x9e69606e1d6be86958a861abae596542519881be",
+         "width": 3888,
+         "height": 2835
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/a964f610-a942-45f7-b6ef-e91552e2076f.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x149dff3425280c324b767a07477de7f5fc87e551",
+         "width": 3888,
+         "height": 2835
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/70327-hedlundgruppen-fluga-med-paljetter-silver-polyeste/",
+      "front_url": "https://www.mathem.se/se/products/70327-hedlundgruppen-fluga-med-paljetter-silver-polyeste/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 1876,
+      "full_name": "Cloetta Juleskum",
+      "brand": "Cloetta",
+      "brand_id": 277,
+      "brand_slug": "cloetta",
+      "name": "Juleskum",
+      "name_extra": "720 g",
+      "slug": "cloetta-juleskum",
+      "gross_price": "55.00",
+      "gross_unit_price": "76.39",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": {
+       "is_discounted": true,
+       "discount_source": "CAMPAIGN",
+       "discount_id": 432800,
+       "undiscounted_gross_price": "61.50",
+       "undiscounted_gross_unit_price": "85.42",
+       "description_short": "Extrapris",
+       "discount_type": "price_discount",
+       "maximum_quantity": null,
+       "remaining_quantity": null,
+       "active_until": null,
+       "has_related_discount_products": false,
+       "is_silent": null
+      },
+      "promotion": {
+       "title": "Extrapris",
+       "description_short": "Extrapris",
+       "accessibility_text": "Extrapris",
+       "display_style": "regular_discount"
+      },
+      "promotions": [
+       {
+        "title": "Extrapris",
+        "description_short": "Extrapris",
+        "accessibility_text": "Extrapris",
+        "display_style": "regular_discount"
+       }
+      ],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [
+       {
+        "type": "badge",
+        "placement": "on-image",
+        "item": {
+         "label": "Extrapris",
+         "variant": "sale",
+         "size": "extra-small",
+         "accessibility_text": "Extrapris"
+        }
+       }
+      ],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/040e0791-cc85-401b-8611-54fa02eb763d.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x658f17f22c70f74467b1acbd3e88181a2ff92335",
+         "width": 3083,
+         "height": 2712
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/040e0791-cc85-401b-8611-54fa02eb763d.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0xe5e696fa19a596a538e91d5f24ee808dcc6b8829",
+         "width": 3083,
+         "height": 2712
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/1876-cloetta-juleskum/",
+      "front_url": "https://www.mathem.se/se/products/1876-cloetta-juleskum/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 70163,
+      "full_name": "Fria Mini Havre Cookies Salt Toffee",
+      "brand": "Fria",
+      "brand_id": 162,
+      "brand_slug": "fria",
+      "name": "Mini Havre Cookies Salt Toffee",
+      "name_extra": "125 g",
+      "slug": "fria-mini-havre-cookies-salt-toffee",
+      "gross_price": "37.95",
+      "gross_unit_price": "303.60",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Crossed Grain Symbol",
+        "image_url": "https://images.mathem.se/prod/certifications/493104fe-bfb5-4448-aa5c-64b482ee15c0.png?fit=bounds&format=auto&optimize=medium&width=56&s=0x8e028a0c837531f4d0b65fcc7f08b02cd09c1e45",
+        "is_important": false,
+        "description": ""
+       },
+       {
+        "name": "Gluten free",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/gluten-free.c0e6d505af85.png",
+        "is_important": false,
+        "description": "Varan är glutenfri"
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": {
+       "title": "Nyhet",
+       "description_short": null,
+       "accessibility_text": "Ny vara",
+       "display_style": "is_new"
+      },
+      "promotions": [
+       {
+        "title": "Nyhet",
+        "description_short": null,
+        "accessibility_text": "Ny vara",
+        "display_style": "is_new"
+       }
+      ],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [
+       {
+        "type": "pill",
+        "placement": "default",
+        "item": {
+         "label": "Nyhet",
+         "variant": "spotlight-subdued",
+         "size": "extra-small",
+         "accessibility_text": "Ny vara"
+        }
+       }
+      ],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/cc4f08ad-dec2-4ae4-9071-0995a48ee00e.jpg?fit=bounds&format=auto&optimize=medium&width=623&s=0x9f3ac2050a60b0fddcaa2a1d623995a81848ed41",
+         "width": 2802,
+         "height": 4500
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/cc4f08ad-dec2-4ae4-9071-0995a48ee00e.jpg?fit=bounds&format=auto&optimize=medium&width=187&s=0xdf683127d41e337dc06d58c89d9498551e029157",
+         "width": 2802,
+         "height": 4500
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/70163-fria-mini-havre-cookies-salt-toffee/",
+      "front_url": "https://www.mathem.se/se/products/70163-fria-mini-havre-cookies-salt-toffee/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 70253,
+      "full_name": "Dafgårds Saffransmunk 4-p",
+      "brand": "Dafgårds",
+      "brand_id": 231,
+      "brand_slug": "dafgards",
+      "name": "Saffransmunk 4-p",
+      "name_extra": "252 g",
+      "slug": "dafgards-saffransmunk-4-p",
+      "gross_price": "44.95",
+      "gross_unit_price": "178.37",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/753910e8-718e-4c32-9707-5409d03650cd.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0xab5cf38792e4ea1e2d573bbdfdb659fe29302392",
+         "width": 2752,
+         "height": 1536
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/753910e8-718e-4c32-9707-5409d03650cd.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x337c465ca117e996c6b6e498d62925ecc6a92dae",
+         "width": 2752,
+         "height": 1536
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/70253-dafgards-saffransmunk-4-p/",
+      "front_url": "https://www.mathem.se/se/products/70253-dafgards-saffransmunk-4-p/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 9994,
+      "full_name": "Festive Fotopropps 8-p Guldfolie",
+      "brand": "Festive",
+      "brand_id": 3727,
+      "brand_slug": "festive",
+      "name": "Fotopropps 8-p Guldfolie",
+      "name_extra": "8 st",
+      "slug": "hedlundgruppen-fotopropps-8-p-guldfolie",
+      "gross_price": "19.95",
+      "gross_unit_price": "19.95",
+      "unit_price_quantity_abbreviation": "st",
+      "unit_price_quantity_name": "styck",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/9dfac504-2101-4ea0-8830-d00a2d16fb89.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0xb5efbcd93e53c6f2b24c74e8e257e63d7c02886e",
+         "width": 3750,
+         "height": 2481
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/9dfac504-2101-4ea0-8830-d00a2d16fb89.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x26ae76c1b30d435c3fb64b4b2a033df9fa9b5a4a",
+         "width": 3750,
+         "height": 2481
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/9994-hedlundgruppen-fotopropps-8-p-guldfolie/",
+      "front_url": "https://www.mathem.se/se/products/9994-hedlundgruppen-fotopropps-8-p-guldfolie/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 2439,
+      "full_name": "Scan Svensk Lammfiol Rökt Benfri",
+      "brand": "Scan",
+      "brand_id": 109,
+      "brand_slug": "scan",
+      "name": "Svensk Lammfiol Rökt Benfri",
+      "name_extra": "ca 500 g",
+      "slug": "scan-svensk-lammfiol-rokt-benfri",
+      "gross_price": "169.00",
+      "gross_unit_price": "338.00",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Kött från Sverige",
+        "image_url": "https://images.mathem.se/prod/certifications/c8484453-5df7-4d4f-adbf-f407e14564b0.png?fit=bounds&format=auto&optimize=medium&width=56&s=0xeb0ea96291d8a29787176e3f48c9bdae89461349",
+        "is_important": false,
+        "description": ""
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/42cafe97-2cf8-412e-af81-7972aedd7877.jpg?fit=bounds&format=auto&optimize=medium&width=832&s=0x72187e95a0d535734d162ea426949f1610b6f7d1",
+         "width": 2496,
+         "height": 3000
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/42cafe97-2cf8-412e-af81-7972aedd7877.jpg?fit=bounds&format=auto&optimize=medium&width=250&s=0x6cd9e0cc96d4726e2ce39e774bdbde063f8f5c7e",
+         "width": 2496,
+         "height": 3000
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/2439-scan-svensk-lammfiol-rokt-benfri/",
+      "front_url": "https://www.mathem.se/se/products/2439-scan-svensk-lammfiol-rokt-benfri/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 66806,
+      "full_name": "Hedlundgruppen Partyparasoll Ljusrosa 10cm",
+      "brand": "Hedlundgruppen",
+      "brand_id": 44,
+      "brand_slug": "hedlundgruppen",
+      "name": "Partyparasoll Ljusrosa 10cm",
+      "name_extra": "10 st",
+      "slug": "hedlundgruppen-partyparasoll-ljusrosa-10cm",
+      "gross_price": "19.95",
+      "gross_unit_price": "2.00",
+      "unit_price_quantity_abbreviation": "st",
+      "unit_price_quantity_name": "styck",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/cd1d4be6-ad90-4db4-8d56-3ed8f693734c.jpg?fit=bounds&format=auto&optimize=medium&width=847&s=0x539782408e44ca70c271a612c8d82dfed8b97622",
+         "width": 2562,
+         "height": 3024
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/cd1d4be6-ad90-4db4-8d56-3ed8f693734c.jpg?fit=bounds&format=auto&optimize=medium&width=254&s=0xc60db36e8806aa7baa275bb32952ddb625c1c3a9",
+         "width": 2562,
+         "height": 3024
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/66806-hedlundgruppen-partyparasoll-ljusrosa-10cm/",
+      "front_url": "https://www.mathem.se/se/products/66806-hedlundgruppen-partyparasoll-ljusrosa-10cm/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 10044,
+      "full_name": "Skogaholm Julvört med Russin Skivad",
+      "brand": "Skogaholm",
+      "brand_id": 260,
+      "brand_slug": "skogaholm",
+      "name": "Julvört med Russin Skivad",
+      "name_extra": "600 g",
+      "slug": "skogaholm-julvort-med-russin-skivad",
+      "gross_price": "29.00",
+      "gross_unit_price": "48.33",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Färskvarugaranti i 3 dagar",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/expiry-3.b2649eefb5d1.png",
+        "is_important": true,
+        "description": "Färskvarugaranti i 3 dagar"
+       }
+      ],
+      "currency": "SEK",
+      "discount": {
+       "is_discounted": true,
+       "discount_source": "CAMPAIGN",
+       "discount_id": 433010,
+       "undiscounted_gross_price": "35.50",
+       "undiscounted_gross_unit_price": "59.17",
+       "description_short": "Extrapris",
+       "discount_type": "price_discount",
+       "maximum_quantity": null,
+       "remaining_quantity": null,
+       "active_until": null,
+       "has_related_discount_products": false,
+       "is_silent": null
+      },
+      "promotion": {
+       "title": "Extrapris",
+       "description_short": "Extrapris",
+       "accessibility_text": "Extrapris",
+       "display_style": "regular_discount"
+      },
+      "promotions": [
+       {
+        "title": "Extrapris",
+        "description_short": "Extrapris",
+        "accessibility_text": "Extrapris",
+        "display_style": "regular_discount"
+       },
+       {
+        "title": "Nyhet",
+        "description_short": null,
+        "accessibility_text": "Ny vara",
+        "display_style": "is_new"
+       }
+      ],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [
+       {
+        "type": "badge",
+        "placement": "on-image",
+        "item": {
+         "label": "Extrapris",
+         "variant": "sale",
+         "size": "extra-small",
+         "accessibility_text": "Extrapris"
+        }
+       },
+       {
+        "type": "pill",
+        "placement": "default",
+        "item": {
+         "label": "Nyhet",
+         "variant": "spotlight-subdued",
+         "size": "extra-small",
+         "accessibility_text": "Ny vara"
+        }
+       }
+      ],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/ee0162c1-f7bc-4021-9689-af4a5d0c29e1.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x2b6ac800fcfa82dd93aaea23bbd44e72f33f7688",
+         "width": 6754,
+         "height": 3582
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/ee0162c1-f7bc-4021-9689-af4a5d0c29e1.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x2584286ea1edfac3e1c8c7d93ab7666bb698dae0",
+         "width": 6754,
+         "height": 3582
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/10044-skogaholm-julvort-med-russin-skivad/",
+      "front_url": "https://www.mathem.se/se/products/10044-skogaholm-julvort-med-russin-skivad/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 66356,
+      "full_name": "Gille Mini Pepparkakshus",
+      "brand": "Gille",
+      "brand_id": 397,
+      "brand_slug": "gille",
+      "name": "Mini Pepparkakshus",
+      "name_extra": "300 g",
+      "slug": "gille-mini-pepparkakshus",
+      "gross_price": "42.95",
+      "gross_unit_price": "143.17",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "I'M VEGAN",
+        "image_url": "https://images.mathem.se/prod/certifications/786375c0-3299-474e-b11e-a36043c6409a.jfif?fit=bounds&format=auto&optimize=medium&width=60&s=0x9b272945b52df2fbad1ebfd1014684d2c67e343c",
+        "is_important": false,
+        "description": ""
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/7348dfef-4d99-4de8-9244-f1ee1f99e11a.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x38b9092bbf4cc5651251f6e19d38ee2f504d0504",
+         "width": 3004,
+         "height": 1888
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/7348dfef-4d99-4de8-9244-f1ee1f99e11a.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0xafb8086492f821938867ce0e23628e69fcc1b2a0",
+         "width": 3004,
+         "height": 1888
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/66356-gille-mini-pepparkakshus/",
+      "front_url": "https://www.mathem.se/se/products/66356-gille-mini-pepparkakshus/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 71334,
+      "full_name": "Lök Rosé Klass1 Sverige",
+      "brand": null,
+      "brand_id": null,
+      "brand_slug": null,
+      "name": "Lök Rosé Klass1",
+      "name_extra": "Sverige, 300 g",
+      "slug": "lok-rose-klass1",
+      "gross_price": "18.73",
+      "gross_unit_price": "62.43",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/cd427e93-48da-46fd-8dbc-ae747bb9a97e.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x0445edcb18e278cbb8c780cba589721993bc15fa",
+         "width": 2480,
+         "height": 2480
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/cd427e93-48da-46fd-8dbc-ae747bb9a97e.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0xfe9f1d77c6d0a846aaa3a2576808c3f75d7bcd42",
+         "width": 2480,
+         "height": 2480
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/71334-lok-rose-klass1/",
+      "front_url": "https://www.mathem.se/se/products/71334-lok-rose-klass1/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 47993,
+      "full_name": "Mimea AS Amaryllislök Röd Tvåstänglad Sverige",
+      "brand": "Mimea AS",
+      "brand_id": 3831,
+      "brand_slug": "mimea-as",
+      "name": "Amaryllislök Röd Tvåstänglad",
+      "name_extra": "Sverige, 1 st",
+      "slug": "mimea-as-amaryllislok-rod-tvastanglad",
+      "gross_price": "99.00",
+      "gross_unit_price": "99.00",
+      "unit_price_quantity_abbreviation": "st",
+      "unit_price_quantity_name": "styck",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": {
+       "title": "Nyhet",
+       "description_short": null,
+       "accessibility_text": "Ny vara",
+       "display_style": "is_new"
+      },
+      "promotions": [
+       {
+        "title": "Nyhet",
+        "description_short": null,
+        "accessibility_text": "Ny vara",
+        "display_style": "is_new"
+       }
+      ],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [
+       {
+        "type": "pill",
+        "placement": "default",
+        "item": {
+         "label": "Nyhet",
+         "variant": "spotlight-subdued",
+         "size": "extra-small",
+         "accessibility_text": "Ny vara"
+        }
+       }
+      ],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/6c569985-d190-43d9-8e25-f32f4cf591f8.jpg?fit=bounds&format=auto&optimize=medium&width=584&s=0xfa135ac708431b32419daafb66d60ff955e317a5",
+         "width": 2048,
+         "height": 3508
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/6c569985-d190-43d9-8e25-f32f4cf591f8.jpg?fit=bounds&format=auto&optimize=medium&width=175&s=0xdfa7e10df421f0f49d6ce5a49b12a5a9796d5e97",
+         "width": 2048,
+         "height": 3508
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/47993-mimea-as-amaryllislok-rod-tvastanglad/",
+      "front_url": "https://www.mathem.se/se/products/47993-mimea-as-amaryllislok-rod-tvastanglad/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 66336,
+      "full_name": "Cloetta Juleskum Familjemix",
+      "brand": "Cloetta",
+      "brand_id": 277,
+      "brand_slug": "cloetta",
+      "name": "Juleskum Familjemix",
+      "name_extra": "200 g",
+      "slug": "cloetta-juleskum-familjemix",
+      "gross_price": "22.00",
+      "gross_unit_price": "110.00",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": {
+       "is_discounted": true,
+       "discount_source": "CAMPAIGN",
+       "discount_id": 432797,
+       "undiscounted_gross_price": "27.50",
+       "undiscounted_gross_unit_price": "137.50",
+       "description_short": "Extrapris",
+       "discount_type": "price_discount",
+       "maximum_quantity": null,
+       "remaining_quantity": null,
+       "active_until": null,
+       "has_related_discount_products": false,
+       "is_silent": null
+      },
+      "promotion": {
+       "title": "Extrapris",
+       "description_short": "Extrapris",
+       "accessibility_text": "Extrapris",
+       "display_style": "regular_discount"
+      },
+      "promotions": [
+       {
+        "title": "Extrapris",
+        "description_short": "Extrapris",
+        "accessibility_text": "Extrapris",
+        "display_style": "regular_discount"
+       }
+      ],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [
+       {
+        "type": "badge",
+        "placement": "on-image",
+        "item": {
+         "label": "Extrapris",
+         "variant": "sale",
+         "size": "extra-small",
+         "accessibility_text": "Extrapris"
+        }
+       }
+      ],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/14048aaf-e8f3-4c3c-b661-0e938fcb76cd.jpg?fit=bounds&format=auto&optimize=medium&width=677&s=0x3bfb4327cc3b6046900c11bc6c272bb9cb7b7203",
+         "width": 2087,
+         "height": 3084
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/14048aaf-e8f3-4c3c-b661-0e938fcb76cd.jpg?fit=bounds&format=auto&optimize=medium&width=203&s=0xdace5d8438e1f89dec0d8a084f6801233aec1f17",
+         "width": 2087,
+         "height": 3084
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/66336-cloetta-juleskum-familjemix/",
+      "front_url": "https://www.mathem.se/se/products/66336-cloetta-juleskum-familjemix/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 2398,
+      "full_name": "Garant Julskinka Kokt",
+      "brand": "Garant",
+      "brand_id": 5,
+      "brand_slug": "garant",
+      "name": "Julskinka Kokt",
+      "name_extra": "ca 3000 g",
+      "slug": "garant-julskinka-kokt",
+      "gross_price": "224.00",
+      "gross_unit_price": "74.67",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Färskvarugaranti i 6 dagar",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/expiry-6.1deeb099efd9.png",
+        "is_important": true,
+        "description": "Färskvarugaranti i 6 dagar"
+       },
+       {
+        "name": "Kött från Sverige",
+        "image_url": "https://images.mathem.se/prod/certifications/c8484453-5df7-4d4f-adbf-f407e14564b0.png?fit=bounds&format=auto&optimize=medium&width=56&s=0xeb0ea96291d8a29787176e3f48c9bdae89461349",
+        "is_important": false,
+        "description": ""
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/002a4ab3-0aa3-48d3-8de4-d5719c2c31a8.jpg?fit=bounds&format=auto&optimize=medium&width=826&s=0x1a6d47593f71cbc438aa2b164a96162e3adf5f03",
+         "width": 2999,
+         "height": 3630
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/002a4ab3-0aa3-48d3-8de4-d5719c2c31a8.jpg?fit=bounds&format=auto&optimize=medium&width=248&s=0xe2cf7817cbc82ad395d21fbbbb2d8ff0dd8785d1",
+         "width": 2999,
+         "height": 3630
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/2398-garant-julskinka-kokt/",
+      "front_url": "https://www.mathem.se/se/products/2398-garant-julskinka-kokt/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 5535,
+      "full_name": "Scan Julkorv",
+      "brand": "Scan",
+      "brand_id": 109,
+      "brand_slug": "scan",
+      "name": "Julkorv",
+      "name_extra": "300 g",
+      "slug": "scan-julkorv",
+      "gross_price": "22.95",
+      "gross_unit_price": "76.50",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Färskvarugaranti i 6 dagar",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/expiry-6.1deeb099efd9.png",
+        "is_important": true,
+        "description": "Färskvarugaranti i 6 dagar"
+       },
+       {
+        "name": "Kött från Sverige",
+        "image_url": "https://images.mathem.se/prod/certifications/c8484453-5df7-4d4f-adbf-f407e14564b0.png?fit=bounds&format=auto&optimize=medium&width=56&s=0xeb0ea96291d8a29787176e3f48c9bdae89461349",
+        "is_important": false,
+        "description": ""
+       },
+       {
+        "name": "Lactose free",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/lactose-free.e8340100b1ab.png",
+        "is_important": false,
+        "description": "Varan är laktosfri"
+       },
+       {
+        "name": "Gluten free",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/gluten-free.c0e6d505af85.png",
+        "is_important": false,
+        "description": "Varan är glutenfri"
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": {
+       "title": "Nyhet",
+       "description_short": null,
+       "accessibility_text": "Ny vara",
+       "display_style": "is_new"
+      },
+      "promotions": [
+       {
+        "title": "Nyhet",
+        "description_short": null,
+        "accessibility_text": "Ny vara",
+        "display_style": "is_new"
+       }
+      ],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [
+       {
+        "type": "pill",
+        "placement": "default",
+        "item": {
+         "label": "Nyhet",
+         "variant": "spotlight-subdued",
+         "size": "extra-small",
+         "accessibility_text": "Ny vara"
+        }
+       }
+      ],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/fa5bc1fa-07b0-4524-8e41-19d97fa62af4.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x7b4bf39dda5fef7d364eb0756facf4c6e32a4394",
+         "width": 3000,
+         "height": 740
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/fa5bc1fa-07b0-4524-8e41-19d97fa62af4.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x867c0786d671b71ba55651c7ecc7c1c3e219b11c",
+         "width": 3000,
+         "height": 740
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/5535-scan-julkorv/",
+      "front_url": "https://www.mathem.se/se/products/5535-scan-julkorv/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 596,
+      "full_name": "Zeunerts Julmust Sockerfri 6-p",
+      "brand": "Zeunerts",
+      "brand_id": 367,
+      "brand_slug": "zeunerts",
+      "name": "Julmust Sockerfri 6-p",
+      "name_extra": "3000 ml",
+      "slug": "zeunerts-julmust-sockerfri-6-p",
+      "gross_price": "61.50",
+      "gross_unit_price": "20.50",
+      "unit_price_quantity_abbreviation": "l",
+      "unit_price_quantity_name": "liter",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": {
+       "title": "Nyhet",
+       "description_short": null,
+       "accessibility_text": "Ny vara",
+       "display_style": "is_new"
+      },
+      "promotions": [
+       {
+        "title": "Nyhet",
+        "description_short": null,
+        "accessibility_text": "Ny vara",
+        "display_style": "is_new"
+       }
+      ],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [
+       {
+        "type": "pill",
+        "placement": "default",
+        "item": {
+         "label": "Nyhet",
+         "variant": "spotlight-subdued",
+         "size": "extra-small",
+         "accessibility_text": "Ny vara"
+        }
+       }
+      ],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/dcc7021c-2de6-4d13-86ec-fcf187f41920.jpg?fit=bounds&format=auto&optimize=medium&width=941&s=0xa231803055f8f08941abd626fa30afe9e16e38ff",
+         "width": 2259,
+         "height": 2400
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/dcc7021c-2de6-4d13-86ec-fcf187f41920.jpg?fit=bounds&format=auto&optimize=medium&width=282&s=0x44d7e21754b94223ad4c194b48b497b8b2f4b025",
+         "width": 2259,
+         "height": 2400
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/596-zeunerts-julmust-sockerfri-6-p/",
+      "front_url": "https://www.mathem.se/se/products/596-zeunerts-julmust-sockerfri-6-p/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 10355,
+      "full_name": "Pågen Vörtbröd med Russin",
+      "brand": "Pågen",
+      "brand_id": 97,
+      "brand_slug": "pagen",
+      "name": "Vörtbröd med Russin",
+      "name_extra": "600 g",
+      "slug": "pagen-vortbrod-med-russin",
+      "gross_price": "39.95",
+      "gross_unit_price": "66.58",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Färskvarugaranti i 3 dagar",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/expiry-3.b2649eefb5d1.png",
+        "is_important": true,
+        "description": "Färskvarugaranti i 3 dagar"
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/d8ecea8d-e335-432c-add6-aa9eb7441ed4.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x187308fe8001ddc015a1d09af882dbd871743f06",
+         "width": 2846,
+         "height": 2068
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/d8ecea8d-e335-432c-add6-aa9eb7441ed4.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x91c144e6a7fd9a79b1c8782a934a7a0e5cc9ff43",
+         "width": 2846,
+         "height": 2068
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/10355-pagen-vortbrod-med-russin/",
+      "front_url": "https://www.mathem.se/se/products/10355-pagen-vortbrod-med-russin/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 8758,
+      "full_name": "Kiwi i Korg Klass2 Italien",
+      "brand": null,
+      "brand_id": null,
+      "brand_slug": null,
+      "name": "Kiwi i Korg Klass2",
+      "name_extra": "Italien, 800 g",
+      "slug": "kiwi-i-korg-klass2",
+      "gross_price": "41.95",
+      "gross_unit_price": "52.44",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/519ee11a-887d-476e-9ef5-d1181a4c8ca1.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0xe3d1963d79d100143773d98a63d7f3cb91420d0f",
+         "width": 2262,
+         "height": 2263
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/519ee11a-887d-476e-9ef5-d1181a4c8ca1.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x28f4f02345005919584db102798ebce263bc6afe",
+         "width": 2262,
+         "height": 2263
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/8758-kiwi-i-korg-klass2/",
+      "front_url": "https://www.mathem.se/se/products/8758-kiwi-i-korg-klass2/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 69720,
+      "full_name": "Blossa Glögg Saffran & Apelsin Alkoholfri 0,5%",
+      "brand": "Blossa",
+      "brand_id": 4104,
+      "brand_slug": "blossa",
+      "name": "Glögg Saffran & Apelsin Alkoholfri 0,5%",
+      "name_extra": "750 ml",
+      "slug": "blossa-glogg-saffran-apelsin-alkoholfri-05",
+      "gross_price": "36.95",
+      "gross_unit_price": "49.27",
+      "unit_price_quantity_abbreviation": "l",
+      "unit_price_quantity_name": "liter",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": {
+       "title": "Nyhet",
+       "description_short": null,
+       "accessibility_text": "Ny vara",
+       "display_style": "is_new"
+      },
+      "promotions": [
+       {
+        "title": "Nyhet",
+        "description_short": null,
+        "accessibility_text": "Ny vara",
+        "display_style": "is_new"
+       }
+      ],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [
+       {
+        "type": "pill",
+        "placement": "default",
+        "item": {
+         "label": "Nyhet",
+         "variant": "spotlight-subdued",
+         "size": "extra-small",
+         "accessibility_text": "Ny vara"
+        }
+       }
+      ],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/f970adaa-bf47-421b-beef-19b33f070643.jpg?fit=bounds&format=auto&optimize=medium&width=296&s=0x8c04bfc8493860997665e7d6467c96e009dd5d1b",
+         "width": 1423,
+         "height": 4800
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/f970adaa-bf47-421b-beef-19b33f070643.jpg?fit=bounds&format=auto&optimize=medium&width=89&s=0x251d22be1604643e0c7d7018c33b555a8f4c603d",
+         "width": 1423,
+         "height": 4800
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/69720-blossa-glogg-saffran-apelsin-alkoholfri-05/",
+      "front_url": "https://www.mathem.se/se/products/69720-blossa-glogg-saffran-apelsin-alkoholfri-05/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 39773,
+      "full_name": "Sanpareil Lantpaté",
+      "brand": "Sanpareil",
+      "brand_id": 3034,
+      "brand_slug": "sanpareil",
+      "name": "Lantpaté",
+      "name_extra": "150 g",
+      "slug": "sanpareil-lantpate",
+      "gross_price": "26.95",
+      "gross_unit_price": "179.67",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Färskvarugaranti i 5 dagar",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/expiry-5.503f47d76f75.png",
+        "is_important": true,
+        "description": "Färskvarugaranti i 5 dagar"
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/94360cef-2d01-4755-af68-7ccf98afe07e.jpg?fit=bounds&format=auto&optimize=medium&width=747&s=0x08b3178f9195f18d36615bd3a4472291e909103e",
+         "width": 3045,
+         "height": 4077
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/94360cef-2d01-4755-af68-7ccf98afe07e.jpg?fit=bounds&format=auto&optimize=medium&width=224&s=0xdb64b0aa86ca04523b64bc5d07eb48cbd0901f11",
+         "width": 3045,
+         "height": 4077
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/39773-sanpareil-lantpate/",
+      "front_url": "https://www.mathem.se/se/products/39773-sanpareil-lantpate/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 66862,
+      "full_name": "Äpple Kissabel 4-pack Klass1 Italien",
+      "brand": null,
+      "brand_id": null,
+      "brand_slug": null,
+      "name": "Äpple Kissabel 4-pack Klass1",
+      "name_extra": "Italien, 500 g",
+      "slug": "apple-kissabel-4-pack-klass1",
+      "gross_price": "39.95",
+      "gross_unit_price": "79.90",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/52105c02-824e-4fad-9689-e956689debbb.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x15129fa4ede0a4d6d28b91510e5ac00cc78b155b",
+         "width": 1254,
+         "height": 1254
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/52105c02-824e-4fad-9689-e956689debbb.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x6855954de602bbc7b86488ebbe47c5f887558091",
+         "width": 1254,
+         "height": 1254
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/66862-apple-kissabel-4-pack-klass1/",
+      "front_url": "https://www.mathem.se/se/products/66862-apple-kissabel-4-pack-klass1/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 70377,
+      "full_name": "LA LORRAINE Smörcroissant Fryst 4-p",
+      "brand": "LA LORRAINE",
+      "brand_id": 5110,
+      "brand_slug": "la-lorraine",
+      "name": "Smörcroissant Fryst 4-p",
+      "name_extra": "4 st",
+      "slug": "la-lorraine-smorcroissant-fryst-4-p",
+      "gross_price": "32.95",
+      "gross_unit_price": "137.29",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Fryst",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/frozen.c0e10914d59a.png",
+        "is_important": true,
+        "description": "Detta är en frysvara"
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/bbaa56d3-3066-4137-acc2-8e2be19e514a.jpg?fit=bounds&format=auto&optimize=medium&width=720&s=0x5b57400627a081602b01cb6970d76065ea4b25f2",
+         "width": 1801,
+         "height": 2500
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/bbaa56d3-3066-4137-acc2-8e2be19e514a.jpg?fit=bounds&format=auto&optimize=medium&width=216&s=0x6372b0e0601b99b8fd39ebe3f01603f4a70976b2",
+         "width": 1801,
+         "height": 2500
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/70377-la-lorraine-smorcroissant-fryst-4-p/",
+      "front_url": "https://www.mathem.se/se/products/70377-la-lorraine-smorcroissant-fryst-4-p/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 70266,
+      "full_name": "Rädda Barnen Gåva till Rädda Barnen - Nötkräm",
+      "brand": "Rädda Barnen",
+      "brand_id": 5112,
+      "brand_slug": "radda-barnen",
+      "name": "Gåva till Rädda Barnen - Nötkräm",
+      "name_extra": "1 st",
+      "slug": "radda-barnen-gava-till-radda-barnen-notkram",
+      "gross_price": "11.00",
+      "gross_unit_price": "11.00",
+      "unit_price_quantity_abbreviation": "st",
+      "unit_price_quantity_name": "styck",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/487f18e8-c6cd-4973-bbfb-c61fb8fbad48.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0xf906937d16418f75a37acf40fb6431d3e33d3222",
+         "width": 4032,
+         "height": 2268
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/487f18e8-c6cd-4973-bbfb-c61fb8fbad48.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x0daa8ab85ed4102a54dc25abd0fb65cb67081c70",
+         "width": 4032,
+         "height": 2268
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/70266-radda-barnen-gava-till-radda-barnen-notkram/",
+      "front_url": "https://www.mathem.se/se/products/70266-radda-barnen-gava-till-radda-barnen-notkram/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 6805,
+      "full_name": "Dr. Oetker Baklim",
+      "brand": "Dr. Oetker",
+      "brand_id": 3739,
+      "brand_slug": "dr-oetker",
+      "name": "Baklim",
+      "name_extra": "100 g",
+      "slug": "dr-oetker-baklim",
+      "gross_price": "23.50",
+      "gross_unit_price": "235.00",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/8c487647-b7ab-4a23-add7-5a0efe63927e.jpg?fit=bounds&format=auto&optimize=medium&width=355&s=0xf9df2c6e47e2b50f001ae5acc8d9cbef0ad88dfc",
+         "width": 1545,
+         "height": 4354
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/8c487647-b7ab-4a23-add7-5a0efe63927e.jpg?fit=bounds&format=auto&optimize=medium&width=106&s=0x9033b5f48a6bc76344117e956f19e1498c7dd2bf",
+         "width": 1545,
+         "height": 4354
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/6805-dr-oetker-baklim/",
+      "front_url": "https://www.mathem.se/se/products/6805-dr-oetker-baklim/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 69715,
+      "full_name": "Fazer Karl Fazer Chokladpraliner Crème Brûlée Ask",
+      "brand": "Fazer",
+      "brand_id": 3673,
+      "brand_slug": "fazer",
+      "name": "Karl Fazer Chokladpraliner Crème Brûlée Ask",
+      "name_extra": "228 g",
+      "slug": "fazer-karl-fazer-chokladpraliner-creme-brulee-ask",
+      "gross_price": "56.95",
+      "gross_unit_price": "249.78",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": {
+       "title": "Nyhet",
+       "description_short": null,
+       "accessibility_text": "Ny vara",
+       "display_style": "is_new"
+      },
+      "promotions": [
+       {
+        "title": "Nyhet",
+        "description_short": null,
+        "accessibility_text": "Ny vara",
+        "display_style": "is_new"
+       }
+      ],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [
+       {
+        "type": "pill",
+        "placement": "default",
+        "item": {
+         "label": "Nyhet",
+         "variant": "spotlight-subdued",
+         "size": "extra-small",
+         "accessibility_text": "Ny vara"
+        }
+       }
+      ],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/136892fc-5d49-4501-9ad1-1659146f37ee.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x3f28fc742c0dcdaf05a164f7f496ac8641670613",
+         "width": 4800,
+         "height": 2503
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/136892fc-5d49-4501-9ad1-1659146f37ee.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x2bbc79907dfd87e76607f134dbcf1c18c37d6fd7",
+         "width": 4800,
+         "height": 2503
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/69715-fazer-karl-fazer-chokladpraliner-creme-brulee-ask/",
+      "front_url": "https://www.mathem.se/se/products/69715-fazer-karl-fazer-chokladpraliner-creme-brulee-ask/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 5800,
+      "full_name": "Dr. Oetker Kristyr Vit",
+      "brand": "Dr. Oetker",
+      "brand_id": 3739,
+      "brand_slug": "dr-oetker",
+      "name": "Kristyr Vit",
+      "name_extra": "125 g",
+      "slug": "dr-oetker-kristyr-vit",
+      "gross_price": "23.50",
+      "gross_unit_price": "188.00",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/a3575129-a749-4922-a327-5b7e34125f5f.jpg?fit=bounds&format=auto&optimize=medium&width=338&s=0xbdc114d777d3195b78fa533d53399c8e27158f64",
+         "width": 810,
+         "height": 2400
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/a3575129-a749-4922-a327-5b7e34125f5f.jpg?fit=bounds&format=auto&optimize=medium&width=101&s=0x764db17e9d39c2e31daa1a1ce076d26c062bc5df",
+         "width": 810,
+         "height": 2400
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/5800-dr-oetker-kristyr-vit/",
+      "front_url": "https://www.mathem.se/se/products/5800-dr-oetker-kristyr-vit/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 38227,
+      "full_name": "Gille Pepparkakor Små Hjärtan",
+      "brand": "Gille",
+      "brand_id": 397,
+      "brand_slug": "gille",
+      "name": "Pepparkakor Små Hjärtan",
+      "name_extra": "425 g",
+      "slug": "gille-pepparkakor-sma-hjartan",
+      "gross_price": "25.00",
+      "gross_unit_price": "58.82",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "I'M VEGAN",
+        "image_url": "https://images.mathem.se/prod/certifications/786375c0-3299-474e-b11e-a36043c6409a.jfif?fit=bounds&format=auto&optimize=medium&width=60&s=0x9b272945b52df2fbad1ebfd1014684d2c67e343c",
+        "is_important": false,
+        "description": ""
+       },
+       {
+        "name": "Veganskt",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/vegan.c0a8bf457926.png",
+        "is_important": false,
+        "description": "Varan är vegansk"
+       }
+      ],
+      "currency": "SEK",
+      "discount": {
+       "is_discounted": true,
+       "discount_source": "CAMPAIGN",
+       "discount_id": 432964,
+       "undiscounted_gross_price": "31.50",
+       "undiscounted_gross_unit_price": "74.12",
+       "description_short": "Extrapris",
+       "discount_type": "price_discount",
+       "maximum_quantity": null,
+       "remaining_quantity": null,
+       "active_until": null,
+       "has_related_discount_products": false,
+       "is_silent": null
+      },
+      "promotion": {
+       "title": "Extrapris",
+       "description_short": "Extrapris",
+       "accessibility_text": "Extrapris",
+       "display_style": "regular_discount"
+      },
+      "promotions": [
+       {
+        "title": "Extrapris",
+        "description_short": "Extrapris",
+        "accessibility_text": "Extrapris",
+        "display_style": "regular_discount"
+       }
+      ],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [
+       {
+        "type": "badge",
+        "placement": "on-image",
+        "item": {
+         "label": "Extrapris",
+         "variant": "sale",
+         "size": "extra-small",
+         "accessibility_text": "Extrapris"
+        }
+       }
+      ],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/54bbf588-1608-485c-ae5d-617eac4328b4.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0xf14e2bfa2a91c832c01f46d020c2c8cb919bc3d3",
+         "width": 2742,
+         "height": 2516
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/54bbf588-1608-485c-ae5d-617eac4328b4.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x408fdd58532a12d0727d152efb2f1e186c81a85d",
+         "width": 2742,
+         "height": 2516
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/38227-gille-pepparkakor-sma-hjartan/",
+      "front_url": "https://www.mathem.se/se/products/38227-gille-pepparkakor-sma-hjartan/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 66771,
+      "full_name": "Äpple Pink Lady 4-pack Klass1 Italien",
+      "brand": null,
+      "brand_id": null,
+      "brand_slug": null,
+      "name": "Äpple Pink Lady 4-pack Klass1",
+      "name_extra": "Italien, 600 g",
+      "slug": "apple-pink-lady-4-pack-klass1",
+      "gross_price": "34.95",
+      "gross_unit_price": "58.25",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/e2d63571-97e3-4b8b-ad3c-efd6e7712c1b.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0xf6605538fcd320055d859faf594273f98ceb10af",
+         "width": 2160,
+         "height": 1952
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/e2d63571-97e3-4b8b-ad3c-efd6e7712c1b.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x2692ff8211333fb167348450e5c463eee9c02cca",
+         "width": 2160,
+         "height": 1952
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/66771-apple-pink-lady-4-pack-klass1/",
+      "front_url": "https://www.mathem.se/se/products/66771-apple-pink-lady-4-pack-klass1/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 11269,
+      "full_name": "Mimea AS Hyacint Vit 3-pack Sverige",
+      "brand": "Mimea AS",
+      "brand_id": 3831,
+      "brand_slug": "mimea-as",
+      "name": "Hyacint Vit 3-pack",
+      "name_extra": "Sverige, 3 st",
+      "slug": "mimea-as-hyacint-vit-3-pack",
+      "gross_price": "69.00",
+      "gross_unit_price": "23.00",
+      "unit_price_quantity_abbreviation": "st",
+      "unit_price_quantity_name": "styck",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": {
+       "title": "Nyhet",
+       "description_short": null,
+       "accessibility_text": "Ny vara",
+       "display_style": "is_new"
+      },
+      "promotions": [
+       {
+        "title": "Nyhet",
+        "description_short": null,
+        "accessibility_text": "Ny vara",
+        "display_style": "is_new"
+       }
+      ],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [
+       {
+        "type": "pill",
+        "placement": "default",
+        "item": {
+         "label": "Nyhet",
+         "variant": "spotlight-subdued",
+         "size": "extra-small",
+         "accessibility_text": "Ny vara"
+        }
+       }
+      ],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/29124583-12a9-469a-b332-245da5daf6cd.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0xd98466447350821f7b03d4a973f46c9787763327",
+         "width": 2226,
+         "height": 2226
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/29124583-12a9-469a-b332-245da5daf6cd.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x1474c006e59edf83b012420da3d3f7d678f2241e",
+         "width": 2226,
+         "height": 2226
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/11269-mimea-as-hyacint-vit-3-pack/",
+      "front_url": "https://www.mathem.se/se/products/11269-mimea-as-hyacint-vit-3-pack/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 6775,
+      "full_name": "Johnny's Julsenap Söt & Grov",
+      "brand": "Johnny's",
+      "brand_id": 4576,
+      "brand_slug": "johnnys",
+      "name": "Julsenap Söt & Grov",
+      "name_extra": "315 g",
+      "slug": "johnnys-julsenap-sot-grov",
+      "gross_price": "26.50",
+      "gross_unit_price": "84.13",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/0becb260-3b2f-4700-a360-fa36b150d555.jpg?fit=bounds&format=auto&optimize=medium&width=584&s=0xf27f0c8a508748c6a9929a5930a1b6e082c059d1",
+         "width": 1621,
+         "height": 2774
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/0becb260-3b2f-4700-a360-fa36b150d555.jpg?fit=bounds&format=auto&optimize=medium&width=175&s=0x2a4899d0efe50121a595cb2d7433a9a7541db0a4",
+         "width": 1621,
+         "height": 2774
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/6775-johnnys-julsenap-sot-grov/",
+      "front_url": "https://www.mathem.se/se/products/6775-johnnys-julsenap-sot-grov/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 70288,
+      "full_name": "Pågen Skanörgrova",
+      "brand": "Pågen",
+      "brand_id": 97,
+      "brand_slug": "pagen",
+      "name": "Skanörgrova",
+      "name_extra": "550 g",
+      "slug": "pagen-skanorgrova",
+      "gross_price": "36.95",
+      "gross_unit_price": "67.18",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Färskvarugaranti i 3 dagar",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/expiry-3.b2649eefb5d1.png",
+        "is_important": true,
+        "description": "Färskvarugaranti i 3 dagar"
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/c480ee4f-47d8-477a-91be-6ee139743238.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x8735017deb8cab1d61dd5a89a94b6431d0b6abae",
+         "width": 3139,
+         "height": 2500
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/c480ee4f-47d8-477a-91be-6ee139743238.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0xcf8bc99685f79709a65dca7efc80486c148f657e",
+         "width": 3139,
+         "height": 2500
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/70288-pagen-skanorgrova/",
+      "front_url": "https://www.mathem.se/se/products/70288-pagen-skanorgrova/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 70388,
+      "full_name": "Potatis Jul Klass1 2kg Sverige",
+      "brand": null,
+      "brand_id": null,
+      "brand_slug": null,
+      "name": "Potatis Jul Klass1 2kg",
+      "name_extra": "Sverige, 2000 g",
+      "slug": "potatis-jul-klass1-2kg",
+      "gross_price": "27.95",
+      "gross_unit_price": "13.98",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Färskvarugaranti i 3 dagar",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/expiry-3.b2649eefb5d1.png",
+        "is_important": true,
+        "description": "Färskvarugaranti i 3 dagar"
+       },
+       {
+        "name": "Svenskt Ursprung",
+        "image_url": "https://images.mathem.se/prod/certifications/5e1d6929-a535-499b-9ecc-1a05268df784.jpg?fit=bounds&format=auto&optimize=medium&width=60&s=0x22ece4286f8e58048d8502e8ef95fe53f1665973",
+        "is_important": false,
+        "description": "Svenskt ursprung, minst 70% av artikelns innehåll."
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/19b29be7-3794-44ab-be2c-5828945f6757.jpg?fit=bounds&format=auto&optimize=medium&width=800&s=0x02179488a7a809b4cb81629ec18e67d0126ae15d",
+         "width": 1122,
+         "height": 1402
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/19b29be7-3794-44ab-be2c-5828945f6757.jpg?fit=bounds&format=auto&optimize=medium&width=240&s=0x841e5218d83d0f456a744d5fa3e320b1f88cc62a",
+         "width": 1122,
+         "height": 1402
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/70388-potatis-jul-klass1-2kg/",
+      "front_url": "https://www.mathem.se/se/products/70388-potatis-jul-klass1-2kg/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 50226,
+      "full_name": "Johnny's Skånsk Senap",
+      "brand": "Johnny's",
+      "brand_id": 4576,
+      "brand_slug": "johnnys",
+      "name": "Skånsk Senap",
+      "name_extra": "280 g",
+      "slug": "johnnys-skansk-senap",
+      "gross_price": "26.50",
+      "gross_unit_price": "94.64",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/6915be44-f85f-4a1b-b0b3-2dd5df7c31ad.jpg?fit=bounds&format=auto&optimize=medium&width=584&s=0x31936589f8637a2998e2a39b47fa56b96d44fd34",
+         "width": 1620,
+         "height": 2774
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/6915be44-f85f-4a1b-b0b3-2dd5df7c31ad.jpg?fit=bounds&format=auto&optimize=medium&width=175&s=0x9527a96668d2cbd8648050bcc49febfcea703a83",
+         "width": 1620,
+         "height": 2774
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/50226-johnnys-skansk-senap/",
+      "front_url": "https://www.mathem.se/se/products/50226-johnnys-skansk-senap/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 66322,
+      "full_name": "Lambertz Mozartkulor",
+      "brand": "Lambertz",
+      "brand_id": 4765,
+      "brand_slug": "lambertz",
+      "name": "Mozartkulor",
+      "name_extra": "297 g",
+      "slug": "lambertz-mozartkulor",
+      "gross_price": "57.95",
+      "gross_unit_price": "195.12",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Fairtrade Sourced Ingredient Cocoa",
+        "image_url": "https://images.mathem.se/prod/certifications/5dcbcd2f-4fbf-4e85-8253-ae2536bb1313.png?fit=bounds&format=auto&optimize=medium&width=60&s=0x19f6870af6a7b583295b080239a4bab24ca707e3",
+        "is_important": false,
+        "description": ""
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/87d2341f-ab06-4dc5-a03a-17f5e3074524.jpg?fit=bounds&format=auto&optimize=medium&width=972&s=0xa7115f011776a3b4ea625a843ca021c70ec3e40c",
+         "width": 2334,
+         "height": 2401
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/87d2341f-ab06-4dc5-a03a-17f5e3074524.jpg?fit=bounds&format=auto&optimize=medium&width=292&s=0x4b490de5bf45817990fd29552e7d5c2f36e2b1ac",
+         "width": 2334,
+         "height": 2401
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/66322-lambertz-mozartkulor/",
+      "front_url": "https://www.mathem.se/se/products/66322-lambertz-mozartkulor/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 5247,
+      "full_name": "Scan Julpastej",
+      "brand": "Scan",
+      "brand_id": 109,
+      "brand_slug": "scan",
+      "name": "Julpastej",
+      "name_extra": "200 g",
+      "slug": "scan-julpastej",
+      "gross_price": "18.50",
+      "gross_unit_price": "92.50",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Från Sverige",
+        "image_url": "https://images.mathem.se/prod/certifications/7968cf6d-233c-4876-a819-860952485072.png?fit=bounds&format=auto&optimize=medium&width=60&s=0x0855339f011408d2ed0877723deffa89d2797c26",
+        "is_important": false,
+        "description": ""
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/a0fcf2b6-9938-48b8-a163-47308cd74bfe.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x3720a56144d4b2590fa6e0ad07b40bd418eff056",
+         "width": 3000,
+         "height": 2146
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/a0fcf2b6-9938-48b8-a163-47308cd74bfe.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x16581d9e958b6269313d347cfa2dfe63edd8b106",
+         "width": 3000,
+         "height": 2146
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/5247-scan-julpastej/",
+      "front_url": "https://www.mathem.se/se/products/5247-scan-julpastej/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 66346,
+      "full_name": "Annas Pepparkakor Favoritmix",
+      "brand": "Annas",
+      "brand_id": 1199,
+      "brand_slug": "annas",
+      "name": "Pepparkakor Favoritmix",
+      "name_extra": "275 g",
+      "slug": "annas-pepparkakor-favoritmix",
+      "gross_price": "33.95",
+      "gross_unit_price": "123.45",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/9961f196-ccc9-4f3c-8207-b6d664336430.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0xf0b5e1f6b0720181c702aa4451f29911e3b4d65f",
+         "width": 2400,
+         "height": 1630
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/9961f196-ccc9-4f3c-8207-b6d664336430.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x4e96603b5725c7b4e4ff2f4b936e476e05d9d6a2",
+         "width": 2400,
+         "height": 1630
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/66346-annas-pepparkakor-favoritmix/",
+      "front_url": "https://www.mathem.se/se/products/66346-annas-pepparkakor-favoritmix/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 6427,
+      "full_name": "Finn Crisp Rågsnacks Pepparkaka",
+      "brand": "Finn Crisp",
+      "brand_id": 533,
+      "brand_slug": "finn-crisp",
+      "name": "Rågsnacks Pepparkaka",
+      "name_extra": "150 g",
+      "slug": "finn-crisp-ragsnacks-pepparkaka",
+      "gross_price": "26.95",
+      "gross_unit_price": "179.67",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/041c2f7f-33c0-4193-b162-12f9e4f94126.jpg?fit=bounds&format=auto&optimize=medium&width=833&s=0x4f47bdb6fe89894a95f8f932fb8d0c3a52cd7103",
+         "width": 2358,
+         "height": 2832
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/041c2f7f-33c0-4193-b162-12f9e4f94126.jpg?fit=bounds&format=auto&optimize=medium&width=250&s=0xdb88ec5cd6ee7547e948b6d0d553fac16c30bf34",
+         "width": 2358,
+         "height": 2832
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/6427-finn-crisp-ragsnacks-pepparkaka/",
+      "front_url": "https://www.mathem.se/se/products/6427-finn-crisp-ragsnacks-pepparkaka/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 69734,
+      "full_name": "PÄNDY Berry Canes",
+      "brand": "PÄNDY",
+      "brand_id": 4888,
+      "brand_slug": "pandy",
+      "name": "Berry Canes",
+      "name_extra": "50 g",
+      "slug": "pandy-berry-canes",
+      "gross_price": "17.93",
+      "gross_unit_price": "358.60",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/5510c198-9104-478b-985f-c8e8e0a49a94.jpg?fit=bounds&format=auto&optimize=medium&width=928&s=0x3a6bcba34993bd6c56acf9a69a4035877c8bcd47",
+         "width": 3367,
+         "height": 3628
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/5510c198-9104-478b-985f-c8e8e0a49a94.jpg?fit=bounds&format=auto&optimize=medium&width=278&s=0x341672aea1a79eed16c166d5851cebeb1f83d0c1",
+         "width": 3367,
+         "height": 3628
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/69734-pandy-berry-canes/",
+      "front_url": "https://www.mathem.se/se/products/69734-pandy-berry-canes/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 9886,
+      "full_name": "Pågen Vörtbröd utan Russin",
+      "brand": "Pågen",
+      "brand_id": 97,
+      "brand_slug": "pagen",
+      "name": "Vörtbröd utan Russin",
+      "name_extra": "500 g",
+      "slug": "pagen-vortbrod-utan-russin",
+      "gross_price": "37.50",
+      "gross_unit_price": "75.00",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Färskvarugaranti i 3 dagar",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/expiry-3.b2649eefb5d1.png",
+        "is_important": true,
+        "description": "Färskvarugaranti i 3 dagar"
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/65ee950a-173e-4e14-95e5-772d89426565.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x6c62c9f13920e0de3a5e45e31c497acf47e02ee1",
+         "width": 2846,
+         "height": 2107
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/65ee950a-173e-4e14-95e5-772d89426565.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0xf01ce96f1f995163e1e6a9f889360eb41d301348",
+         "width": 2846,
+         "height": 2107
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/9886-pagen-vortbrod-utan-russin/",
+      "front_url": "https://www.mathem.se/se/products/9886-pagen-vortbrod-utan-russin/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 64062,
+      "full_name": "Jakobsdals Bror Jakobs Julskinka Lättrökt",
+      "brand": "Jakobsdals",
+      "brand_id": 399,
+      "brand_slug": "jakobsdals",
+      "name": "Bror Jakobs Julskinka Lättrökt",
+      "name_extra": "100 g",
+      "slug": "jakobsdals-bror-jakobs-julskinka-lattrokt",
+      "gross_price": "30.95",
+      "gross_unit_price": "309.50",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Färskvarugaranti i 6 dagar",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/expiry-6.1deeb099efd9.png",
+        "is_important": true,
+        "description": "Färskvarugaranti i 6 dagar"
+       },
+       {
+        "name": "Kött från Sverige",
+        "image_url": "https://images.mathem.se/prod/certifications/c8484453-5df7-4d4f-adbf-f407e14564b0.png?fit=bounds&format=auto&optimize=medium&width=56&s=0xeb0ea96291d8a29787176e3f48c9bdae89461349",
+        "is_important": false,
+        "description": ""
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/f4e1f8b3-b210-4480-825c-61d1f33a504a.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x884f12c8d815f5760449be21b5057b324e9b8002",
+         "width": 3150,
+         "height": 1830
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/f4e1f8b3-b210-4480-825c-61d1f33a504a.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x5683ed147545b6af8b1c328c4b0f2ba36a34ccdf",
+         "width": 3150,
+         "height": 1830
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/64062-jakobsdals-bror-jakobs-julskinka-lattrokt/",
+      "front_url": "https://www.mathem.se/se/products/64062-jakobsdals-bror-jakobs-julskinka-lattrokt/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 9185,
+      "full_name": "Scan Svensk Julprinskorv Utan Skinn",
+      "brand": "Scan",
+      "brand_id": 109,
+      "brand_slug": "scan",
+      "name": "Svensk Julprinskorv Utan Skinn",
+      "name_extra": "600 g",
+      "slug": "scan-svensk-julprinskorv-utan-skinn",
+      "gross_price": "54.95",
+      "gross_unit_price": "91.58",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Färskvarugaranti i 6 dagar",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/expiry-6.1deeb099efd9.png",
+        "is_important": true,
+        "description": "Färskvarugaranti i 6 dagar"
+       },
+       {
+        "name": "Kött från Sverige",
+        "image_url": "https://images.mathem.se/prod/certifications/c8484453-5df7-4d4f-adbf-f407e14564b0.png?fit=bounds&format=auto&optimize=medium&width=56&s=0xeb0ea96291d8a29787176e3f48c9bdae89461349",
+        "is_important": false,
+        "description": ""
+       },
+       {
+        "name": "Lactose free",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/lactose-free.e8340100b1ab.png",
+        "is_important": false,
+        "description": "Varan är laktosfri"
+       },
+       {
+        "name": "Gluten free",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/gluten-free.c0e6d505af85.png",
+        "is_important": false,
+        "description": "Varan är glutenfri"
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/b4478a88-6970-40c6-92b1-6e1591be1d1b.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x838edb685d990a37389dae632ea4d0a4e87d5fed",
+         "width": 3000,
+         "height": 1764
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/b4478a88-6970-40c6-92b1-6e1591be1d1b.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x5394e3acb9bd7cc0a434ef1425c5b4603db3a876",
+         "width": 3000,
+         "height": 1764
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/9185-scan-svensk-julprinskorv-utan-skinn/",
+      "front_url": "https://www.mathem.se/se/products/9185-scan-svensk-julprinskorv-utan-skinn/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 69692,
+      "full_name": "Gille Saffranskakdeg",
+      "brand": "Gille",
+      "brand_id": 397,
+      "brand_slug": "gille",
+      "name": "Saffranskakdeg",
+      "name_extra": "500 g",
+      "slug": "gille-saffranskakdeg",
+      "gross_price": "29.00",
+      "gross_unit_price": "58.00",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "I'M VEGAN",
+        "image_url": "https://images.mathem.se/prod/certifications/786375c0-3299-474e-b11e-a36043c6409a.jfif?fit=bounds&format=auto&optimize=medium&width=60&s=0x9b272945b52df2fbad1ebfd1014684d2c67e343c",
+        "is_important": false,
+        "description": ""
+       }
+      ],
+      "currency": "SEK",
+      "discount": {
+       "is_discounted": true,
+       "discount_source": "CAMPAIGN",
+       "discount_id": 465651,
+       "undiscounted_gross_price": "36.95",
+       "undiscounted_gross_unit_price": "73.90",
+       "description_short": "Extrapris",
+       "discount_type": "price_discount",
+       "maximum_quantity": null,
+       "remaining_quantity": null,
+       "active_until": null,
+       "has_related_discount_products": false,
+       "is_silent": null
+      },
+      "promotion": {
+       "title": "Extrapris",
+       "description_short": "Extrapris",
+       "accessibility_text": "Extrapris",
+       "display_style": "regular_discount"
+      },
+      "promotions": [
+       {
+        "title": "Extrapris",
+        "description_short": "Extrapris",
+        "accessibility_text": "Extrapris",
+        "display_style": "regular_discount"
+       },
+       {
+        "title": "Nyhet",
+        "description_short": null,
+        "accessibility_text": "Ny vara",
+        "display_style": "is_new"
+       }
+      ],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [
+       {
+        "type": "badge",
+        "placement": "on-image",
+        "item": {
+         "label": "Extrapris",
+         "variant": "sale",
+         "size": "extra-small",
+         "accessibility_text": "Extrapris"
+        }
+       },
+       {
+        "type": "pill",
+        "placement": "default",
+        "item": {
+         "label": "Nyhet",
+         "variant": "spotlight-subdued",
+         "size": "extra-small",
+         "accessibility_text": "Ny vara"
+        }
+       }
+      ],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/36633352-147e-4abd-b7b4-dbe91ea9ccdc.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0xbe65e233050189335aa8d5d75b5a463e38238ec5",
+         "width": 4600,
+         "height": 2675
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/36633352-147e-4abd-b7b4-dbe91ea9ccdc.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0xdbe975fa2c9bc518d023b069f57987f548d8fca3",
+         "width": 4600,
+         "height": 2675
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/69692-gille-saffranskakdeg/",
+      "front_url": "https://www.mathem.se/se/products/69692-gille-saffranskakdeg/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 14974,
+      "full_name": "Rydbergs Sillsallad",
+      "brand": "Rydbergs",
+      "brand_id": 561,
+      "brand_slug": "rydbergs",
+      "name": "Sillsallad",
+      "name_extra": "350 g",
+      "slug": "rydbergs-sillsallad",
+      "gross_price": "30.95",
+      "gross_unit_price": "88.43",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Färskvarugaranti i 6 dagar",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/expiry-6.1deeb099efd9.png",
+        "is_important": true,
+        "description": "Färskvarugaranti i 6 dagar"
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/c731e647-b2e6-4150-82f4-f7482b681d55.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x69984c071f14f75a4c76a2992fbe68c480511401",
+         "width": 2600,
+         "height": 1628
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/c731e647-b2e6-4150-82f4-f7482b681d55.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x12be327c3047b269064e238134a81f83eb4b3fe7",
+         "width": 2600,
+         "height": 1628
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/14974-rydbergs-sillsallad/",
+      "front_url": "https://www.mathem.se/se/products/14974-rydbergs-sillsallad/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 11250,
+      "full_name": "Mimea AS Hyacintmix 3-pack Sverige",
+      "brand": "Mimea AS",
+      "brand_id": 3831,
+      "brand_slug": "mimea-as",
+      "name": "Hyacintmix 3-pack",
+      "name_extra": "Sverige, 3 st",
+      "slug": "mimea-as-hyacintmix-3-pack",
+      "gross_price": "69.00",
+      "gross_unit_price": "23.00",
+      "unit_price_quantity_abbreviation": "st",
+      "unit_price_quantity_name": "styck",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": {
+       "title": "Nyhet",
+       "description_short": null,
+       "accessibility_text": "Ny vara",
+       "display_style": "is_new"
+      },
+      "promotions": [
+       {
+        "title": "Nyhet",
+        "description_short": null,
+        "accessibility_text": "Ny vara",
+        "display_style": "is_new"
+       }
+      ],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [
+       {
+        "type": "pill",
+        "placement": "default",
+        "item": {
+         "label": "Nyhet",
+         "variant": "spotlight-subdued",
+         "size": "extra-small",
+         "accessibility_text": "Ny vara"
+        }
+       }
+      ],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/c05d2973-d481-47ae-98dd-40604d3b5fd7.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0xe5236e736429bc48708d7ed0442410a9d6bc283b",
+         "width": 1644,
+         "height": 1508
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/c05d2973-d481-47ae-98dd-40604d3b5fd7.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x2479e4c15ae6c3f50b9a4b2f16f87ce1110c86b2",
+         "width": 1644,
+         "height": 1508
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/11250-mimea-as-hyacintmix-3-pack/",
+      "front_url": "https://www.mathem.se/se/products/11250-mimea-as-hyacintmix-3-pack/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 70176,
+      "full_name": "Gotlandschips Creamy Jalapeño",
+      "brand": "Gotlandschips",
+      "brand_id": 1459,
+      "brand_slug": "gotlandschips",
+      "name": "Gotlandschips Creamy Jalapeño",
+      "name_extra": "150 g",
+      "slug": "gotlandschips-gotlandschips-creamy-jalapeno",
+      "gross_price": "27.95",
+      "gross_unit_price": "186.33",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": {
+       "title": "Nyhet",
+       "description_short": null,
+       "accessibility_text": "Ny vara",
+       "display_style": "is_new"
+      },
+      "promotions": [
+       {
+        "title": "Nyhet",
+        "description_short": null,
+        "accessibility_text": "Ny vara",
+        "display_style": "is_new"
+       }
+      ],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [
+       {
+        "type": "pill",
+        "placement": "default",
+        "item": {
+         "label": "Nyhet",
+         "variant": "spotlight-subdued",
+         "size": "extra-small",
+         "accessibility_text": "Ny vara"
+        }
+       }
+      ],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/1453a08f-c1ff-4e90-890b-3c2b18d23107.jpg?fit=bounds&format=auto&optimize=medium&width=615&s=0x41a4b71d04af8b580744e2cfce3f9b49b685f12b",
+         "width": 1956,
+         "height": 3178
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/1453a08f-c1ff-4e90-890b-3c2b18d23107.jpg?fit=bounds&format=auto&optimize=medium&width=185&s=0xb851d7ac03dcacee11df4d840b6766ac047e0896",
+         "width": 1956,
+         "height": 3178
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/70176-gotlandschips-gotlandschips-creamy-jalapeno/",
+      "front_url": "https://www.mathem.se/se/products/70176-gotlandschips-gotlandschips-creamy-jalapeno/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 28794,
+      "full_name": "Apelsin EKO \"Navelinas\" Klass1 Spanien",
+      "brand": null,
+      "brand_id": null,
+      "brand_slug": null,
+      "name": "Apelsin EKO \"Navelinas\" Klass1",
+      "name_extra": "Spanien, 750 g",
+      "slug": "apelsin-eko-navelinas-klass1",
+      "gross_price": "39.95",
+      "gross_unit_price": "53.27",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Ekologiskt",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/organic.8cd2f16bb368.png",
+        "is_important": false,
+        "description": "Varan är ekologisk"
+       },
+       {
+        "name": "EU Organic Farming",
+        "image_url": "https://images.mathem.se/prod/certifications/4fbc23ed-5708-48c8-8c94-f920db9077f5.jpg?fit=bounds&format=auto&optimize=medium&width=60&s=0x9ed0741140e13cefa525cf1c3b00a7b044bc213c",
+        "is_important": false,
+        "description": ""
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/6b40daa2-3094-4526-9b6d-0a70ed6a4d8a.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x3f705efe8e1742b8ab31216df5568c96fef10f79",
+         "width": 2546,
+         "height": 2546
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/6b40daa2-3094-4526-9b6d-0a70ed6a4d8a.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x644ff6c0b8293b9b10821df95f6eca9b500fd42c",
+         "width": 2546,
+         "height": 2546
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/28794-apelsin-eko-navelinas-klass1/",
+      "front_url": "https://www.mathem.se/se/products/28794-apelsin-eko-navelinas-klass1/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 26964,
+      "full_name": "Scan Kallrökt Julkorv",
+      "brand": "Scan",
+      "brand_id": 109,
+      "brand_slug": "scan",
+      "name": "Kallrökt Julkorv",
+      "name_extra": "375 g",
+      "slug": "scan-kallrokt-julkorv",
+      "gross_price": "47.95",
+      "gross_unit_price": "127.87",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Färskvarugaranti i 6 dagar",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/expiry-6.1deeb099efd9.png",
+        "is_important": true,
+        "description": "Färskvarugaranti i 6 dagar"
+       },
+       {
+        "name": "Kött från Sverige",
+        "image_url": "https://images.mathem.se/prod/certifications/c8484453-5df7-4d4f-adbf-f407e14564b0.png?fit=bounds&format=auto&optimize=medium&width=56&s=0xeb0ea96291d8a29787176e3f48c9bdae89461349",
+        "is_important": false,
+        "description": ""
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/5ca41e58-38cc-4f93-9209-117cf11c886b.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0xe047e254715d6f342a327485482f4462c039d777",
+         "width": 3000,
+         "height": 1883
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/5ca41e58-38cc-4f93-9209-117cf11c886b.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0xe0366dc576f0ac6d42c3092aa64a14f43d07104a",
+         "width": 3000,
+         "height": 1883
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/26964-scan-kallrokt-julkorv/",
+      "front_url": "https://www.mathem.se/se/products/26964-scan-kallrokt-julkorv/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 4736,
+      "full_name": "Citroner i nät Klass1 Spanien",
+      "brand": null,
+      "brand_id": null,
+      "brand_slug": null,
+      "name": "Citroner i nät Klass1",
+      "name_extra": "Spanien, 500 g",
+      "slug": "citroner-i-nat-klass1",
+      "gross_price": "17.95",
+      "gross_unit_price": "35.90",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/0845bcc8-a2a8-47f5-b66d-15c5b74a2072.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x25a262094fa9e24d4c885c78221d807c9c89eb1b",
+         "width": 2558,
+         "height": 2557
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/0845bcc8-a2a8-47f5-b66d-15c5b74a2072.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x9bf6faba7d1c54bf0121ccc125dde4194ae78e8e",
+         "width": 2558,
+         "height": 2557
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/4736-citroner-i-nat-klass1/",
+      "front_url": "https://www.mathem.se/se/products/4736-citroner-i-nat-klass1/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 70363,
+      "full_name": "Bibigo Soup Dumplings Kimchi & Kyckling Fryst",
+      "brand": "Bibigo",
+      "brand_id": 4940,
+      "brand_slug": "bibigo",
+      "name": "Soup Dumplings Kimchi & Kyckling Fryst",
+      "name_extra": "252 g",
+      "slug": "bibigo-soup-dumplings-kimchi-kyckling-fryst",
+      "gross_price": "54.95",
+      "gross_unit_price": "218.06",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Fryst",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/frozen.c0e10914d59a.png",
+        "is_important": true,
+        "description": "Detta är en frysvara"
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/a16b2f30-5d47-40f1-a57d-889fcb656784.jpg?fit=bounds&format=auto&optimize=medium&width=960&s=0xa46c2851236c1ce7b32cae07bd4abd93d0d74d55",
+         "width": 2420,
+         "height": 2520
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/a16b2f30-5d47-40f1-a57d-889fcb656784.jpg?fit=bounds&format=auto&optimize=medium&width=288&s=0x29950162b62a09ad98487a443478577ea3bcf151",
+         "width": 2420,
+         "height": 2520
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/70363-bibigo-soup-dumplings-kimchi-kyckling-fryst/",
+      "front_url": "https://www.mathem.se/se/products/70363-bibigo-soup-dumplings-kimchi-kyckling-fryst/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 11314,
+      "full_name": "Kung Oscar Pepparkaka Välkryddad",
+      "brand": "Kung Oscar",
+      "brand_id": 1557,
+      "brand_slug": "kung-oscar",
+      "name": "Pepparkaka Välkryddad",
+      "name_extra": "300 g",
+      "slug": "kung-oscar-pepparkaka-valkryddad",
+      "gross_price": "69.95",
+      "gross_unit_price": "233.17",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/b97e468a-f9bf-4109-823b-60df4a88d70c.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0xef36103c21fed35238e5cc4cead675585b483303",
+         "width": 2401,
+         "height": 1492
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/b97e468a-f9bf-4109-823b-60df4a88d70c.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0xad12737e7c3dd5fbfd52d9447be8bb3c74380f2d",
+         "width": 2401,
+         "height": 1492
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/11314-kung-oscar-pepparkaka-valkryddad/",
+      "front_url": "https://www.mathem.se/se/products/11314-kung-oscar-pepparkaka-valkryddad/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 1795,
+      "full_name": "Scan Svensk Färdigkokt Julskinka Rökt Viktspann 1,2kg - 1,8kg",
+      "brand": "Scan",
+      "brand_id": 109,
+      "brand_slug": "scan",
+      "name": "Svensk Färdigkokt Julskinka Rökt",
+      "name_extra": "Viktspann 1,2kg - 1,8kg, ca 1675 g",
+      "slug": "scan-svensk-fardigkokt-julskinka-rokt-viktspann-12",
+      "gross_price": "174.00",
+      "gross_unit_price": "103.88",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [
+       {
+        "name": "Färskvarugaranti i 6 dagar",
+        "image_url": "https://www.mathem.se/static/products/img/classifier_icons/expiry-6.1deeb099efd9.png",
+        "is_important": true,
+        "description": "Färskvarugaranti i 6 dagar"
+       },
+       {
+        "name": "Kött från Sverige",
+        "image_url": "https://images.mathem.se/prod/certifications/c8484453-5df7-4d4f-adbf-f407e14564b0.png?fit=bounds&format=auto&optimize=medium&width=56&s=0xeb0ea96291d8a29787176e3f48c9bdae89461349",
+        "is_important": false,
+        "description": ""
+       }
+      ],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/f5b419ec-18f0-4714-b04e-8ee635b2fde4.jpg?fit=bounds&format=auto&optimize=medium&width=549&s=0x00447ebd36a3004e2a1ab64814106933d85d028d",
+         "width": 1646,
+         "height": 3000
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/f5b419ec-18f0-4714-b04e-8ee635b2fde4.jpg?fit=bounds&format=auto&optimize=medium&width=165&s=0x51772db80f7d02e728944cc40c91b458d1771427",
+         "width": 1646,
+         "height": 3000
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/1795-scan-svensk-fardigkokt-julskinka-rokt-viktspann-12/",
+      "front_url": "https://www.mathem.se/se/products/1795-scan-svensk-fardigkokt-julskinka-rokt-viktspann-12/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 64079,
+      "full_name": "Hedlundgruppen Ballonger 25cm Mixat Guld Metallic & Vit Pärlemor",
+      "brand": "Hedlundgruppen",
+      "brand_id": 44,
+      "brand_slug": "hedlundgruppen",
+      "name": "Ballonger 25cm Mixat Guld Metallic & Vit Pärlemor",
+      "name_extra": "10 st",
+      "slug": "hedlundgruppen-ballonger-25cm-mixat-guld-metallic",
+      "gross_price": "39.95",
+      "gross_unit_price": "39.95",
+      "unit_price_quantity_abbreviation": "st",
+      "unit_price_quantity_name": "styck",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/d5d34b79-1ab1-4d93-a7da-7e186bc3d850.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x2858a83944f2e42dc5632193126b00aafb9dd448",
+         "width": 3574,
+         "height": 2118
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/d5d34b79-1ab1-4d93-a7da-7e186bc3d850.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0xbcbcb34115da26615b807244d509478f8e9ae537",
+         "width": 3574,
+         "height": 2118
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/64079-hedlundgruppen-ballonger-25cm-mixat-guld-metallic/",
+      "front_url": "https://www.mathem.se/se/products/64079-hedlundgruppen-ballonger-25cm-mixat-guld-metallic/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 8274,
+      "full_name": "Kavli Grädd Ädelost",
+      "brand": "Kavli",
+      "brand_id": 205,
+      "brand_slug": "kavli",
+      "name": "Grädd Ädelost",
+      "name_extra": "175 g",
+      "slug": "kavli-gradd-adelost",
+      "gross_price": "34.95",
+      "gross_unit_price": "199.71",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/dba89ce7-3dbf-4bb6-b551-ef0fd812b054.jpg?fit=bounds&format=auto&optimize=medium&width=302&s=0x621f7147caa7ce9019d929c5e2a2078fa96b60c6",
+         "width": 1414,
+         "height": 4684
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/dba89ce7-3dbf-4bb6-b551-ef0fd812b054.jpg?fit=bounds&format=auto&optimize=medium&width=91&s=0x4428c615c0dcafdb6c75ddfcd8c396b116390b4b",
+         "width": 1414,
+         "height": 4684
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/8274-kavli-gradd-adelost/",
+      "front_url": "https://www.mathem.se/se/products/8274-kavli-gradd-adelost/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 70371,
+      "full_name": "Hedlundgruppen Påse Christmas Time Mellan 175x100x230mm FSC",
+      "brand": "Hedlundgruppen",
+      "brand_id": 44,
+      "brand_slug": "hedlundgruppen",
+      "name": "Påse Christmas Time Mellan 175x100x230mm FSC",
+      "name_extra": "1 st",
+      "slug": "hedlundgruppen-pase-christmas-time-mellan-175x100x",
+      "gross_price": "24.95",
+      "gross_unit_price": "24.95",
+      "unit_price_quantity_abbreviation": "st",
+      "unit_price_quantity_name": "styck",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/c9d12766-8711-407b-b06d-6f1cfd55fb8e.jpg?fit=bounds&format=auto&optimize=medium&width=515&s=0xef18192b61060059620f1e1ebcd8aa79ff7586de",
+         "width": 1533,
+         "height": 2978
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/c9d12766-8711-407b-b06d-6f1cfd55fb8e.jpg?fit=bounds&format=auto&optimize=medium&width=154&s=0xfbdf448d741ad9bf5a9efe2f28345922ff0fb5c1",
+         "width": 1533,
+         "height": 2978
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/70371-hedlundgruppen-pase-christmas-time-mellan-175x100x/",
+      "front_url": "https://www.mathem.se/se/products/70371-hedlundgruppen-pase-christmas-time-mellan-175x100x/"
+     }
+    },
+    {
+     "item_type": "product",
+     "item": {
+      "id": 66333,
+      "full_name": "Fazer Dumle Winter Mix",
+      "brand": "Fazer",
+      "brand_id": 3673,
+      "brand_slug": "fazer",
+      "name": "Dumle Winter Mix",
+      "name_extra": "180 g",
+      "slug": "fazer-dumle-winter-mix",
+      "gross_price": "32.50",
+      "gross_unit_price": "180.56",
+      "unit_price_quantity_abbreviation": "kg",
+      "unit_price_quantity_name": "kilogram",
+      "client_classifiers": [],
+      "currency": "SEK",
+      "discount": null,
+      "promotion": null,
+      "promotions": [],
+      "availability": {
+       "is_available": true,
+       "description": "",
+       "description_short": "",
+       "code": "available"
+      },
+      "metadata": {
+       "is_sponsor_labeled": null,
+       "source_uuid": "3ab915be-2e35-48fd-9d31-fd5c0d79d666",
+       "is_promoted": null,
+       "placement_id": null
+      },
+      "is_exempt_from_third_party_marketing": false,
+      "bonus_info": null,
+      "pills": [],
+      "images": [
+       {
+        "large": {
+         "url": "https://images.mathem.se/prod/local_products/fd30007a-e8f5-41bc-ae5b-6b2db07c15a9.jpg?fit=bounds&format=auto&optimize=medium&width=699&s=0x71f8d6e2854833494d701b97baa9bc2175b9c42a",
+         "width": 2904,
+         "height": 4152
+        },
+        "thumbnail": {
+         "url": "https://images.mathem.se/prod/local_products/fd30007a-e8f5-41bc-ae5b-6b2db07c15a9.jpg?fit=bounds&format=auto&optimize=medium&width=210&s=0x24cfb68888e94ac3d39ac10bbb1f0d595456e986",
+         "width": 2904,
+         "height": 4152
+        },
+        "variant": "main"
+       }
+      ],
+      "provider": "internal",
+      "absolute_url": "/se/products/66333-fazer-dumle-winter-mix/",
+      "front_url": "https://www.mathem.se/se/products/66333-fazer-dumle-winter-mix/"
+     }
+    }
+   ],
+   "info_modal": null
+  }
+ ],
+ "provider": "internal",
+ "show_push_notification_dialog": false,
+ "description": null,
+ "metadata": null,
+ "onboarding": null,
+ "info_modal": null
+}

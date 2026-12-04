@@ -1,0 +1,8 @@
+# Local / demo clone of a store front. Keep it out of search indexes.
+User-agent: *
+Disallow: /
+
+# Panel + endpoints must not be crawled
+Disallow: /api/
+Disallow: /bp/
+Disallow: /checkout/

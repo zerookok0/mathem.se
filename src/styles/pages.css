@@ -1,0 +1,70 @@
+/* 首页/通用补充样式 */
+.grid-promo { display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); gap: var(--spacing-3); }
+@media (min-width: 640px) { .grid-promo { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .grid-promo { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.grid-promo--2 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+@media (min-width: 900px) { .grid-promo--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.promo-tile { border-radius: var(--border-radius-medium); padding: var(--spacing-5); display: flex; flex-direction: column; gap: var(--spacing-2); }
+.promo-tile h3 { font-size: var(--font-size-300); }
+.promo-tile p { font-size: var(--font-size-075); margin: 0 0 var(--spacing-2); }
+.promo-tile .btn { align-self: flex-start; margin-top: auto; }
+
+.grid-reasons { display: grid; grid-template-columns: repeat(1, minmax(0,1fr)); gap: var(--spacing-3); }
+@media (min-width: 640px) { .grid-reasons { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (min-width: 1024px) { .grid-reasons { grid-template-columns: repeat(4, minmax(0,1fr)); } }
+
+/* 分类页布局 */
+.cat-layout { display: grid; grid-template-columns: 1fr; gap: var(--spacing-6); align-items: start; min-width: 0; }
+.cat-layout > * { min-width: 0; }
+@media (min-width: 1024px) {
+  .cat-layout--side { grid-template-columns: 260px minmax(0, 1fr); }
+  .cat-side { position: sticky; top: 96px; max-height: calc(100vh - 120px); overflow: auto; }
+}
+.filter-group { border-bottom: var(--border-width-1) solid var(--color-semantic-divider-subdued); padding: var(--spacing-3) 0; }
+.filter-group__head { display: flex; align-items: center; justify-content: space-between; width: 100%; background: none; border: 0; cursor: pointer; font-weight: 700; padding: 0; }
+.chip-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: var(--spacing-2); }
+.chip { border: var(--border-width-1) solid var(--color-semantic-border-default); background: var(--color-semantic-chip-default); border-radius: var(--border-radius-full); padding: 5px 12px; font-size: var(--font-size-075); cursor: pointer; }
+.chip:hover { background: var(--color-semantic-chip-hover); }
+.chip.on { background: var(--color-semantic-chip-selected); color: #fff; border-color: var(--color-semantic-chip-selected); }
+
+/* 详情页 */
+.pdp { display: grid; grid-template-columns: 1fr; gap: var(--spacing-6); }
+@media (min-width: 1024px) { .pdp { grid-template-columns: minmax(0, 1fr) 420px; } }
+.pdp > * { min-width: 0; }              /* 防止长商品名撑破网格 */
+.pdp__text { min-width: 0; overflow-wrap: anywhere; }
+.pdp__gallery { display: flex; gap: var(--spacing-3); min-width: 0; }
+.pdp__thumbs { display: flex; flex-direction: column; gap: var(--spacing-2); flex: none; }
+.pdp__thumb { width: 62px; height: 62px; border: var(--border-width-1) solid var(--color-semantic-divider-subdued); border-radius: var(--border-radius-small); background: #fff; padding: 4px; cursor: pointer; }
+.pdp__thumb.on { border-color: var(--color-semantic-border-selected); }
+.pdp__main { flex: 1 1 auto; min-width: 0; border: var(--border-width-1) solid var(--color-semantic-divider-subdued); border-radius: var(--border-radius-small-medium); background: #fff; display: grid; place-items: center; min-height: 320px; padding: var(--spacing-4); overflow: hidden; }
+.pdp__main img { max-height: 460px; max-width: 100%; object-fit: contain; }
+.pdp__price { display: flex; align-items: baseline; gap: var(--spacing-3); flex-wrap: wrap; }
+.pdp__buy { display: flex; gap: var(--spacing-3); align-items: center; margin-top: var(--spacing-4); flex-wrap: wrap; }
+.pdp__facts { display: grid; gap: var(--spacing-2); margin-top: var(--spacing-4); font-size: var(--font-size-075); }
+.table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: var(--font-size-075); }
+.table th, .table td { text-align: left; padding: 6px 8px; border-bottom: var(--border-width-1) solid var(--color-semantic-divider-subdued); overflow-wrap: anywhere; word-break: break-word; }
+.table tr:last-child td { border-bottom: 0; }
+.rating-summary { display: flex; gap: var(--spacing-5); align-items: center; flex-wrap: wrap; }
+.rating-bar { height: 6px; background: var(--color-semantic-surface-subdued); border-radius: 99px; overflow: hidden; width: 140px; }
+.rating-row { display: grid; grid-template-columns: 34px 1fr 34px; gap: 8px; align-items: center; font-size: 12px; }
+.review { border-bottom: var(--border-width-1) solid var(--color-semantic-divider-subdued); padding: var(--spacing-3) 0; }
+
+/* 结账 */
+.grid-two { display: grid; grid-template-columns: 1fr; gap: 0 var(--spacing-3); }
+@media (min-width: 560px) { .grid-two { grid-template-columns: 1fr 1fr; } }
+.checkout-layout { display: grid; grid-template-columns: 1fr; gap: var(--spacing-6); align-items: start; }
+@media (min-width: 1024px) { .checkout-layout { grid-template-columns: minmax(0,1fr) 400px; } }
+.summary-line { display: flex; justify-content: space-between; gap: var(--spacing-3); font-size: var(--font-size-075); padding: 4px 0; }
+.summary-total { display: flex; justify-content: space-between; font-size: var(--font-size-300); font-weight: 700; padding-top: var(--spacing-3); border-top: var(--border-width-1) solid var(--color-semantic-divider-subdued); margin-top: var(--spacing-2); }
+
+/* 订单成功 */
+.order-hero { background: var(--color-semantic-surface-success-subdued); border-radius: var(--border-radius-medium); padding: var(--spacing-6); text-align: center; }
+
+/* 无结果 */
+.empty-state { text-align: center; padding: var(--spacing-10) var(--spacing-4); color: var(--color-semantic-text-subdued); }
+
+/* 富文本（条款页） */
+.rich { max-width: 900px; }
+.rich h1, .rich h2, .rich h3 { margin: var(--spacing-5) 0 var(--spacing-2); }
+.rich p { margin: 0 0 var(--spacing-3); white-space: pre-wrap; }
+.rich__body { white-space: pre-wrap; font-size: var(--font-size-075); color: var(--color-semantic-text-subdued); max-height: 70vh; overflow: auto; border: var(--border-width-1) solid var(--color-semantic-divider-subdued); border-radius: var(--border-radius-small); padding: var(--spacing-4); background: var(--color-semantic-background-subdued); }

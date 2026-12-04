@@ -1,0 +1,226 @@
+/* ==========================================================================
+   Mathem 设计系统令牌 —— 数值全部取自原站线上 CSS（Tienda web-application）
+   ========================================================================== */
+:root {
+  /* ---- 字体 ---- */
+  --font-family-main-name: 'ABCGinto', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-family-title-name: 'ABCGintoNord', 'ABCGinto', system-ui, sans-serif;
+  --font-family-main-weight-regular: 400;
+  --font-family-main-weight-bold: 600;
+  --font-family-main-weight-extra-bold: 700;
+  --font-family-title-weight-bold: 700;
+
+  /* ---- 字号 ---- */
+  --font-size-000: 0px;
+  --font-size-050: 12px;
+  --font-size-075: 14px;
+  --font-size-100: 16px;
+  --font-size-200: 18px;
+  --font-size-300: 20px;
+  --font-size-400: 22px;
+  --font-size-500: 25px;
+  --font-size-600: 28px;
+  --font-size-700: 32px;
+  --font-size-800: 36px;
+  --font-size-900: 41px;
+
+  /* ---- 行高 ---- */
+  --line-height-0: 1;
+  --line-height-1: 1.1;
+  --line-height-2: 1.2;
+  --line-height-3: 1.3;
+  --line-height-4: 1.4;
+  --line-height-5: 1.5;
+
+  /* ---- 间距 ---- */
+  --spacing-0: 0px;   --spacing-05: 2px;  --spacing-1: 4px;   --spacing-2: 8px;
+  --spacing-3: 12px;  --spacing-4: 16px;  --spacing-5: 20px;  --spacing-6: 24px;
+  --spacing-7: 32px;  --spacing-8: 48px;  --spacing-9: 64px;  --spacing-10: 80px;
+  --spacing-11: 96px; --spacing-12: 112px; --spacing-13: 128px;
+
+  /* ---- 圆角 / 边框 ---- */
+  --border-radius-none: 0px;
+  --border-radius-extra-small: 4px;
+  --border-radius-small: 8px;
+  --border-radius-small-medium: 12px;
+  --border-radius-medium: 16px;
+  --border-radius-large: 32px;
+  --border-radius-full: 99px;
+  --border-width-0: 0px;
+  --border-width-1: 1px;
+  --border-width-2: 2px;
+
+  /* ---- 语义色：背景 / 表面 ---- */
+  --color-semantic-background-default: #fff;
+  --color-semantic-background-subdued: #fbf8f3;
+  --color-semantic-background-light-purple: #f4eefb;
+  --color-semantic-background-light-blue: #dbf1f0;
+  --color-semantic-background-light-green: #dee9c6;
+  --color-semantic-background-light-yellow: #fff4db;
+  --color-semantic-surface-default: #fff;
+  --color-semantic-surface-subdued: #f3eee6;
+  --color-semantic-surface-hover: #f3eee6;
+  --color-semantic-surface-pressed: #d8d2cb;
+  --color-semantic-surface-disabled: #faf7f0;
+  --color-semantic-surface-neutral-default: #d8d2cb;
+  --color-semantic-surface-neutral-subdued: #f3eee6;
+  --color-semantic-surface-neutral-hover: #c3bdb6;
+  --color-semantic-surface-neutral-pressed: #9b9184;
+  --color-semantic-surface-neutral-accent: #6b6761;
+  --color-semantic-surface-critical-default: #f6d3d0;
+  --color-semantic-surface-critical-subdued: #fbeae9;
+  --color-semantic-surface-critical-accent: #b30d0f;
+  --color-semantic-surface-info-default: #d0e0ec;
+  --color-semantic-surface-info-subdued: #e9f1f6;
+  --color-semantic-surface-info-accent: #1e6597;
+  --color-semantic-surface-warning-default: #fbe9b6;
+  --color-semantic-surface-warning-subdued: #fdf0de;
+  --color-semantic-surface-warning-accent: #d19900;
+  --color-semantic-surface-success-default: #cbe7c0;
+  --color-semantic-surface-success-subdued: #e6f4e1;
+  --color-semantic-surface-success-accent: #358f14;
+  --color-semantic-surface-spotlight-default: #efe6f9;
+  --color-semantic-surface-spotlight-subdued: #f4eefb;
+  --color-semantic-surface-spotlight-hover: #dcc2f2;
+  --color-semantic-surface-spotlight-accent: #8444c4;
+  --color-semantic-surface-wow-default: #efe6f9;
+  --color-semantic-surface-sale: #c91100;
+  --color-semantic-surface-promotion: #7734b9;
+  --color-semantic-surface-sold-out: #fbeae9;
+  --color-semantic-surface-news: #efe6f9;
+  --color-semantic-surface-in-season: #e6f4e1;
+  --color-semantic-surface-price-press: #fff4db;
+  --color-semantic-surface-product-image-background: #fff;
+  --color-semantic-surface-header: #fff4db;
+  --color-semantic-surface-header-hover: #fff4db;
+  --color-semantic-surface-header-pressed: #ffe5b9;
+  --color-semantic-surface-scrim: #261d35;
+  --color-semantic-surface-footer-top: #17001e;
+  --color-semantic-surface-footer-bottom: #190f24;
+  --color-semantic-surface-tab-bar: #280f3c;
+  --color-semantic-surface-decorative-one: #280f3c;
+  --color-semantic-surface-white: #fff;
+  --color-semantic-surface-dark: #17001e;
+  --color-semantic-surface-inverted: #17001e;
+  --color-semantic-surface-brand-banana: #fff4db;
+  --color-semantic-surface-brand-pasta: #ffe5b9;
+  --color-semantic-surface-brand-lavendel: #efe6f9;
+  --color-semantic-surface-brand-daikon: #f3eee6;
+  --color-semantic-surface-brand-milk: #faf7f0;
+  --color-semantic-surface-brand-blue-squash: #dbf1f0;
+  --color-semantic-surface-brand-lettuce: #dee9c6;
+  --color-semantic-surface-brand-eggyolk: #ffa424;
+
+  /* ---- chip ---- */
+  --color-semantic-chip-default: #fff;
+  --color-semantic-chip-hover: #fbf8f3;
+  --color-semantic-chip-pressed: #f3eee6;
+  --color-semantic-chip-selected: #280f3c;
+  --color-semantic-chip-selected-hover: #5b278e;
+  --color-semantic-chip-selected-pressed: #461e6e;
+
+  /* ---- 文字 ---- */
+  --color-semantic-text-default: #190f24;
+  --color-semantic-text-subdued: #484541;
+  --color-semantic-text-disabled: #6b6761;
+  --color-semantic-text-critical: #8d1c16;
+  --color-semantic-text-warning: #473400;
+  --color-semantic-text-info: #174f76;
+  --color-semantic-text-success: #19430a;
+  --color-semantic-text-interactive: #8444c4;
+  --color-semantic-text-interactive-hover: #7734b9;
+  --color-semantic-text-interactive-pressed: #461e6e;
+  --color-semantic-text-interactive-footer: #dcc2f2;
+  --color-semantic-text-interactive-footer-hover: #c29ae5;
+  --color-semantic-text-spotlight: #5b278e;
+  --color-semantic-text-display: #280f3c;
+  --color-semantic-text-sale: #c91100;
+  --color-semantic-text-white: #fff;
+  --color-semantic-text-dark: #17001e;
+  --color-semantic-text-inverted: #fff;
+  --color-semantic-text-on-button-primary: #17001e;
+  --color-semantic-text-on-button-secondary: #7734b9;
+  --color-semantic-text-on-button-tertiary: #35332f;
+  --color-semantic-text-on-button-critical: #fff;
+  --color-semantic-text-on-sale: #fff;
+  --color-semantic-text-on-promotion: #fff;
+  --color-semantic-text-on-sold-out: #8d1c16;
+  --color-semantic-text-on-news: #461e6e;
+  --color-semantic-text-on-in-season: #112c07;
+  --color-semantic-text-on-price-press: #35332f;
+  --color-semantic-text-on-image: #fff;
+  --color-semantic-text-on-interactive: #fff;
+  --color-semantic-text-on-header: #17001e;
+  --color-semantic-text-on-footer: #faf7f0;
+  --color-semantic-text-on-tab-bar: #faf7f0;
+  --color-semantic-text-on-pill-neutral: #1d1429;
+  --color-semantic-text-on-pill-critical: #4b0f0c;
+  --color-semantic-text-on-pill-critical-subdued: #390b09;
+  --color-semantic-text-on-pill-warning: #291e00;
+  --color-semantic-text-on-pill-info: #081d2b;
+  --color-semantic-text-on-pill-success: #112c07;
+  --color-semantic-text-on-pill-success-subdued: #112c07;
+  --color-semantic-text-on-pill-spotlight: #f4eefb;
+  --color-semantic-text-on-pill-spotlight-subdued: #461e6e;
+  --color-semantic-text-on-pill-sale: #fff;
+  --color-semantic-text-on-pill-promotion-1: #fff;
+  --color-semantic-text-on-pill-promotion-2: #35332f;
+  --color-semantic-text-on-pill-promotion-3: #35332f;
+  --color-semantic-text-on-pill-bonus: #fff;
+  --color-semantic-text-on-pill-bonus-subdued: #190f24;
+
+  /* ---- 交互 / 按钮 ---- */
+  --color-semantic-interactive-default: #17001e;
+  --color-semantic-interactive-hover: #322b46;
+  --color-semantic-interactive-pressed: #17001e;
+  --color-semantic-interactive-disabled: #d8d2cb;
+  --color-semantic-interactive-outline-default: #925ac9;
+  --color-semantic-interactive-outline-hover: #1d1429;
+  --color-semantic-button-primary-default: #ffa424;
+  --color-semantic-button-primary-hover: #ff8c1a;
+  --color-semantic-button-primary-pressed: #ff8c1a;
+  --color-semantic-button-secondary-default: #fff;
+  --color-semantic-button-secondary-hover: #fbf8f3;
+  --color-semantic-button-secondary-pressed: #f3eee6;
+  --color-semantic-button-tertiary-default: #0000;
+  --color-semantic-button-stepper-default: #ffa424;
+  --color-semantic-button-stepper-hover: #ff8c1a;
+  --color-semantic-button-critical-default: #8d1c16;
+  --color-semantic-button-success-default: #2b7610;
+  --color-semantic-button-spotlight-default: #5b278e;
+  --color-semantic-button-spotlight-hover: #7734b9;
+
+  /* ---- 边框 / 分隔 ---- */
+  --color-semantic-border-default: #c3bdb6;
+  --color-semantic-border-hover: #534c67;
+  --color-semantic-border-pressed: #9b9184;
+  --color-semantic-border-selected: #280f3c;
+  --color-semantic-border-disabled: #d8d2cb;
+  --color-semantic-divider-default: #6b6761;
+  --color-semantic-divider-subdued: #d8d2cb;
+  --color-semantic-focus-default: #17001e;
+
+  /* ---- 标签底色 ---- */
+  --color-semantic-pill-neutral: #ebe7e0;
+  --color-semantic-pill-critical: #f6d3d0;
+  --color-semantic-pill-warning: #fbe9b6;
+  --color-semantic-pill-info: #d0e0ec;
+  --color-semantic-pill-success: #cbe7c0;
+  --color-semantic-pill-spotlight: #8444c4;
+  --color-semantic-pill-spotlight-subdued: #efe6f9;
+  --color-semantic-pill-sale: #c91100;
+  --color-semantic-pill-promotion-1: #c91100;
+  --color-semantic-pill-promotion-2: #ffd898;
+  --color-semantic-pill-promotion-3: #ff8c1a;
+  --color-semantic-pill-bonus: #280f3c;
+  --color-semantic-pill-bonus-subdued: #ebe7e0;
+
+  --color-semantic-logo-default: #17001e;
+  --icon-slot-size: 24px;
+
+  /* ---- 版式 ---- */
+  --layout-max-width: 1440px;
+  --layout-gutter: 16px;
+  --header-height-mobile: 56px;
+  --header-height-desktop: 96px;
+}

@@ -1,0 +1,39 @@
+{
+  "name": "mathem-clone",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "1:1 复刻 mathem.se 的电商站（本地夹具）",
+  "scripts": {
+    "dev": "vite",
+    "data": "node tools/build-data.mjs",
+    "build": "node tools/build-data.mjs && vite build",
+    "postbuild": "node tools/build-data.mjs --copy-only && node tools/preflight-deploy.mjs",
+    "build:only": "vite build",
+    "preview": "vite preview --port 4174",
+    "verify": "node tools/preflight-deploy.mjs && node tools/verify-contract.mjs && node tools/test-checkout-contract.mjs && node tools/test-functions-smoke.mjs && node tools/audit-links.mjs",
+    "quality": "node tools/quality-audit.mjs",
+    "typecheck": "tsc --noEmit",
+    "crawl:products": "node tools/crawl/02-products.js",
+    "crawl:recipes": "node tools/crawl/12-recipes.cjs",
+    "crawl:editorial": "node tools/crawl/18-editorial-close.cjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.2",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "allowScripts": {
+    "esbuild@0.21.5": true
+  }
+}

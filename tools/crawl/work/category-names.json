@@ -1,0 +1,8878 @@
+{
+ "1": {
+  "name": "Frukt & grönt",
+  "parents": [
+   "Alla varor"
+  ]
+ },
+ "2": {
+  "name": "Grönsaker",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt"
+  ]
+ },
+ "3": {
+  "name": "Sallat",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Grönsaker"
+  ]
+ },
+ "4": {
+  "name": "Tomater",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Grönsaker"
+  ]
+ },
+ "5": {
+  "name": "Gurka",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Grönsaker"
+  ]
+ },
+ "6": {
+  "name": "Rotfrukter",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Grönsaker"
+  ]
+ },
+ "7": {
+  "name": "Paprika",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Grönsaker"
+  ]
+ },
+ "8": {
+  "name": "Broccoli",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Grönsaker"
+  ]
+ },
+ "9": {
+  "name": "Ärtor & bönor",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Grönsaker"
+  ]
+ },
+ "10": {
+  "name": "Grönsaksblandningar",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Grönsaker"
+  ]
+ },
+ "11": {
+  "name": "Zucchini",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Grönsaker"
+  ]
+ },
+ "12": {
+  "name": "Aubergine",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Grönsaker"
+  ]
+ },
+ "13": {
+  "name": "Selleri",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Grönsaker"
+  ]
+ },
+ "14": {
+  "name": "Pumpa",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Grönsaker"
+  ]
+ },
+ "15": {
+  "name": "Groddar",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Grönsaker"
+  ]
+ },
+ "16": {
+  "name": "Majs",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Grönsaker"
+  ]
+ },
+ "17": {
+  "name": "Rädisor",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Grönsaker"
+  ]
+ },
+ "18": {
+  "name": "Sparris",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Grönsaker"
+  ]
+ },
+ "19": {
+  "name": "Kronärtskocka",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Grönsaker"
+  ]
+ },
+ "20": {
+  "name": "Frukt",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt"
+  ]
+ },
+ "21": {
+  "name": "Citrusfrukter",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Frukt"
+  ]
+ },
+ "22": {
+  "name": "Banan",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Frukt"
+  ]
+ },
+ "23": {
+  "name": "Äpplen",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Frukt"
+  ]
+ },
+ "24": {
+  "name": "Avokado",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Frukt"
+  ]
+ },
+ "25": {
+  "name": "Exotisk frukt",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Frukt"
+  ]
+ },
+ "26": {
+  "name": "Vindruvor",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Frukt"
+  ]
+ },
+ "27": {
+  "name": "Kiwi",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Frukt"
+  ]
+ },
+ "28": {
+  "name": "Päron",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Frukt"
+  ]
+ },
+ "29": {
+  "name": "Stenfrukt",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Frukt"
+  ]
+ },
+ "30": {
+  "name": "Melon",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Frukt"
+  ]
+ },
+ "31": {
+  "name": "Frukt till smoothie",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Frukt"
+  ]
+ },
+ "32": {
+  "name": "Dadlar",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Frukt"
+  ]
+ },
+ "33": {
+  "name": "Rabarber",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Frukt"
+  ]
+ },
+ "34": {
+  "name": "Potatis & lök",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt"
+  ]
+ },
+ "35": {
+  "name": "Lök",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Potatis & lök"
+  ]
+ },
+ "36": {
+  "name": "Potatis",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Potatis & lök"
+  ]
+ },
+ "37": {
+  "name": "Kålväxter",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt"
+  ]
+ },
+ "38": {
+  "name": "Vitkål",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Kålväxter"
+  ]
+ },
+ "39": {
+  "name": "Blomkål",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Kålväxter"
+  ]
+ },
+ "40": {
+  "name": "Grönkål",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Kålväxter"
+  ]
+ },
+ "41": {
+  "name": "Brysselkål",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Kålväxter"
+  ]
+ },
+ "42": {
+  "name": "Fänkål",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Kålväxter"
+  ]
+ },
+ "43": {
+  "name": "Spetskål",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Kålväxter"
+  ]
+ },
+ "44": {
+  "name": "Rödkål",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Kålväxter"
+  ]
+ },
+ "45": {
+  "name": "Pak choi",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Kålväxter"
+  ]
+ },
+ "46": {
+  "name": "Surkål",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Kålväxter"
+  ]
+ },
+ "47": {
+  "name": "Kålrabbi",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Kålväxter"
+  ]
+ },
+ "48": {
+  "name": "Salladskål",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Kålväxter"
+  ]
+ },
+ "49": {
+  "name": "Savoykål",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Kålväxter"
+  ]
+ },
+ "50": {
+  "name": "Svartkål",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Kålväxter"
+  ]
+ },
+ "51": {
+  "name": "Bär",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt"
+  ]
+ },
+ "52": {
+  "name": "Blåbär",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Bär"
+  ]
+ },
+ "53": {
+  "name": "Hallon",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Bär"
+  ]
+ },
+ "54": {
+  "name": "Jordgubbar",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Bär"
+  ]
+ },
+ "58": {
+  "name": "Björnbär",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Bär"
+  ]
+ },
+ "59": {
+  "name": "Vinbär",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Bär"
+  ]
+ },
+ "65": {
+  "name": "Lingon",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Bär"
+  ]
+ },
+ "66": {
+  "name": "Svamp",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt"
+  ]
+ },
+ "67": {
+  "name": "Champinjon",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Svamp"
+  ]
+ },
+ "68": {
+  "name": "Skogschampinjoner",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Svamp"
+  ]
+ },
+ "69": {
+  "name": "Shi-Take-svamp",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Svamp"
+  ]
+ },
+ "70": {
+  "name": "Portabellosvamp",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Svamp"
+  ]
+ },
+ "71": {
+  "name": "Ostronskivling",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Svamp"
+  ]
+ },
+ "72": {
+  "name": "Kantareller",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Svamp"
+  ]
+ },
+ "73": {
+  "name": "Karl-Johan svamp",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Svamp"
+  ]
+ },
+ "74": {
+  "name": "Torkad svamp",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt",
+   "Svamp"
+  ]
+ },
+ "76": {
+  "name": "Frukt- och grönsakslådor",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt"
+  ]
+ },
+ "78": {
+  "name": "Mejeri, ost & juice",
+  "parents": [
+   "Alla varor"
+  ]
+ },
+ "79": {
+  "name": "Ost",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice"
+  ]
+ },
+ "80": {
+  "name": "Hårdost mild/mellan",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Ost"
+  ]
+ },
+ "81": {
+  "name": "Riven ost",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Ost"
+  ]
+ },
+ "82": {
+  "name": "Färskost",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Ost"
+  ]
+ },
+ "83": {
+  "name": "Fetaost",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Ost"
+  ]
+ },
+ "84": {
+  "name": "Dessertost",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Ost"
+  ]
+ },
+ "85": {
+  "name": "Mozzarellaost",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Ost"
+  ]
+ },
+ "86": {
+  "name": "Parmesan, Pecorino & Grana Padano",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Ost"
+  ]
+ },
+ "87": {
+  "name": "Halloumi & grillost",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Ost"
+  ]
+ },
+ "88": {
+  "name": "Mesost & messmör",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Ost"
+  ]
+ },
+ "89": {
+  "name": "Vegansk ost",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Ost"
+  ]
+ },
+ "90": {
+  "name": "Skivad ost",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Ost"
+  ]
+ },
+ "91": {
+  "name": "Mjölk",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice"
+  ]
+ },
+ "92": {
+  "name": "Mellanmjölk",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Mjölk"
+  ]
+ },
+ "93": {
+  "name": "Laktosfri mjölkdryck",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Mjölk"
+  ]
+ },
+ "94": {
+  "name": "Standardmjölk",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Mjölk"
+  ]
+ },
+ "95": {
+  "name": "Lättmjölk",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Mjölk"
+  ]
+ },
+ "96": {
+  "name": "Kaffemjölk/baristamjölk",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Mjölk"
+  ]
+ },
+ "97": {
+  "name": "Smaksatt mjölk",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Mjölk"
+  ]
+ },
+ "98": {
+  "name": "Iskaffe",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Mjölk"
+  ]
+ },
+ "99": {
+  "name": "Matlagningsmejeri",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice"
+  ]
+ },
+ "100": {
+  "name": "Creme Fraiche",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Matlagningsmejeri"
+  ]
+ },
+ "101": {
+  "name": "Vispgrädde",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Matlagningsmejeri"
+  ]
+ },
+ "102": {
+  "name": "Matlagningsgrädde",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Matlagningsmejeri"
+  ]
+ },
+ "103": {
+  "name": "Spraygrädde",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Matlagningsmejeri"
+  ]
+ },
+ "104": {
+  "name": "Kaffegrädde",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Matlagningsmejeri"
+  ]
+ },
+ "105": {
+  "name": "Matlagningsyoghurt",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Matlagningsmejeri"
+  ]
+ },
+ "106": {
+  "name": "Filmjölk & Yoghurt",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice"
+  ]
+ },
+ "107": {
+  "name": "Yoghurt smaksatt",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Filmjölk & Yoghurt"
+  ]
+ },
+ "108": {
+  "name": "Yoghurt naturell",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Filmjölk & Yoghurt"
+  ]
+ },
+ "109": {
+  "name": "Yoghurt för matlagning",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Filmjölk & Yoghurt"
+  ]
+ },
+ "110": {
+  "name": "Filmjölk & Yoghurt laktosfri",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Filmjölk & Yoghurt"
+  ]
+ },
+ "111": {
+  "name": "Drickyoghurt",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Filmjölk & Yoghurt"
+  ]
+ },
+ "112": {
+  "name": "Yoghurt portionsförp.",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Filmjölk & Yoghurt"
+  ]
+ },
+ "113": {
+  "name": "Smör & margarin",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice"
+  ]
+ },
+ "114": {
+  "name": "Bordsask smör/margarin",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Smör & margarin"
+  ]
+ },
+ "115": {
+  "name": "Mat & bak smör/margarin",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Smör & margarin"
+  ]
+ },
+ "116": {
+  "name": "Flytande smör och margarin",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Smör & margarin"
+  ]
+ },
+ "117": {
+  "name": "Talg",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Smör & margarin"
+  ]
+ },
+ "118": {
+  "name": "Juice & fruktdryck",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice"
+  ]
+ },
+ "119": {
+  "name": "Apelsinjuice",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Juice & fruktdryck"
+  ]
+ },
+ "120": {
+  "name": "Fruktdryck & dessertsoppa",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Juice & fruktdryck"
+  ]
+ },
+ "121": {
+  "name": "Äppeljuice",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Juice & fruktdryck"
+  ]
+ },
+ "122": {
+  "name": "Juice övriga smaker",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Juice & fruktdryck"
+  ]
+ },
+ "123": {
+  "name": "Exotisk juice",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Juice & fruktdryck"
+  ]
+ },
+ "124": {
+  "name": "Smoothie",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Juice & fruktdryck"
+  ]
+ },
+ "125": {
+  "name": "Juiceshots",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Juice & fruktdryck"
+  ]
+ },
+ "126": {
+  "name": "Tranbärsjuice",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Juice & fruktdryck"
+  ]
+ },
+ "127": {
+  "name": "Juicekoncentrat",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Juice & fruktdryck"
+  ]
+ },
+ "128": {
+  "name": "Grönsaksjuice",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Juice & fruktdryck"
+  ]
+ },
+ "129": {
+  "name": "Ägg & jäst",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice"
+  ]
+ },
+ "130": {
+  "name": "Ägg",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Ägg & jäst"
+  ]
+ },
+ "131": {
+  "name": "Jäst",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Ägg & jäst"
+  ]
+ },
+ "132": {
+  "name": "Ägg-vita",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Ägg & jäst"
+  ]
+ },
+ "133": {
+  "name": "Växtbaserat",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice"
+  ]
+ },
+ "134": {
+  "name": "Växtbaserad dryck",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Växtbaserat"
+  ]
+ },
+ "135": {
+  "name": "Växtbaserad matlagning",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Växtbaserat"
+  ]
+ },
+ "136": {
+  "name": "Växtbaserad gurt",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Växtbaserat"
+  ]
+ },
+ "137": {
+  "name": "Växtbaserat pålägg",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Växtbaserat"
+  ]
+ },
+ "139": {
+  "name": "Filmjölk naturell",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Filmjölk & Yoghurt"
+  ]
+ },
+ "140": {
+  "name": "Gräddfil",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Matlagningsmejeri"
+  ]
+ },
+ "141": {
+  "name": "A-fil, Kefir & hälsofil",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Filmjölk & Yoghurt"
+  ]
+ },
+ "142": {
+  "name": "Filmjölk smaksatt",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Filmjölk & Yoghurt"
+  ]
+ },
+ "143": {
+  "name": "Cottage cheese, kvarg & skyr",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice"
+  ]
+ },
+ "144": {
+  "name": "Kvarg smaksatt",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Cottage cheese, kvarg & skyr"
+  ]
+ },
+ "145": {
+  "name": "Cottage cheese naturell",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Cottage cheese, kvarg & skyr"
+  ]
+ },
+ "146": {
+  "name": "Kvarg naturell",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Cottage cheese, kvarg & skyr"
+  ]
+ },
+ "147": {
+  "name": "Cottage cheese smaksatt",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Cottage cheese, kvarg & skyr"
+  ]
+ },
+ "148": {
+  "name": "Mellanmål & desserter",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice"
+  ]
+ },
+ "149": {
+  "name": "Rismål & rågmål",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Mellanmål & desserter"
+  ]
+ },
+ "150": {
+  "name": "Proteindryck",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Mellanmål & desserter"
+  ]
+ },
+ "151": {
+  "name": "Proteinpudding",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Mellanmål & desserter"
+  ]
+ },
+ "152": {
+  "name": "Vaniljsås",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Mellanmål & desserter"
+  ]
+ },
+ "153": {
+  "name": "Kylda desserter",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Mellanmål & desserter"
+  ]
+ },
+ "154": {
+  "name": "Kvarg portionsförp.",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Cottage cheese, kvarg & skyr"
+  ]
+ },
+ "155": {
+  "name": "Bröd & bageri",
+  "parents": [
+   "Alla varor"
+  ]
+ },
+ "156": {
+  "name": "Matbröd",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri"
+  ]
+ },
+ "157": {
+  "name": "Tunnbröd & styckbröd",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Matbröd"
+  ]
+ },
+ "158": {
+  "name": "Ljust bröd",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Matbröd"
+  ]
+ },
+ "159": {
+  "name": "Mörkt & grovt bröd",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Matbröd"
+  ]
+ },
+ "160": {
+  "name": "Surdegsbröd",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Matbröd"
+  ]
+ },
+ "161": {
+  "name": "Grädda hemma",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Matbröd"
+  ]
+ },
+ "162": {
+  "name": "Bageribröd",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Matbröd"
+  ]
+ },
+ "163": {
+  "name": "Fryst grädda hemma",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Matbröd"
+  ]
+ },
+ "164": {
+  "name": "Fryst matbröd",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Matbröd"
+  ]
+ },
+ "165": {
+  "name": "Knäckebröd & skorpor",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri"
+  ]
+ },
+ "166": {
+  "name": "Knäckebröd",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Knäckebröd & skorpor"
+  ]
+ },
+ "167": {
+  "name": "Skorpor",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Knäckebröd & skorpor"
+  ]
+ },
+ "168": {
+  "name": "Ströbröd",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Knäckebröd & skorpor"
+  ]
+ },
+ "169": {
+  "name": "Hårt tunnbröd",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Knäckebröd & skorpor"
+  ]
+ },
+ "170": {
+  "name": "Kex & kakor",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri"
+  ]
+ },
+ "171": {
+  "name": "Söta kex & kakor",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Kex & kakor"
+  ]
+ },
+ "172": {
+  "name": "Matkex",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Kex & kakor"
+  ]
+ },
+ "173": {
+  "name": "Kaffebröd & tårtor",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri"
+  ]
+ },
+ "174": {
+  "name": "Vetebröd, bullar & längder",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Kaffebröd & tårtor"
+  ]
+ },
+ "175": {
+  "name": "Kondisbitar",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Kaffebröd & tårtor"
+  ]
+ },
+ "176": {
+  "name": "Frysta bullar & kakor",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Kaffebröd & tårtor"
+  ]
+ },
+ "177": {
+  "name": "Mjuka kakor & muffins",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Kaffebröd & tårtor"
+  ]
+ },
+ "178": {
+  "name": "Frysta tårtor",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Kaffebröd & tårtor"
+  ]
+ },
+ "179": {
+  "name": "Färska tårtor & efterrätter",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Kaffebröd & tårtor"
+  ]
+ },
+ "180": {
+  "name": "Frysta desserter & pajer",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Kaffebröd & tårtor"
+  ]
+ },
+ "181": {
+  "name": "Tårtbotten",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Kaffebröd & tårtor"
+  ]
+ },
+ "182": {
+  "name": "Korv- & hamburgerbröd",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri"
+  ]
+ },
+ "183": {
+  "name": "Hamburgerbröd",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Korv- & hamburgerbröd"
+  ]
+ },
+ "184": {
+  "name": "Korvbröd",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Korv- & hamburgerbröd"
+  ]
+ },
+ "185": {
+  "name": "Pitabröd",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Korv- & hamburgerbröd"
+  ]
+ },
+ "186": {
+  "name": "Libabröd",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Korv- & hamburgerbröd"
+  ]
+ },
+ "187": {
+  "name": "Tilltugg",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri"
+  ]
+ },
+ "188": {
+  "name": "Ris- & majskakor",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Tilltugg"
+  ]
+ },
+ "189": {
+  "name": "Sandwich",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Tilltugg"
+  ]
+ },
+ "190": {
+  "name": "Crostini",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Tilltugg"
+  ]
+ },
+ "191": {
+  "name": "Krustader",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Tilltugg"
+  ]
+ },
+ "192": {
+  "name": "Krutonger",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Tilltugg"
+  ]
+ },
+ "193": {
+  "name": "Grissini",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Tilltugg"
+  ]
+ },
+ "194": {
+  "name": "Deg & bak",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri"
+  ]
+ },
+ "195": {
+  "name": "Övrigt deg & bak",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Deg & bak"
+  ]
+ },
+ "196": {
+  "name": "Smördeg & mördeg",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Deg & bak"
+  ]
+ },
+ "197": {
+  "name": "Pizzadeg",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Deg & bak"
+  ]
+ },
+ "198": {
+  "name": "Fryst deg & bak",
+  "parents": [
+   "Alla varor",
+   "Bröd & bageri",
+   "Deg & bak"
+  ]
+ },
+ "199": {
+  "name": "Kött, chark & fågel",
+  "parents": [
+   "Alla varor"
+  ]
+ },
+ "200": {
+  "name": "Kött",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel"
+  ]
+ },
+ "201": {
+  "name": "Köttfärs",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Kött"
+  ]
+ },
+ "202": {
+  "name": "Nötkött",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Kött"
+  ]
+ },
+ "203": {
+  "name": "Fläskkött",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Kött"
+  ]
+ },
+ "204": {
+  "name": "Lamm",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Kött"
+  ]
+ },
+ "205": {
+  "name": "Viltkött",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Kött"
+  ]
+ },
+ "206": {
+  "name": "Pålägg",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel"
+  ]
+ },
+ "207": {
+  "name": "Skinka pålägg",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Pålägg"
+  ]
+ },
+ "208": {
+  "name": "Pastejer",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Pålägg"
+  ]
+ },
+ "209": {
+  "name": "Kalkon pålägg",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Pålägg"
+  ]
+ },
+ "210": {
+  "name": "Salami pålägg",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Pålägg"
+  ]
+ },
+ "211": {
+  "name": "Medwurst",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Pålägg"
+  ]
+ },
+ "212": {
+  "name": "Rostbiff pålägg",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Pålägg"
+  ]
+ },
+ "213": {
+  "name": "Grillad kyckling pålägg",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Pålägg"
+  ]
+ },
+ "214": {
+  "name": "Mortadella",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Pålägg"
+  ]
+ },
+ "215": {
+  "name": "Pastrami",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Pålägg"
+  ]
+ },
+ "216": {
+  "name": "Lördagskorv",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Pålägg"
+  ]
+ },
+ "217": {
+  "name": "Övriga pålägg",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Pålägg"
+  ]
+ },
+ "219": {
+  "name": "Prickigkorv",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Pålägg"
+  ]
+ },
+ "220": {
+  "name": "Kyckling & fågel",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel"
+  ]
+ },
+ "221": {
+  "name": "Kyckling",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Kyckling & fågel"
+  ]
+ },
+ "222": {
+  "name": "Färdigkryddad kyckling",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Kyckling & fågel"
+  ]
+ },
+ "223": {
+  "name": "Kalkon",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Kyckling & fågel"
+  ]
+ },
+ "224": {
+  "name": "Anka",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Kyckling & fågel"
+  ]
+ },
+ "225": {
+  "name": "Korv",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel"
+  ]
+ },
+ "226": {
+  "name": "Falukorv",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Korv"
+  ]
+ },
+ "227": {
+  "name": "Grillkorv",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Korv"
+  ]
+ },
+ "228": {
+  "name": "Fläsk- och köttkorv",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Korv"
+  ]
+ },
+ "230": {
+  "name": "Varm- & wienerkorv",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Korv"
+  ]
+ },
+ "231": {
+  "name": "Kyckling- och kalkonkorv",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Korv"
+  ]
+ },
+ "232": {
+  "name": "Prinskorv",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Korv"
+  ]
+ },
+ "234": {
+  "name": "Lamm- & viltkorv",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Korv"
+  ]
+ },
+ "235": {
+  "name": "Ölkorv",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Delikatesschark"
+  ]
+ },
+ "237": {
+  "name": "Frukostkorv",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Korv"
+  ]
+ },
+ "238": {
+  "name": "Färsk korv & salsiccia",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Korv"
+  ]
+ },
+ "239": {
+  "name": "Isterband",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Korv"
+  ]
+ },
+ "240": {
+  "name": "Bullar, biffar & nuggets",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel"
+  ]
+ },
+ "241": {
+  "name": "Köttbullar",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Bullar, biffar & nuggets"
+  ]
+ },
+ "242": {
+  "name": "Chicken nuggets",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Bullar, biffar & nuggets"
+  ]
+ },
+ "243": {
+  "name": "Hamburgare",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Bullar, biffar & nuggets"
+  ]
+ },
+ "244": {
+  "name": "Kebab",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Bullar, biffar & nuggets"
+  ]
+ },
+ "245": {
+  "name": "Schnitzel",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Bullar, biffar & nuggets"
+  ]
+ },
+ "246": {
+  "name": "Kåldolmar",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Bullar, biffar & nuggets"
+  ]
+ },
+ "247": {
+  "name": "Bacon & fläsk",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel"
+  ]
+ },
+ "248": {
+  "name": "Bacon",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Bacon & fläsk"
+  ]
+ },
+ "249": {
+  "name": "Stekfläsk",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Bacon & fläsk"
+  ]
+ },
+ "250": {
+  "name": "Pancetta",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Bacon & fläsk"
+  ]
+ },
+ "251": {
+  "name": "Delikatesschark",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel"
+  ]
+ },
+ "252": {
+  "name": "Salami delikatess",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Delikatesschark"
+  ]
+ },
+ "253": {
+  "name": "Lufttorkad skinka",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Delikatesschark"
+  ]
+ },
+ "254": {
+  "name": "Tapas",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Delikatesschark"
+  ]
+ },
+ "255": {
+  "name": "Charkbricka & antipasti",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Delikatesschark"
+  ]
+ },
+ "257": {
+  "name": "Bresaola",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Delikatesschark"
+  ]
+ },
+ "260": {
+  "name": "Blodpudding & sylta",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel"
+  ]
+ },
+ "261": {
+  "name": "Blodpudding",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Blodpudding & sylta"
+  ]
+ },
+ "262": {
+  "name": "Sylta",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Blodpudding & sylta"
+  ]
+ },
+ "263": {
+  "name": "Norrlandspölsa",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Blodpudding & sylta"
+  ]
+ },
+ "264": {
+  "name": "Dryck",
+  "parents": [
+   "Alla varor"
+  ]
+ },
+ "265": {
+  "name": "Läsk",
+  "parents": [
+   "Alla varor",
+   "Dryck"
+  ]
+ },
+ "266": {
+  "name": "Läsk stor",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Läsk"
+  ]
+ },
+ "267": {
+  "name": "Läsk multipack",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Läsk"
+  ]
+ },
+ "269": {
+  "name": "Läsk liten",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Läsk"
+  ]
+ },
+ "274": {
+  "name": "Kaffe",
+  "parents": [
+   "Alla varor",
+   "Dryck"
+  ]
+ },
+ "275": {
+  "name": "Brygg- och kokkaffe",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Kaffe"
+  ]
+ },
+ "276": {
+  "name": "Snabbkaffe",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Kaffe"
+  ]
+ },
+ "277": {
+  "name": "Kaffefilter",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Kaffe"
+  ]
+ },
+ "278": {
+  "name": "Kaffekapslar",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Kaffe"
+  ]
+ },
+ "279": {
+  "name": "Hela kaffebönor",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Kaffe"
+  ]
+ },
+ "280": {
+  "name": "Espresso",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Kaffe"
+  ]
+ },
+ "281": {
+  "name": "Professional",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Kaffe"
+  ]
+ },
+ "284": {
+  "name": "Saft och stilldrink",
+  "parents": [
+   "Alla varor",
+   "Dryck"
+  ]
+ },
+ "285": {
+  "name": "Saft",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Saft och stilldrink"
+  ]
+ },
+ "286": {
+  "name": "Måltidsdryck",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Saft och stilldrink"
+  ]
+ },
+ "287": {
+  "name": "Stilldrink tetra",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Saft och stilldrink"
+  ]
+ },
+ "288": {
+  "name": "Stilldrink flaska",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Saft och stilldrink"
+  ]
+ },
+ "289": {
+  "name": "Mineralvatten",
+  "parents": [
+   "Alla varor",
+   "Dryck"
+  ]
+ },
+ "290": {
+  "name": "Mineralvatten stor",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Mineralvatten"
+  ]
+ },
+ "291": {
+  "name": "Mineralvatten multipack",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Mineralvatten"
+  ]
+ },
+ "292": {
+  "name": "Mineralvatten liten",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Mineralvatten"
+  ]
+ },
+ "295": {
+  "name": "Öl",
+  "parents": [
+   "Alla varor",
+   "Dryck"
+  ]
+ },
+ "296": {
+  "name": "Alkoholfri öl",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Öl"
+  ]
+ },
+ "297": {
+  "name": "Folköl 3,5 %",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Öl"
+  ]
+ },
+ "298": {
+  "name": "Lättöl max 2,8 %",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Öl"
+  ]
+ },
+ "299": {
+  "name": "Te",
+  "parents": [
+   "Alla varor",
+   "Dryck"
+  ]
+ },
+ "300": {
+  "name": "Tepåsar",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Te"
+  ]
+ },
+ "301": {
+  "name": "Löste",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Te"
+  ]
+ },
+ "303": {
+  "name": "Cider, must & drinkmixer",
+  "parents": [
+   "Alla varor",
+   "Dryck"
+  ]
+ },
+ "304": {
+  "name": "Drinkmixer",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Cider, must & drinkmixer"
+  ]
+ },
+ "305": {
+  "name": "Cider",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Cider, must & drinkmixer"
+  ]
+ },
+ "306": {
+  "name": "Lemonader",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Cider, must & drinkmixer"
+  ]
+ },
+ "307": {
+  "name": "Must",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Cider, must & drinkmixer"
+  ]
+ },
+ "308": {
+  "name": "Koncentrat och essenser",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Cider, must & drinkmixer"
+  ]
+ },
+ "309": {
+  "name": "Funktionella drycker",
+  "parents": [
+   "Alla varor",
+   "Dryck"
+  ]
+ },
+ "310": {
+  "name": "Energidryck",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Funktionella drycker"
+  ]
+ },
+ "311": {
+  "name": "Kombucha",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Funktionella drycker"
+  ]
+ },
+ "312": {
+  "name": "Vitamindryck",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Funktionella drycker"
+  ]
+ },
+ "313": {
+  "name": "Kokosvatten",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Funktionella drycker"
+  ]
+ },
+ "314": {
+  "name": "Aloe vera",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Funktionella drycker"
+  ]
+ },
+ "315": {
+  "name": "Sportdryck",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Funktionella drycker"
+  ]
+ },
+ "316": {
+  "name": "Alkoholfritt vin",
+  "parents": [
+   "Alla varor",
+   "Dryck"
+  ]
+ },
+ "317": {
+  "name": "Glögg",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Alkoholfritt vin"
+  ]
+ },
+ "318": {
+  "name": "Mousserande vin",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Alkoholfritt vin"
+  ]
+ },
+ "319": {
+  "name": "Vitt vin",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Alkoholfritt vin"
+  ]
+ },
+ "320": {
+  "name": "Rött vin",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Alkoholfritt vin"
+  ]
+ },
+ "321": {
+  "name": "Rosévin",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Alkoholfritt vin"
+  ]
+ },
+ "322": {
+  "name": "Chokladdryck",
+  "parents": [
+   "Alla varor",
+   "Dryck"
+  ]
+ },
+ "324": {
+  "name": "Stilla vatten",
+  "parents": [
+   "Alla varor",
+   "Dryck"
+  ]
+ },
+ "325": {
+  "name": "Stilla vatten stor",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Stilla vatten"
+  ]
+ },
+ "326": {
+  "name": "Stilla vatten liten",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Stilla vatten"
+  ]
+ },
+ "327": {
+  "name": "Iste",
+  "parents": [
+   "Alla varor",
+   "Dryck"
+  ]
+ },
+ "328": {
+  "name": "Iste kall",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Iste"
+  ]
+ },
+ "329": {
+  "name": "Skafferi",
+  "parents": [
+   "Alla varor"
+  ]
+ },
+ "330": {
+  "name": "Baljväxter & konserver",
+  "parents": [
+   "Alla varor",
+   "Skafferi"
+  ]
+ },
+ "331": {
+  "name": "Tomatkonserver",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Baljväxter & konserver"
+  ]
+ },
+ "332": {
+  "name": "Majskorn",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Baljväxter & konserver"
+  ]
+ },
+ "333": {
+  "name": "Bönor",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Baljväxter & konserver"
+  ]
+ },
+ "334": {
+  "name": "Kokosmjölk",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Asien"
+  ]
+ },
+ "335": {
+  "name": "Oliver",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Baljväxter & konserver"
+  ]
+ },
+ "336": {
+  "name": "Inlagd gurka",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Baljväxter & konserver"
+  ]
+ },
+ "337": {
+  "name": "Övriga konserver",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Baljväxter & konserver"
+  ]
+ },
+ "338": {
+  "name": "Pesto & tapenade",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Baljväxter & konserver"
+  ]
+ },
+ "339": {
+  "name": "Kikärtor",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Baljväxter & konserver"
+  ]
+ },
+ "340": {
+  "name": "Linser",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Baljväxter & konserver"
+  ]
+ },
+ "341": {
+  "name": "Fruktkonserver",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Baljväxter & konserver"
+  ]
+ },
+ "342": {
+  "name": "Pasta & pastasås",
+  "parents": [
+   "Alla varor",
+   "Skafferi"
+  ]
+ },
+ "343": {
+  "name": "Övriga pastasorter",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Pasta & pastasås"
+  ]
+ },
+ "344": {
+  "name": "Spaghetti & bandpasta",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Pasta & pastasås"
+  ]
+ },
+ "345": {
+  "name": "Fusilli",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Pasta & pastasås"
+  ]
+ },
+ "346": {
+  "name": "Färsk pasta",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Pasta & pastasås"
+  ]
+ },
+ "347": {
+  "name": "Pastasås",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Pasta & pastasås"
+  ]
+ },
+ "348": {
+  "name": "Makaroner",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Pasta & pastasås"
+  ]
+ },
+ "349": {
+  "name": "Lasagneplattor",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Pasta & pastasås"
+  ]
+ },
+ "350": {
+  "name": "Glutenfri pasta",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Pasta & pastasås"
+  ]
+ },
+ "351": {
+  "name": "Lyxpasta",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Pasta & pastasås"
+  ]
+ },
+ "352": {
+  "name": "Tortellini",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Pasta & pastasås"
+  ]
+ },
+ "353": {
+  "name": "Bönpasta",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Pasta & pastasås"
+  ]
+ },
+ "354": {
+  "name": "Mjöl & bakning",
+  "parents": [
+   "Alla varor",
+   "Skafferi"
+  ]
+ },
+ "355": {
+  "name": "Torkade frukter & bär",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Nötter & torkad frukt"
+  ]
+ },
+ "356": {
+  "name": "Vetemjöl",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Mjöl & bakning"
+  ]
+ },
+ "357": {
+  "name": "Baktillbehör",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Mjöl & bakning"
+  ]
+ },
+ "358": {
+  "name": "Havregryn",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Mjöl & bakning"
+  ]
+ },
+ "359": {
+  "name": "Nötter",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Nötter & torkad frukt"
+  ]
+ },
+ "360": {
+  "name": "Fröer & kärnor",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Mjöl & bakning"
+  ]
+ },
+ "361": {
+  "name": "Nötsmör",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Mjöl & bakning"
+  ]
+ },
+ "362": {
+  "name": "Övrigt mjöl",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Mjöl & bakning"
+  ]
+ },
+ "363": {
+  "name": "Kakao & choklad",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Mjöl & bakning"
+  ]
+ },
+ "365": {
+  "name": "Kokos",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Mjöl & bakning"
+  ]
+ },
+ "366": {
+  "name": "Redning & ströbröd",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Mjöl & bakning"
+  ]
+ },
+ "367": {
+  "name": "Bakmix",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Mjöl & bakning"
+  ]
+ },
+ "368": {
+  "name": "Glutenfri mix",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Mjöl & bakning"
+  ]
+ },
+ "371": {
+  "name": "Nudlar & ramen",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Asien"
+  ]
+ },
+ "378": {
+  "name": "Internationella köket",
+  "parents": [
+   "Alla varor",
+   "Skafferi"
+  ]
+ },
+ "380": {
+  "name": "Sylt & socker",
+  "parents": [
+   "Alla varor",
+   "Skafferi"
+  ]
+ },
+ "381": {
+  "name": "Sylt",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Sylt & socker"
+  ]
+ },
+ "382": {
+  "name": "Socker",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Sylt & socker"
+  ]
+ },
+ "383": {
+  "name": "Marmelad",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Sylt & socker"
+  ]
+ },
+ "384": {
+  "name": "Honung",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Sylt & socker"
+  ]
+ },
+ "385": {
+  "name": "Äppelmos & gelé",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Sylt & socker"
+  ]
+ },
+ "386": {
+  "name": "Sirap",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Sylt & socker"
+  ]
+ },
+ "387": {
+  "name": "Sötningsmedel",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Sylt & socker"
+  ]
+ },
+ "388": {
+  "name": "Senap & ketchup",
+  "parents": [
+   "Alla varor",
+   "Skafferi"
+  ]
+ },
+ "389": {
+  "name": "Tomatpuré",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Senap & ketchup"
+  ]
+ },
+ "390": {
+  "name": "Tomatketchup",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Senap & ketchup"
+  ]
+ },
+ "391": {
+  "name": "Majonnäs",
+  "parents": [
+   "Alla varor",
+   "Skafferi"
+  ]
+ },
+ "392": {
+  "name": "Senap",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Senap & ketchup"
+  ]
+ },
+ "393": {
+  "name": "Chilisås",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Senap & ketchup"
+  ]
+ },
+ "394": {
+  "name": "Hp-Sås",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Senap & ketchup"
+  ]
+ },
+ "395": {
+  "name": "Flingor, müsli & gröt",
+  "parents": [
+   "Alla varor",
+   "Skafferi"
+  ]
+ },
+ "396": {
+  "name": "Granola",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Flingor, müsli & gröt"
+  ]
+ },
+ "397": {
+  "name": "Flingor",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Flingor, müsli & gröt"
+  ]
+ },
+ "398": {
+  "name": "Kuddar, ringar & puffar",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Flingor, müsli & gröt"
+  ]
+ },
+ "399": {
+  "name": "Müsli",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Flingor, müsli & gröt"
+  ]
+ },
+ "400": {
+  "name": "Gröt",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Flingor, müsli & gröt"
+  ]
+ },
+ "401": {
+  "name": "Vuxenvälling",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Flingor, müsli & gröt"
+  ]
+ },
+ "403": {
+  "name": "Olja & vinäger",
+  "parents": [
+   "Alla varor",
+   "Skafferi"
+  ]
+ },
+ "404": {
+  "name": "Olivolja",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Olja & vinäger"
+  ]
+ },
+ "405": {
+  "name": "Rapsolja",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Olja & vinäger"
+  ]
+ },
+ "406": {
+  "name": "Vinäger",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Olja & vinäger"
+  ]
+ },
+ "407": {
+  "name": "Ättika",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Olja & vinäger"
+  ]
+ },
+ "408": {
+  "name": "Matlagningsvin",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Olja & vinäger"
+  ]
+ },
+ "409": {
+  "name": "Övrig olja",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Olja & vinäger"
+  ]
+ },
+ "410": {
+  "name": "Smaksatt olja",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Olja & vinäger"
+  ]
+ },
+ "411": {
+  "name": "Ris & gryn",
+  "parents": [
+   "Alla varor",
+   "Skafferi"
+  ]
+ },
+ "412": {
+  "name": "Jasminris",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Ris & gryn"
+  ]
+ },
+ "413": {
+  "name": "Långkornigt ris",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Ris & gryn"
+  ]
+ },
+ "414": {
+  "name": "Basmatiris",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Ris & gryn"
+  ]
+ },
+ "415": {
+  "name": "Övriga matgryn",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Ris & gryn"
+  ]
+ },
+ "416": {
+  "name": "Råris & fullkornsris",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Ris & gryn"
+  ]
+ },
+ "417": {
+  "name": "Bulgur",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Ris & gryn"
+  ]
+ },
+ "418": {
+  "name": "Risottoris",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Ris & gryn"
+  ]
+ },
+ "419": {
+  "name": "Couscous",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Ris & gryn"
+  ]
+ },
+ "420": {
+  "name": "Fisk & skaldjur",
+  "parents": [
+   "Alla varor"
+  ]
+ },
+ "421": {
+  "name": "Fisk",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur"
+  ]
+ },
+ "422": {
+  "name": "Lax",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Fisk"
+  ]
+ },
+ "423": {
+  "name": "Torsk",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Fisk"
+  ]
+ },
+ "424": {
+  "name": "Tonfisk",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Fisk"
+  ]
+ },
+ "425": {
+  "name": "Sej",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Fisk"
+  ]
+ },
+ "426": {
+  "name": "Fiskgrytbitar",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Fisk"
+  ]
+ },
+ "427": {
+  "name": "Övrig fisk",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Fisk"
+  ]
+ },
+ "429": {
+  "name": "Rödspätta",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Fisk"
+  ]
+ },
+ "431": {
+  "name": "Lutfisk",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Fisk"
+  ]
+ },
+ "432": {
+  "name": "Strömming",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Fisk"
+  ]
+ },
+ "433": {
+  "name": "Koljafile",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Fisk"
+  ]
+ },
+ "434": {
+  "name": "Bläckfisk",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Fisk"
+  ]
+ },
+ "437": {
+  "name": "Fiskpinnar & konserver",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur"
+  ]
+ },
+ "438": {
+  "name": "Fiskpinnar",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Fiskpinnar & konserver"
+  ]
+ },
+ "439": {
+  "name": "Fiskbullar",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Fiskpinnar & konserver"
+  ]
+ },
+ "440": {
+  "name": "Makrill i tomatsås",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Fiskpinnar & konserver"
+  ]
+ },
+ "441": {
+  "name": "Fisknuggets",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Fiskpinnar & konserver"
+  ]
+ },
+ "442": {
+  "name": "Fiskpastejer",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Fiskpinnar & konserver"
+  ]
+ },
+ "443": {
+  "name": "Fiskburgare",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Fiskpinnar & konserver"
+  ]
+ },
+ "444": {
+  "name": "Laxpate",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Fiskpinnar & konserver"
+  ]
+ },
+ "445": {
+  "name": "Kaviar & rom",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur"
+  ]
+ },
+ "446": {
+  "name": "Kaviar",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Kaviar & rom"
+  ]
+ },
+ "447": {
+  "name": "Caviar & stenbitsrom",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Kaviar & rom"
+  ]
+ },
+ "448": {
+  "name": "Fiskrom",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Kaviar & rom"
+  ]
+ },
+ "449": {
+  "name": "Sill, ansjovis & sardiner",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur"
+  ]
+ },
+ "450": {
+  "name": "Sill",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Sill, ansjovis & sardiner"
+  ]
+ },
+ "451": {
+  "name": "Ansjovis",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Sill, ansjovis & sardiner"
+  ]
+ },
+ "452": {
+  "name": "Sardiner",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Sill, ansjovis & sardiner"
+  ]
+ },
+ "453": {
+  "name": "Sardeller",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Sill, ansjovis & sardiner"
+  ]
+ },
+ "454": {
+  "name": "Skaldjur",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur"
+  ]
+ },
+ "455": {
+  "name": "Räkor",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Skaldjur"
+  ]
+ },
+ "456": {
+  "name": "Musslor",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Skaldjur"
+  ]
+ },
+ "457": {
+  "name": "Kräftstjärtar",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Skaldjur"
+  ]
+ },
+ "458": {
+  "name": "Kräftor",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Skaldjur"
+  ]
+ },
+ "459": {
+  "name": "Surimi & crabsticks",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Skaldjur"
+  ]
+ },
+ "460": {
+  "name": "Kammusslor",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Skaldjur"
+  ]
+ },
+ "461": {
+  "name": "Hummer",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Skaldjur"
+  ]
+ },
+ "462": {
+  "name": "Skaldjursmix",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Skaldjur"
+  ]
+ },
+ "465": {
+  "name": "Scampi & Vannameiräkor",
+  "parents": [
+   "Alla varor",
+   "Fisk & skaldjur",
+   "Skaldjur"
+  ]
+ },
+ "466": {
+  "name": "Hem & hushåll",
+  "parents": [
+   "Alla varor"
+  ]
+ },
+ "467": {
+  "name": "Hushålls- & toapapper",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll"
+  ]
+ },
+ "468": {
+  "name": "Toalettpapper",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Hushålls- & toapapper"
+  ]
+ },
+ "469": {
+  "name": "Hushållspapper",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Hushålls- & toapapper"
+  ]
+ },
+ "470": {
+  "name": "Disk & städ",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll"
+  ]
+ },
+ "471": {
+  "name": "Rengöringsmedel",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Disk & städ"
+  ]
+ },
+ "472": {
+  "name": "Avfallspåsar",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Disk & städ"
+  ]
+ },
+ "473": {
+  "name": "Maskindiskmedel",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Disk & städ"
+  ]
+ },
+ "474": {
+  "name": "Diskmedel",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Disk & städ"
+  ]
+ },
+ "475": {
+  "name": "Diskduk",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Disk & städ"
+  ]
+ },
+ "476": {
+  "name": "Städmateriel",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Disk & städ"
+  ]
+ },
+ "477": {
+  "name": "Diskborstar",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Disk & städ"
+  ]
+ },
+ "478": {
+  "name": "Rengöringssvamp",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Disk & städ"
+  ]
+ },
+ "479": {
+  "name": "Stålull",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Disk & städ"
+  ]
+ },
+ "480": {
+  "name": "Dammsugare & dammsugarpåsar",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Disk & städ"
+  ]
+ },
+ "481": {
+  "name": "Möbelvård",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Disk & städ"
+  ]
+ },
+ "482": {
+  "name": "Slask/vaskrensare",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Disk & städ"
+  ]
+ },
+ "483": {
+  "name": "Diskpropp",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Disk & städ"
+  ]
+ },
+ "486": {
+  "name": "Tvätt & klädvård",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll"
+  ]
+ },
+ "487": {
+  "name": "Tvättmedel",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Tvätt & klädvård"
+  ]
+ },
+ "488": {
+  "name": "Sköljmedel",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Tvätt & klädvård"
+  ]
+ },
+ "489": {
+  "name": "Fläckborttagning",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Tvätt & klädvård"
+  ]
+ },
+ "490": {
+  "name": "Klädvårdsrulle",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Tvätt & klädvård"
+  ]
+ },
+ "491": {
+  "name": "Övriga tvättprodukter",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Tvätt & klädvård"
+  ]
+ },
+ "494": {
+  "name": "Påsar, folie & bakformar",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll"
+  ]
+ },
+ "495": {
+  "name": "Frysförvaring",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Påsar, folie & bakformar"
+  ]
+ },
+ "496": {
+  "name": "Bakplåtspapper",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Påsar, folie & bakformar"
+  ]
+ },
+ "497": {
+  "name": "Aluminiumfolie",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Påsar, folie & bakformar"
+  ]
+ },
+ "498": {
+  "name": "Plastpåsar",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Påsar, folie & bakformar"
+  ]
+ },
+ "499": {
+  "name": "Plastfolie",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Påsar, folie & bakformar"
+  ]
+ },
+ "500": {
+  "name": "Engångsbakformar",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Påsar, folie & bakformar"
+  ]
+ },
+ "501": {
+  "name": "Zip-påsar",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Påsar, folie & bakformar"
+  ]
+ },
+ "502": {
+  "name": "Folieformar",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Påsar, folie & bakformar"
+  ]
+ },
+ "503": {
+  "name": "Frysclips/frystejp",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Påsar, folie & bakformar"
+  ]
+ },
+ "504": {
+  "name": "Istärningspåsar",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Påsar, folie & bakformar"
+  ]
+ },
+ "505": {
+  "name": "Smörgåspapper",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Påsar, folie & bakformar"
+  ]
+ },
+ "506": {
+  "name": "Stekpåsar",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Påsar, folie & bakformar"
+  ]
+ },
+ "507": {
+  "name": "Servetter, ljus & engångsartiklar",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll"
+  ]
+ },
+ "508": {
+  "name": "Ljus",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Servetter, ljus & engångsartiklar"
+  ]
+ },
+ "509": {
+  "name": "Servetter & ställ",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Servetter, ljus & engångsartiklar"
+  ]
+ },
+ "510": {
+  "name": "Fest & kalas",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Servetter, ljus & engångsartiklar"
+  ]
+ },
+ "511": {
+  "name": "Engångsglas/bägare",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Servetter, ljus & engångsartiklar"
+  ]
+ },
+ "512": {
+  "name": "Engångstallrikar",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Servetter, ljus & engångsartiklar"
+  ]
+ },
+ "513": {
+  "name": "Engångsbestick",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Servetter, ljus & engångsartiklar"
+  ]
+ },
+ "514": {
+  "name": "Dukar",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Servetter, ljus & engångsartiklar"
+  ]
+ },
+ "515": {
+  "name": "Blommor & växter",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll"
+  ]
+ },
+ "516": {
+  "name": "Blommor",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Blommor & växter"
+  ]
+ },
+ "517": {
+  "name": "Blomjord",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Blommor & växter"
+  ]
+ },
+ "518": {
+  "name": "Växtnäringspreparat",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Blommor & växter"
+  ]
+ },
+ "519": {
+  "name": "Plantering & redskap",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Blommor & växter"
+  ]
+ },
+ "520": {
+  "name": "Trädgårdstillbehör",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Blommor & växter"
+  ]
+ },
+ "521": {
+  "name": "Hushållsel",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll"
+  ]
+ },
+ "522": {
+  "name": "Batterier",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Hushållsel"
+  ]
+ },
+ "523": {
+  "name": "Glödlampor",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Hushållsel"
+  ]
+ },
+ "524": {
+  "name": "Eluttag & sladdar",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Hushållsel"
+  ]
+ },
+ "525": {
+  "name": "Brandvarnare",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Hushållsel"
+  ]
+ },
+ "526": {
+  "name": "Proppar",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Hushållsel"
+  ]
+ },
+ "527": {
+  "name": "Husgeråd",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll"
+  ]
+ },
+ "528": {
+  "name": "Matlådor & flaskor",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Husgeråd"
+  ]
+ },
+ "529": {
+  "name": "Köksredskap",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Husgeråd"
+  ]
+ },
+ "530": {
+  "name": "Köksapparater",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Husgeråd"
+  ]
+ },
+ "531": {
+  "name": "Kniv, sax & skalare",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Husgeråd"
+  ]
+ },
+ "532": {
+  "name": "Bakredskap & formar",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Husgeråd"
+  ]
+ },
+ "534": {
+  "name": "Tillbringare & termosar",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Husgeråd"
+  ]
+ },
+ "535": {
+  "name": "Stekpannor & kastruller",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Husgeråd"
+  ]
+ },
+ "537": {
+  "name": "Kontor & tillbehör",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll"
+  ]
+ },
+ "538": {
+  "name": "Inslagspapper & band",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Kontor & tillbehör"
+  ]
+ },
+ "539": {
+  "name": "Lim, klister, häftmassa & tejp",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Kontor & tillbehör"
+  ]
+ },
+ "540": {
+  "name": "Sortera & förvara",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Kontor & tillbehör"
+  ]
+ },
+ "541": {
+  "name": "Pennor & sudd",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Kontor & tillbehör"
+  ]
+ },
+ "542": {
+  "name": "Gratulationskort",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Kontor & tillbehör"
+  ]
+ },
+ "544": {
+  "name": "Kuvert",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Kontor & tillbehör"
+  ]
+ },
+ "545": {
+  "name": "Gummisnoddar",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Kontor & tillbehör"
+  ]
+ },
+ "546": {
+  "name": "Post-it",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Kontor & tillbehör"
+  ]
+ },
+ "547": {
+  "name": "Presentpåsar & askar",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Kontor & tillbehör"
+  ]
+ },
+ "549": {
+  "name": "Gem",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Kontor & tillbehör"
+  ]
+ },
+ "550": {
+  "name": "Kopieringspapper",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Kontor & tillbehör"
+  ]
+ },
+ "551": {
+  "name": "Häftstift",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Kontor & tillbehör"
+  ]
+ },
+ "552": {
+  "name": "Häftapparater",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Kontor & tillbehör"
+  ]
+ },
+ "553": {
+  "name": "Grill, ved & tändare",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll"
+  ]
+ },
+ "554": {
+  "name": "Tändstickor",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Grill, ved & tändare"
+  ]
+ },
+ "555": {
+  "name": "Braständare & tändblock",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Grill, ved & tändare"
+  ]
+ },
+ "556": {
+  "name": "Tändare",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Grill, ved & tändare"
+  ]
+ },
+ "557": {
+  "name": "Briketter",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Grill, ved & tändare"
+  ]
+ },
+ "558": {
+  "name": "Grillkol",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Grill, ved & tändare"
+  ]
+ },
+ "559": {
+  "name": "Grillrengöring & tillbehör",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Grill, ved & tändare"
+  ]
+ },
+ "560": {
+  "name": "Ved",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Grill, ved & tändare"
+  ]
+ },
+ "561": {
+  "name": "Heminredning",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll"
+  ]
+ },
+ "562": {
+  "name": "Julpynt",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Säsongspynt"
+  ]
+ },
+ "563": {
+  "name": "Ljusslingor och armaturer",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Heminredning"
+  ]
+ },
+ "564": {
+  "name": "Ljus och ljusstakar",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Heminredning"
+  ]
+ },
+ "565": {
+  "name": "Övrigt hem och inredning",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Heminredning"
+  ]
+ },
+ "566": {
+  "name": "Hemtextilier",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Heminredning"
+  ]
+ },
+ "568": {
+  "name": "Leksaker & spel",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll"
+  ]
+ },
+ "569": {
+  "name": "Rita, måla & skapa",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Leksaker & spel"
+  ]
+ },
+ "570": {
+  "name": "Utomhusleksaker",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Leksaker & spel"
+  ]
+ },
+ "571": {
+  "name": "Spel",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Leksaker & spel"
+  ]
+ },
+ "572": {
+  "name": "Pysselböcker",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Leksaker & spel"
+  ]
+ },
+ "573": {
+  "name": "Övriga leksaker",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Leksaker & spel"
+  ]
+ },
+ "574": {
+  "name": "Bilar & flygplan",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Leksaker & spel"
+  ]
+ },
+ "575": {
+  "name": "Färdigmat & mellanmål",
+  "parents": [
+   "Alla varor"
+  ]
+ },
+ "576": {
+  "name": "Färdiglagat & förberett",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål"
+  ]
+ },
+ "577": {
+  "name": "Portionsrätter",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Färdiglagat & förberett"
+  ]
+ },
+ "578": {
+  "name": "Soppor",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Färdiglagat & förberett"
+  ]
+ },
+ "579": {
+  "name": "Färdigrätter",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Färdiglagat & förberett"
+  ]
+ },
+ "580": {
+  "name": "Risgrynsgröt färdig",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Färdiglagat & förberett"
+  ]
+ },
+ "581": {
+  "name": "Plockmat",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Färdiglagat & förberett"
+  ]
+ },
+ "583": {
+  "name": "Specialmat",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Färdiglagat & förberett"
+  ]
+ },
+ "584": {
+  "name": "Pizza, paj & pirog",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål"
+  ]
+ },
+ "585": {
+  "name": "Pizza",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Pizza, paj & pirog"
+  ]
+ },
+ "586": {
+  "name": "Pajer",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Pizza, paj & pirog"
+  ]
+ },
+ "587": {
+  "name": "Piroger",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Pizza, paj & pirog"
+  ]
+ },
+ "588": {
+  "name": "Färdiga pizzabottnar",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Pizza, paj & pirog"
+  ]
+ },
+ "589": {
+  "name": "Pytt, gratäng & pommes",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål"
+  ]
+ },
+ "590": {
+  "name": "Klyftpotatis & pommes",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Pytt, gratäng & pommes"
+  ]
+ },
+ "591": {
+  "name": "Pytt",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Pytt, gratäng & pommes"
+  ]
+ },
+ "592": {
+  "name": "Potatisbullar",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Pytt, gratäng & pommes"
+  ]
+ },
+ "593": {
+  "name": "Potatisgratäng",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Pytt, gratäng & pommes"
+  ]
+ },
+ "594": {
+  "name": "Potatismospulver",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Pytt, gratäng & pommes"
+  ]
+ },
+ "595": {
+  "name": "Rösti",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Pytt, gratäng & pommes"
+  ]
+ },
+ "596": {
+  "name": "Palt & kroppkaka",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Pytt, gratäng & pommes"
+  ]
+ },
+ "597": {
+  "name": "Janssons frestelse",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Pytt, gratäng & pommes"
+  ]
+ },
+ "598": {
+  "name": "Rotmos",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Pytt, gratäng & pommes"
+  ]
+ },
+ "599": {
+  "name": "Rotfruktsgratäng",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Pytt, gratäng & pommes"
+  ]
+ },
+ "600": {
+  "name": "Vegetariska produkter",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål"
+  ]
+ },
+ "601": {
+  "name": "Vegetarisk färs",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Vegetariska produkter"
+  ]
+ },
+ "602": {
+  "name": "Tofu",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Vegetariska produkter"
+  ]
+ },
+ "603": {
+  "name": "Veg. biffar/bullar",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Vegetariska produkter"
+  ]
+ },
+ "604": {
+  "name": "Vegetarisk korv",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Vegetariska produkter"
+  ]
+ },
+ "605": {
+  "name": "Vegetariska bitar",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Vegetariska produkter"
+  ]
+ },
+ "606": {
+  "name": "Falafel",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Vegetariska produkter"
+  ]
+ },
+ "607": {
+  "name": "Veg. hamburgare",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Vegetariska produkter"
+  ]
+ },
+ "608": {
+  "name": "Vegetariska schnitzlar",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Vegetariska produkter"
+  ]
+ },
+ "609": {
+  "name": "Vegetariska nuggets",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Vegetariska produkter"
+  ]
+ },
+ "610": {
+  "name": "Vegetarisk file",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Vegetariska produkter"
+  ]
+ },
+ "611": {
+  "name": "Vegetariskt pålägg",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Vegetariska produkter"
+  ]
+ },
+ "612": {
+  "name": "Vegetarisk pulled",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Vegetariska produkter"
+  ]
+ },
+ "613": {
+  "name": "Vegetarisk kebab",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Vegetariska produkter"
+  ]
+ },
+ "614": {
+  "name": "Vegetariskt bacon",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Vegetariska produkter"
+  ]
+ },
+ "615": {
+  "name": "Sojaprodukter",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Vegetariska produkter"
+  ]
+ },
+ "616": {
+  "name": "Pannkakor & plättar",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål"
+  ]
+ },
+ "617": {
+  "name": "Pannkakor",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Pannkakor & plättar"
+  ]
+ },
+ "618": {
+  "name": "Crepes",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Pannkakor & plättar"
+  ]
+ },
+ "619": {
+  "name": "Våffelmix",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Pannkakor & plättar"
+  ]
+ },
+ "620": {
+  "name": "Raggmunk",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Pannkakor & plättar"
+  ]
+ },
+ "621": {
+  "name": "Pannkaksmix",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Pannkakor & plättar"
+  ]
+ },
+ "622": {
+  "name": "Grytbas & kryddmix",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål"
+  ]
+ },
+ "623": {
+  "name": "Grytbas",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Grytbas & kryddmix"
+  ]
+ },
+ "624": {
+  "name": "Kryddmix",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Grytbas & kryddmix"
+  ]
+ },
+ "625": {
+  "name": "Mellanmål",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål"
+  ]
+ },
+ "626": {
+  "name": "Smörgåsar färdiga",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Mellanmål"
+  ]
+ },
+ "627": {
+  "name": "Kräm",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Mellanmål"
+  ]
+ },
+ "628": {
+  "name": "Nöt- och fruktmix",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Mellanmål"
+  ]
+ },
+ "629": {
+  "name": "Bars",
+  "parents": [
+   "Alla varor",
+   "Färdigmat & mellanmål",
+   "Mellanmål"
+  ]
+ },
+ "630": {
+  "name": "Glass, godis & snacks",
+  "parents": [
+   "Alla varor"
+  ]
+ },
+ "631": {
+  "name": "Godis",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks"
+  ]
+ },
+ "632": {
+  "name": "Godispåsar",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks",
+   "Godis"
+  ]
+ },
+ "633": {
+  "name": "Lösviktsgodis",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks",
+   "Godis"
+  ]
+ },
+ "634": {
+  "name": "Lakrits",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks",
+   "Godis"
+  ]
+ },
+ "635": {
+  "name": "Halstabletter",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks",
+   "Godis"
+  ]
+ },
+ "636": {
+  "name": "Tuggummi",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks",
+   "Godis"
+  ]
+ },
+ "637": {
+  "name": "Övrigt godis",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks",
+   "Godis"
+  ]
+ },
+ "638": {
+  "name": "Tablettaskar",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks",
+   "Godis"
+  ]
+ },
+ "639": {
+  "name": "Choklad",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks"
+  ]
+ },
+ "640": {
+  "name": "Chokladkakor",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks",
+   "Choklad"
+  ]
+ },
+ "641": {
+  "name": "Chokladstycksaker",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks",
+   "Choklad"
+  ]
+ },
+ "642": {
+  "name": "Praliner & chokladaskar",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks",
+   "Choklad"
+  ]
+ },
+ "643": {
+  "name": "Vegansk choklad",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks",
+   "Choklad"
+  ]
+ },
+ "644": {
+  "name": "Chips",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks"
+  ]
+ },
+ "645": {
+  "name": "Potatischips",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks",
+   "Chips"
+  ]
+ },
+ "646": {
+  "name": "Dipp",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks",
+   "Chips"
+  ]
+ },
+ "647": {
+  "name": "Övriga chips",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks",
+   "Chips"
+  ]
+ },
+ "648": {
+  "name": "Linschips",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks",
+   "Chips"
+  ]
+ },
+ "649": {
+  "name": "Glass",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks"
+  ]
+ },
+ "650": {
+  "name": "Glasspaket",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks",
+   "Glass"
+  ]
+ },
+ "651": {
+  "name": "Styckförpackade glassar",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks",
+   "Glass"
+  ]
+ },
+ "652": {
+  "name": "Glasstillbehör",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks",
+   "Glass"
+  ]
+ },
+ "653": {
+  "name": "Vegansk glass",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks",
+   "Glass"
+  ]
+ },
+ "654": {
+  "name": "Snacks",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks"
+  ]
+ },
+ "655": {
+  "name": "Snacksnötter",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks",
+   "Snacks"
+  ]
+ },
+ "656": {
+  "name": "Ostbågar",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks",
+   "Snacks"
+  ]
+ },
+ "657": {
+  "name": "Popcorn",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks",
+   "Snacks"
+  ]
+ },
+ "658": {
+  "name": "Övrigt snacks",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks",
+   "Snacks"
+  ]
+ },
+ "659": {
+  "name": "Naturgodis",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks",
+   "Snacks"
+  ]
+ },
+ "660": {
+  "name": "Salta pinnar",
+  "parents": [
+   "Alla varor",
+   "Glass, godis & snacks",
+   "Snacks"
+  ]
+ },
+ "663": {
+  "name": "Barn & baby",
+  "parents": [
+   "Alla varor"
+  ]
+ },
+ "664": {
+  "name": "Barnmat",
+  "parents": [
+   "Alla varor",
+   "Barn & baby"
+  ]
+ },
+ "665": {
+  "name": "Barnsmoothies & klämmisar",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Barnmat"
+  ]
+ },
+ "666": {
+  "name": "Barnsnacks och mellanmål",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Barnmat"
+  ]
+ },
+ "667": {
+  "name": "Barnmat 6 mån",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Barnmat"
+  ]
+ },
+ "668": {
+  "name": "Barnmat 8 mån",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Barnmat"
+  ]
+ },
+ "669": {
+  "name": "Barnmat 12 mån +",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Barnmat"
+  ]
+ },
+ "671": {
+  "name": "Barnmat 4 mån",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Barnmat"
+  ]
+ },
+ "675": {
+  "name": "Barntillbehör",
+  "parents": [
+   "Alla varor",
+   "Barn & baby"
+  ]
+ },
+ "676": {
+  "name": "Tvättlappar & våtservetter",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Barntillbehör"
+  ]
+ },
+ "677": {
+  "name": "Bad & dusch",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Barntillbehör"
+  ]
+ },
+ "678": {
+  "name": "Nappflaskor",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Nappar & Nappflaskor"
+  ]
+ },
+ "680": {
+  "name": "Nappar",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Nappar & Nappflaskor"
+  ]
+ },
+ "681": {
+  "name": "Barnvård",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Barntillbehör"
+  ]
+ },
+ "682": {
+  "name": "Äta och mata",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Barntillbehör"
+  ]
+ },
+ "683": {
+  "name": "Välling & gröt",
+  "parents": [
+   "Alla varor",
+   "Barn & baby"
+  ]
+ },
+ "684": {
+  "name": "Blöjor",
+  "parents": [
+   "Alla varor",
+   "Barn & baby"
+  ]
+ },
+ "685": {
+  "name": "Libero",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Blöjor"
+  ]
+ },
+ "686": {
+  "name": "Pampers",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Blöjor"
+  ]
+ },
+ "688": {
+  "name": "Huggies",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Blöjor"
+  ]
+ },
+ "690": {
+  "name": "Leksaker baby & barn",
+  "parents": [
+   "Alla varor",
+   "Barn & baby"
+  ]
+ },
+ "692": {
+  "name": "Leksaker för små barn",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Leksaker baby & barn"
+  ]
+ },
+ "693": {
+  "name": "Apotek, skönhet & hälsa",
+  "parents": [
+   "Alla varor"
+  ]
+ },
+ "694": {
+  "name": "Mun och tänder",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa"
+  ]
+ },
+ "695": {
+  "name": "Tandkräm",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Mun och tänder"
+  ]
+ },
+ "696": {
+  "name": "Tandborste",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Mun och tänder"
+  ]
+ },
+ "697": {
+  "name": "Mellanrumsrengöring",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Mun och tänder"
+  ]
+ },
+ "698": {
+  "name": "Munskölj och dålig andedräkt",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Mun och tänder"
+  ]
+ },
+ "699": {
+  "name": "Eltandborstar & borsthuvud",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Mun och tänder"
+  ]
+ },
+ "701": {
+  "name": "Protes",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Mun och tänder"
+  ]
+ },
+ "702": {
+  "name": "Händer och fötter",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa"
+  ]
+ },
+ "703": {
+  "name": "Handvård",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Händer och fötter"
+  ]
+ },
+ "704": {
+  "name": "Tvättservetter",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Händer och fötter"
+  ]
+ },
+ "705": {
+  "name": "Nagelvård",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Händer och fötter"
+  ]
+ },
+ "706": {
+  "name": "Handsprit",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Händer och fötter"
+  ]
+ },
+ "707": {
+  "name": "Fotvård",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Händer och fötter"
+  ]
+ },
+ "708": {
+  "name": "Skavsår",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Händer och fötter"
+  ]
+ },
+ "709": {
+  "name": "Tillbehör händer och fötter",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Händer och fötter"
+  ]
+ },
+ "710": {
+  "name": "Hudvård",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa"
+  ]
+ },
+ "711": {
+  "name": "Bad och dusch",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Hudvård"
+  ]
+ },
+ "712": {
+  "name": "Deodorant",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Hudvård"
+  ]
+ },
+ "713": {
+  "name": "Kroppsvård",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Hudvård"
+  ]
+ },
+ "714": {
+  "name": "Cerat",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Hudvård"
+  ]
+ },
+ "715": {
+  "name": "Hårborttagning",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Hudvård"
+  ]
+ },
+ "716": {
+  "name": "Hudvård för barn",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Hudvård"
+  ]
+ },
+ "717": {
+  "name": "Solkräm",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Hudvård"
+  ]
+ },
+ "718": {
+  "name": "Hudlotion",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Hudvård"
+  ]
+ },
+ "719": {
+  "name": "Hårvård",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa"
+  ]
+ },
+ "720": {
+  "name": "Schampo",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Hårvård"
+  ]
+ },
+ "721": {
+  "name": "Balsam",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Hårvård"
+  ]
+ },
+ "722": {
+  "name": "Stylingprodukter",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Hårvård"
+  ]
+ },
+ "724": {
+  "name": "Inpackning och hårkurer",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Hårvård"
+  ]
+ },
+ "725": {
+  "name": "Tillbehör hårvård",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Hårvård"
+  ]
+ },
+ "726": {
+  "name": "Hårkur",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Hårvård"
+  ]
+ },
+ "727": {
+  "name": "Hårfärg och toning",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Hårvård"
+  ]
+ },
+ "728": {
+  "name": "Löss",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Hårvård"
+  ]
+ },
+ "730": {
+  "name": "Intim och underliv",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa"
+  ]
+ },
+ "731": {
+  "name": "Intimhygien och mensskydd",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Intim och underliv"
+  ]
+ },
+ "732": {
+  "name": "Rengöring",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Intim och underliv"
+  ]
+ },
+ "733": {
+  "name": "Intimrakning",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Intim och underliv"
+  ]
+ },
+ "734": {
+  "name": "Tester",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Intim och underliv"
+  ]
+ },
+ "740": {
+  "name": "Ansiktsvård",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa"
+  ]
+ },
+ "741": {
+  "name": "Ansiktsrengöring",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Ansiktsvård"
+  ]
+ },
+ "742": {
+  "name": "Rakning",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Ansiktsvård"
+  ]
+ },
+ "743": {
+  "name": "Dagkräm",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Ansiktsvård"
+  ]
+ },
+ "744": {
+  "name": "Läppvård",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Ansiktsvård"
+  ]
+ },
+ "745": {
+  "name": "Nattkräm",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Ansiktsvård"
+  ]
+ },
+ "746": {
+  "name": "Ansiktsmask och peeling",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Ansiktsvård"
+  ]
+ },
+ "747": {
+  "name": "Kost och hälsa",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa"
+  ]
+ },
+ "749": {
+  "name": "Proteinbars",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Kost och hälsa"
+  ]
+ },
+ "750": {
+  "name": "Viktkontroll",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Kost och hälsa"
+  ]
+ },
+ "751": {
+  "name": "Energitillskott",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Kost och hälsa"
+  ]
+ },
+ "752": {
+  "name": "Hälsokost och dryck",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Kost och hälsa"
+  ]
+ },
+ "754": {
+  "name": "Förkylning",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa"
+  ]
+ },
+ "755": {
+  "name": "Näsdukar",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Förkylning"
+  ]
+ },
+ "756": {
+  "name": "Nässpray och näsdroppar",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Åldersgräns 18+ receptfria läkemedel"
+  ]
+ },
+ "757": {
+  "name": "Ont i halsen",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Åldersgräns 18+ receptfria läkemedel"
+  ]
+ },
+ "758": {
+  "name": "Vitaminer och kosttillskott",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa"
+  ]
+ },
+ "759": {
+  "name": "C-vitamin",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Vitaminer och kosttillskott"
+  ]
+ },
+ "760": {
+  "name": "D-Vitamin",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Vitaminer och kosttillskott"
+  ]
+ },
+ "761": {
+  "name": "Multivitamin",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Vitaminer och kosttillskott"
+  ]
+ },
+ "762": {
+  "name": "Mineraler",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Vitaminer och kosttillskott"
+  ]
+ },
+ "763": {
+  "name": "Leder och muskler",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Vitaminer och kosttillskott"
+  ]
+ },
+ "764": {
+  "name": "Sporttillskott",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Vitaminer och kosttillskott"
+  ]
+ },
+ "765": {
+  "name": "Värk och feber",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Åldersgräns 18+ receptfria läkemedel"
+  ]
+ },
+ "766": {
+  "name": "Huvudvärk och feber",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Åldersgräns 18+ receptfria läkemedel"
+  ]
+ },
+ "767": {
+  "name": "Värk och feber hos barn",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Åldersgräns 18+ receptfria läkemedel"
+  ]
+ },
+ "769": {
+  "name": "Sår, bett och stick",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa"
+  ]
+ },
+ "770": {
+  "name": "Plåster",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Sår, bett och stick"
+  ]
+ },
+ "771": {
+  "name": "Insektsbett",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Sår, bett och stick"
+  ]
+ },
+ "772": {
+  "name": "Mage",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa"
+  ]
+ },
+ "773": {
+  "name": "Vätskeersättning",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Mage"
+  ]
+ },
+ "774": {
+  "name": "Halsbränna",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Mage"
+  ]
+ },
+ "775": {
+  "name": "Sex och lust",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa"
+  ]
+ },
+ "776": {
+  "name": "Kondom",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Sex och lust"
+  ]
+ },
+ "777": {
+  "name": "Glidmedel",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Sex och lust"
+  ]
+ },
+ "780": {
+  "name": "Sluta röka",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Åldersgräns 18+ receptfria läkemedel"
+  ]
+ },
+ "783": {
+  "name": "Kryddor & smaksättare",
+  "parents": [
+   "Alla varor"
+  ]
+ },
+ "784": {
+  "name": "Kryddor & örter",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare"
+  ]
+ },
+ "785": {
+  "name": "Persilja",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Kryddor & örter"
+  ]
+ },
+ "786": {
+  "name": "Ingefära",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Kryddor & örter"
+  ]
+ },
+ "787": {
+  "name": "Basilika",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Kryddor & örter"
+  ]
+ },
+ "788": {
+  "name": "Koriander",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Kryddor & örter"
+  ]
+ },
+ "789": {
+  "name": "Peppar",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Kryddor & örter"
+  ]
+ },
+ "790": {
+  "name": "Saffran",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Kryddor & örter"
+  ]
+ },
+ "791": {
+  "name": "Dill",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Kryddor & örter"
+  ]
+ },
+ "792": {
+  "name": "Timjan",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Kryddor & örter"
+  ]
+ },
+ "793": {
+  "name": "Kanel",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Kryddor & örter"
+  ]
+ },
+ "794": {
+  "name": "Övriga kryddor",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Kryddor & örter"
+  ]
+ },
+ "795": {
+  "name": "Gräslök",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Kryddor & örter"
+  ]
+ },
+ "796": {
+  "name": "Oregano",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Kryddor & örter"
+  ]
+ },
+ "797": {
+  "name": "Paprikakrydda",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Kryddor & örter"
+  ]
+ },
+ "798": {
+  "name": "Mynta",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Kryddor & örter"
+  ]
+ },
+ "799": {
+  "name": "Rosmarin",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Kryddor & örter"
+  ]
+ },
+ "800": {
+  "name": "Kardemumma",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Kryddor & örter"
+  ]
+ },
+ "801": {
+  "name": "Curry",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Kryddor & örter"
+  ]
+ },
+ "802": {
+  "name": "Vitlökspulver",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Kryddor & örter"
+  ]
+ },
+ "803": {
+  "name": "Spiskummin",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Kryddor & örter"
+  ]
+ },
+ "804": {
+  "name": "Lagerblad",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Kryddor & örter"
+  ]
+ },
+ "805": {
+  "name": "Såser & aromsmör",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare"
+  ]
+ },
+ "806": {
+  "name": "Bearnaisesås",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Såser & aromsmör"
+  ]
+ },
+ "807": {
+  "name": "Kebabsås",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Såser & aromsmör"
+  ]
+ },
+ "808": {
+  "name": "Remouladsås",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Såser & aromsmör"
+  ]
+ },
+ "809": {
+  "name": "Aioli",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Såser & aromsmör"
+  ]
+ },
+ "810": {
+  "name": "Ostsås",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Såser & aromsmör"
+  ]
+ },
+ "811": {
+  "name": "Pizzasås",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Såser & aromsmör"
+  ]
+ },
+ "812": {
+  "name": "Vitvinssås",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Såser & aromsmör"
+  ]
+ },
+ "813": {
+  "name": "Tzatziki",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Såser & aromsmör"
+  ]
+ },
+ "814": {
+  "name": "Gräddsås",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Såser & aromsmör"
+  ]
+ },
+ "815": {
+  "name": "Bechamelsås",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Såser & aromsmör"
+  ]
+ },
+ "816": {
+  "name": "Romsås",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Såser & aromsmör"
+  ]
+ },
+ "817": {
+  "name": "Mango chutney",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Såser & aromsmör"
+  ]
+ },
+ "818": {
+  "name": "Aromsmör",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Såser & aromsmör"
+  ]
+ },
+ "819": {
+  "name": "Övrig sås",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Såser & aromsmör"
+  ]
+ },
+ "820": {
+  "name": "Hollandaisesås",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Såser & aromsmör"
+  ]
+ },
+ "821": {
+  "name": "Mangorajasås",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Såser & aromsmör"
+  ]
+ },
+ "822": {
+  "name": "Brunsås",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Såser & aromsmör"
+  ]
+ },
+ "823": {
+  "name": "Hovmästarsås",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Såser & aromsmör"
+  ]
+ },
+ "824": {
+  "name": "Rödvinssås",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Såser & aromsmör"
+  ]
+ },
+ "825": {
+  "name": "Worcestersås",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Såser & aromsmör"
+  ]
+ },
+ "826": {
+  "name": "Buljong & fond",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare"
+  ]
+ },
+ "827": {
+  "name": "Buljong",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Buljong & fond"
+  ]
+ },
+ "828": {
+  "name": "Fonder",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Buljong & fond"
+  ]
+ },
+ "829": {
+  "name": "Dressing, dip & röror",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare"
+  ]
+ },
+ "830": {
+  "name": "Dressing",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Dressing, dip & röror"
+  ]
+ },
+ "831": {
+  "name": "Hummus och meze",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Dressing, dip & röror"
+  ]
+ },
+ "832": {
+  "name": "Rödbetssallad",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Dressing, dip & röror"
+  ]
+ },
+ "833": {
+  "name": "Skagenröra",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Dressing, dip & röror"
+  ]
+ },
+ "834": {
+  "name": "Potatissallad",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Dressing, dip & röror"
+  ]
+ },
+ "835": {
+  "name": "Räksallad",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Dressing, dip & röror"
+  ]
+ },
+ "836": {
+  "name": "Coleslaw",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Dressing, dip & röror"
+  ]
+ },
+ "837": {
+  "name": "Mimosa",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Dressing, dip & röror"
+  ]
+ },
+ "838": {
+  "name": "Gurksallad",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Dressing, dip & röror"
+  ]
+ },
+ "839": {
+  "name": "Röror",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Dressing, dip & röror"
+  ]
+ },
+ "840": {
+  "name": "Dallassallad",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Dressing, dip & röror"
+  ]
+ },
+ "841": {
+  "name": "Legymsallad",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Dressing, dip & röror"
+  ]
+ },
+ "842": {
+  "name": "Kräftröra",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Dressing, dip & röror"
+  ]
+ },
+ "843": {
+  "name": "Champinjon creme",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Dressing, dip & röror"
+  ]
+ },
+ "844": {
+  "name": "Gubbröra",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Dressing, dip & röror"
+  ]
+ },
+ "845": {
+  "name": "Chili",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare"
+  ]
+ },
+ "846": {
+  "name": "Chilifrukter",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Chili"
+  ]
+ },
+ "847": {
+  "name": "Chiliflakes",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Chili"
+  ]
+ },
+ "848": {
+  "name": "Jalapeno konserverad",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Chili"
+  ]
+ },
+ "849": {
+  "name": "Sambal oelek",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Chili"
+  ]
+ },
+ "850": {
+  "name": "Sriracha",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Chili"
+  ]
+ },
+ "851": {
+  "name": "Chilipeppar & -pulver",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Chili"
+  ]
+ },
+ "852": {
+  "name": "Cayennepeppar",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Chili"
+  ]
+ },
+ "853": {
+  "name": "Tabasco",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Chili"
+  ]
+ },
+ "854": {
+  "name": "Chipotle",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Chili"
+  ]
+ },
+ "855": {
+  "name": "Anchochili",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Chili"
+  ]
+ },
+ "856": {
+  "name": "Salt",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare"
+  ]
+ },
+ "857": {
+  "name": "Salt fint",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Salt"
+  ]
+ },
+ "858": {
+  "name": "Flingsalt",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Salt"
+  ]
+ },
+ "859": {
+  "name": "Örtsalt",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Salt"
+  ]
+ },
+ "860": {
+  "name": "Havssalt",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Salt"
+  ]
+ },
+ "861": {
+  "name": "Grovt salt",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Salt"
+  ]
+ },
+ "862": {
+  "name": "Mineralsalt",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Salt"
+  ]
+ },
+ "863": {
+  "name": "Smaksatt salt",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Salt"
+  ]
+ },
+ "865": {
+  "name": "Soja",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare"
+  ]
+ },
+ "866": {
+  "name": "Japansk soja",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Soja"
+  ]
+ },
+ "867": {
+  "name": "Kinesisk soja",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Soja"
+  ]
+ },
+ "868": {
+  "name": "Övrig soja",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Soja"
+  ]
+ },
+ "869": {
+  "name": "Pressad citrus & ingefära",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare"
+  ]
+ },
+ "870": {
+  "name": "Citronjuice - råpressad",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Pressad citrus & ingefära"
+  ]
+ },
+ "871": {
+  "name": "Limejuice - råpressad",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Pressad citrus & ingefära"
+  ]
+ },
+ "872": {
+  "name": "Djurmat & tillbehör",
+  "parents": [
+   "Alla varor"
+  ]
+ },
+ "873": {
+  "name": "Kattmat",
+  "parents": [
+   "Alla varor",
+   "Djurmat & tillbehör"
+  ]
+ },
+ "874": {
+  "name": "Kattmat våtfoder",
+  "parents": [
+   "Alla varor",
+   "Djurmat & tillbehör",
+   "Kattmat"
+  ]
+ },
+ "875": {
+  "name": "Kattmat gourmet",
+  "parents": [
+   "Alla varor",
+   "Djurmat & tillbehör",
+   "Kattmat"
+  ]
+ },
+ "876": {
+  "name": "Kattgodbitar & tillskott",
+  "parents": [
+   "Alla varor",
+   "Djurmat & tillbehör",
+   "Kattmat"
+  ]
+ },
+ "877": {
+  "name": "Kattmat torrfoder",
+  "parents": [
+   "Alla varor",
+   "Djurmat & tillbehör",
+   "Kattmat"
+  ]
+ },
+ "878": {
+  "name": "Kattmat färskfoder",
+  "parents": [
+   "Alla varor",
+   "Djurmat & tillbehör",
+   "Kattmat"
+  ]
+ },
+ "879": {
+  "name": "Hundmat",
+  "parents": [
+   "Alla varor",
+   "Djurmat & tillbehör"
+  ]
+ },
+ "880": {
+  "name": "Hundgodis & snacks",
+  "parents": [
+   "Alla varor",
+   "Djurmat & tillbehör",
+   "Hundmat"
+  ]
+ },
+ "881": {
+  "name": "Hundmat färskfoder",
+  "parents": [
+   "Alla varor",
+   "Djurmat & tillbehör",
+   "Hundmat"
+  ]
+ },
+ "882": {
+  "name": "Hundmat torrfoder",
+  "parents": [
+   "Alla varor",
+   "Djurmat & tillbehör",
+   "Hundmat"
+  ]
+ },
+ "883": {
+  "name": "Hundmat våtfoder",
+  "parents": [
+   "Alla varor",
+   "Djurmat & tillbehör",
+   "Hundmat"
+  ]
+ },
+ "884": {
+  "name": "Kattillbehör",
+  "parents": [
+   "Alla varor",
+   "Djurmat & tillbehör"
+  ]
+ },
+ "885": {
+  "name": "Kattsand",
+  "parents": [
+   "Alla varor",
+   "Djurmat & tillbehör",
+   "Kattillbehör"
+  ]
+ },
+ "886": {
+  "name": "Hundtillbehör",
+  "parents": [
+   "Alla varor",
+   "Djurmat & tillbehör"
+  ]
+ },
+ "887": {
+  "name": "Hundbajspåse",
+  "parents": [
+   "Alla varor",
+   "Djurmat & tillbehör",
+   "Hundtillbehör"
+  ]
+ },
+ "888": {
+  "name": "Hundschampo",
+  "parents": [
+   "Alla varor",
+   "Djurmat & tillbehör",
+   "Hundtillbehör"
+  ]
+ },
+ "889": {
+  "name": "Fågelmat",
+  "parents": [
+   "Alla varor",
+   "Djurmat & tillbehör"
+  ]
+ },
+ "890": {
+  "name": "Djurtillbehör",
+  "parents": [
+   "Alla varor",
+   "Djurmat & tillbehör"
+  ]
+ },
+ "891": {
+  "name": "Övrig djurmat",
+  "parents": [
+   "Alla varor",
+   "Djurmat & tillbehör"
+  ]
+ },
+ "892": {
+  "name": "Kiosk & tidningar",
+  "parents": [
+   "Alla varor"
+  ]
+ },
+ "893": {
+  "name": "Tobak",
+  "parents": [
+   "Alla varor",
+   "Kiosk & tidningar"
+  ]
+ },
+ "894": {
+  "name": "Cigaretter",
+  "parents": [
+   "Alla varor",
+   "Kiosk & tidningar",
+   "Tobak"
+  ]
+ },
+ "895": {
+  "name": "Portion snus",
+  "parents": [
+   "Alla varor",
+   "Kiosk & tidningar",
+   "Tobak"
+  ]
+ },
+ "896": {
+  "name": "Lös snus",
+  "parents": [
+   "Alla varor",
+   "Kiosk & tidningar",
+   "Tobak"
+  ]
+ },
+ "897": {
+  "name": "Tidningar",
+  "parents": [
+   "Alla varor",
+   "Kiosk & tidningar"
+  ]
+ },
+ "898": {
+  "name": "Korsordstidningar",
+  "parents": [
+   "Alla varor",
+   "Kiosk & tidningar",
+   "Tidningar"
+  ]
+ },
+ "899": {
+  "name": "Damtidningar",
+  "parents": [
+   "Alla varor",
+   "Kiosk & tidningar",
+   "Tidningar"
+  ]
+ },
+ "900": {
+  "name": "Kändistidningar",
+  "parents": [
+   "Alla varor",
+   "Kiosk & tidningar",
+   "Tidningar"
+  ]
+ },
+ "901": {
+  "name": "Specialtidningar",
+  "parents": [
+   "Alla varor",
+   "Kiosk & tidningar",
+   "Tidningar"
+  ]
+ },
+ "902": {
+  "name": "Inredningstidningar",
+  "parents": [
+   "Alla varor",
+   "Kiosk & tidningar",
+   "Tidningar"
+  ]
+ },
+ "903": {
+  "name": "Barntidningar",
+  "parents": [
+   "Alla varor",
+   "Kiosk & tidningar",
+   "Tidningar"
+  ]
+ },
+ "904": {
+  "name": "Mattidningar",
+  "parents": [
+   "Alla varor",
+   "Kiosk & tidningar",
+   "Tidningar"
+  ]
+ },
+ "905": {
+  "name": "Träning & hälsa",
+  "parents": [
+   "Alla varor",
+   "Kiosk & tidningar",
+   "Tidningar"
+  ]
+ },
+ "906": {
+  "name": "Tobaksfritt",
+  "parents": [
+   "Alla varor",
+   "Kiosk & tidningar"
+  ]
+ },
+ "909": {
+  "name": "Frukt- och grönsakslådor",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt"
+  ]
+ },
+ "910": {
+  "name": "Frukt- och grönsakslådor",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt"
+  ]
+ },
+ "911": {
+  "name": "Prismatch",
+  "parents": [
+   "Alla varor"
+  ]
+ },
+ "912": {
+  "name": "Prismatch: Frukt & Grönt",
+  "parents": [
+   "Alla varor",
+   "Prismatch"
+  ]
+ },
+ "913": {
+  "name": "Prismatch: Mejeri, Ost & Juice",
+  "parents": [
+   "Alla varor",
+   "Prismatch"
+  ]
+ },
+ "914": {
+  "name": "Prismatch: Bröd & Bageri",
+  "parents": [
+   "Alla varor",
+   "Prismatch"
+  ]
+ },
+ "915": {
+  "name": "Prismatch: Dryck",
+  "parents": [
+   "Alla varor",
+   "Prismatch"
+  ]
+ },
+ "916": {
+  "name": "Prismatch: Frukt",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Frukt & Grönt"
+  ]
+ },
+ "917": {
+  "name": "Prismatch: Grönsaker",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Frukt & Grönt"
+  ]
+ },
+ "918": {
+  "name": "Prismatch: Frysta Grönsaker, Frukt & Bär",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Frukt & Grönt"
+  ]
+ },
+ "919": {
+  "name": "Prismatch: Kex",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Bröd & Bageri"
+  ]
+ },
+ "920": {
+  "name": "Prismatch: Matbröd",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Bröd & Bageri"
+  ]
+ },
+ "921": {
+  "name": "Prismatch: Korv- & Hamburgerbröd",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Bröd & Bageri"
+  ]
+ },
+ "922": {
+  "name": "Prismatch: Knäckebröd & Skorpor",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Bröd & Bageri"
+  ]
+ },
+ "923": {
+  "name": "Prismatch: Fisk & Skaldjur",
+  "parents": [
+   "Alla varor",
+   "Prismatch"
+  ]
+ },
+ "924": {
+  "name": "Prismatch: Fisk, Fiskpinnar & Nuggets",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Fisk & Skaldjur"
+  ]
+ },
+ "925": {
+  "name": "Prismatch: Kaviar & Konserver",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Fisk & Skaldjur"
+  ]
+ },
+ "926": {
+  "name": "Prismatch: Skaldjur",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Fisk & Skaldjur"
+  ]
+ },
+ "927": {
+  "name": "Åldersgräns 18+ receptfria läkemedel",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa"
+  ]
+ },
+ "935": {
+  "name": "Till charkbrickan",
+  "parents": [
+   "Alla varor",
+   "Vår delikatessdisk"
+  ]
+ },
+ "936": {
+  "name": "Till ostbrickan",
+  "parents": [
+   "Alla varor",
+   "Vår delikatessdisk"
+  ]
+ },
+ "937": {
+  "name": "Tillbehör",
+  "parents": [
+   "Alla varor",
+   "Vår delikatessdisk"
+  ]
+ },
+ "938": {
+  "name": "Delisnacks",
+  "parents": [
+   "Alla varor",
+   "Vår delikatessdisk"
+  ]
+ },
+ "939": {
+  "name": "Matigare kex",
+  "parents": [
+   "Alla varor",
+   "Vår delikatessdisk"
+  ]
+ },
+ "940": {
+  "name": "Nytt hos oss",
+  "parents": [
+   "Alla varor"
+  ]
+ },
+ "945": {
+  "name": "Köp fler spara mer",
+  "parents": [
+   "Alla varor"
+  ]
+ },
+ "946": {
+  "name": "Fyll skafferiet",
+  "parents": [
+   "Alla varor",
+   "Köp fler spara mer"
+  ]
+ },
+ "953": {
+  "name": "Fyll kylen",
+  "parents": [
+   "Alla varor",
+   "Köp fler spara mer"
+  ]
+ },
+ "954": {
+  "name": "Allergi",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Åldersgräns 18+ receptfria läkemedel"
+  ]
+ },
+ "955": {
+  "name": "Prismatch: Deg & Bak",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Bröd & Bageri"
+  ]
+ },
+ "956": {
+  "name": "Prismatch: Kaffebröd & Tårtor",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Bröd & Bageri"
+  ]
+ },
+ "957": {
+  "name": "Prismatch: Mineralvatten",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Dryck"
+  ]
+ },
+ "958": {
+  "name": "Prismatch: Läsk",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Dryck"
+  ]
+ },
+ "959": {
+  "name": "Prismatch: Kaffe",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Dryck"
+  ]
+ },
+ "960": {
+  "name": "Prismatch: Funktionella drycker",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Dryck"
+  ]
+ },
+ "962": {
+  "name": "Prismatch: Mjölk",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Mejeri, Ost & Juice"
+  ]
+ },
+ "963": {
+  "name": "Prismatch: Filmjölk & Yoghurt",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Mejeri, Ost & Juice"
+  ]
+ },
+ "964": {
+  "name": "Prismatch: Påläggsost & Färskost",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Mejeri, Ost & Juice"
+  ]
+ },
+ "965": {
+  "name": "Prismatch: Ägg",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Mejeri, Ost & Juice"
+  ]
+ },
+ "966": {
+  "name": "Prismatch: Matlagningsmejeri",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Mejeri, Ost & Juice"
+  ]
+ },
+ "967": {
+  "name": "Prismatch: Växtbaserat",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Mejeri, Ost & Juice"
+  ]
+ },
+ "968": {
+  "name": "Prismatch: Smör & Margarin",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Mejeri, Ost & Juice"
+  ]
+ },
+ "969": {
+  "name": "Prismatch: Juice & Fruktdryck",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Mejeri, Ost & Juice"
+  ]
+ },
+ "971": {
+  "name": "Prismatch: Cottage cheese & Kvarg",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Mejeri, Ost & Juice"
+  ]
+ },
+ "976": {
+  "name": "Fyll på med dryck",
+  "parents": [
+   "Alla varor",
+   "Köp fler spara mer"
+  ]
+ },
+ "977": {
+  "name": "Fyll på med kryddor",
+  "parents": [
+   "Alla varor",
+   "Köp fler spara mer"
+  ]
+ },
+ "979": {
+  "name": "Fyll på i städskåpet",
+  "parents": [
+   "Alla varor",
+   "Köp fler spara mer"
+  ]
+ },
+ "980": {
+  "name": "Fyll på i badrumsskåpet",
+  "parents": [
+   "Alla varor",
+   "Köp fler spara mer"
+  ]
+ },
+ "981": {
+  "name": "Fyll på med godis & snacks",
+  "parents": [
+   "Alla varor",
+   "Köp fler spara mer"
+  ]
+ },
+ "982": {
+  "name": "Prismatch: Kött & Chark",
+  "parents": [
+   "Alla varor",
+   "Prismatch"
+  ]
+ },
+ "983": {
+  "name": "Prismatch: Kött",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Kött & Chark"
+  ]
+ },
+ "984": {
+  "name": "Prismatch: Kyckling & Fågel",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Kött & Chark"
+  ]
+ },
+ "985": {
+  "name": "Prismatch: Bacon, Kassler & Blodpudding",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Kött & Chark"
+  ]
+ },
+ "986": {
+  "name": "Prismatch: Korv",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Kött & Chark"
+  ]
+ },
+ "987": {
+  "name": "Prismatch: Pålägg",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Kött & Chark"
+  ]
+ },
+ "988": {
+  "name": "Prismatch: Bullar, Biffar & Nuggets",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Kött & Chark"
+  ]
+ },
+ "989": {
+  "name": "Prismatch: Charkuterier",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Kött & Chark"
+  ]
+ },
+ "990": {
+  "name": "Prismatch: Skafferi",
+  "parents": [
+   "Alla varor",
+   "Prismatch"
+  ]
+ },
+ "991": {
+  "name": "Prismatch: Tex mex",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Skafferi"
+  ]
+ },
+ "992": {
+  "name": "Prismatch: Pasta & Pastasås",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Skafferi"
+  ]
+ },
+ "993": {
+  "name": "Prismatch: Ris, Nudlar & Gryn",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Skafferi"
+  ]
+ },
+ "994": {
+  "name": "Prismatch: Flingor, Müsli & Granola",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Skafferi"
+  ]
+ },
+ "995": {
+  "name": "Prismatch: Mjöl, Sötning & Bakning",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Skafferi"
+  ]
+ },
+ "996": {
+  "name": "Prismatch: Olja & Vinäger",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Skafferi"
+  ]
+ },
+ "997": {
+  "name": "Prismatch: Sylt, Nötsmör, Frön & Torkad frukt",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Skafferi"
+  ]
+ },
+ "998": {
+  "name": "Prismatch: Ketchup, Senap & Smaksättare",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Skafferi"
+  ]
+ },
+ "999": {
+  "name": "Prismatch: Baljväxter, Linser & Konserver",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Skafferi"
+  ]
+ },
+ "1000": {
+  "name": "Prismatch: Barnmat, Blöjor & Barntillbehör",
+  "parents": [
+   "Alla varor",
+   "Prismatch"
+  ]
+ },
+ "1001": {
+  "name": "Prismatch: Gröt",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Barnmat, Blöjor & Barntillbehör"
+  ]
+ },
+ "1002": {
+  "name": "Prismatch: Välling",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Barnmat, Blöjor & Barntillbehör"
+  ]
+ },
+ "1003": {
+  "name": "Prismatch: Blöjor",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Barnmat, Blöjor & Barntillbehör"
+  ]
+ },
+ "1004": {
+  "name": "Prismatch: Färdigmat & Mellanmål",
+  "parents": [
+   "Alla varor",
+   "Prismatch"
+  ]
+ },
+ "1005": {
+  "name": "Prismatch: Färdiglagat & Förberett",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Färdigmat & Mellanmål"
+  ]
+ },
+ "1006": {
+  "name": "Prismatch: Pytt, Gratäng & Pommes",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Färdigmat & Mellanmål"
+  ]
+ },
+ "1007": {
+  "name": "Prismatch: Pizza, Paj & Pirog",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Färdigmat & Mellanmål"
+  ]
+ },
+ "1008": {
+  "name": "Prismatch: Vegetariskt",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Färdigmat & Mellanmål"
+  ]
+ },
+ "1009": {
+  "name": "Prismatch: Hem & Hushåll",
+  "parents": [
+   "Alla varor",
+   "Prismatch"
+  ]
+ },
+ "1011": {
+  "name": "Prismatch: Kylda Såser",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Färdigmat & Mellanmål"
+  ]
+ },
+ "1012": {
+  "name": "Prismatch: Glass, Godis & Snacks",
+  "parents": [
+   "Alla varor",
+   "Prismatch"
+  ]
+ },
+ "1013": {
+  "name": "Prismatch: Hälsa & Skönhet",
+  "parents": [
+   "Alla varor",
+   "Prismatch"
+  ]
+ },
+ "1014": {
+  "name": "Prismatch: Chips & Snacks",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Glass, Godis & Snacks"
+  ]
+ },
+ "1016": {
+  "name": "Prismatch: Godis",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Glass, Godis & Snacks"
+  ]
+ },
+ "1017": {
+  "name": "Prismatch: Glass",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Glass, Godis & Snacks"
+  ]
+ },
+ "1030": {
+  "name": "Desserter",
+  "parents": [
+   "Alla varor",
+   "Skafferi"
+  ]
+ },
+ "1031": {
+  "name": "Marinad, rub och grillolja",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare",
+   "Såser & aromsmör"
+  ]
+ },
+ "1032": {
+  "name": "Tryffel",
+  "parents": [
+   "Alla varor",
+   "Kryddor & smaksättare"
+  ]
+ },
+ "1033": {
+  "name": "Fritid & övrigt",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll"
+  ]
+ },
+ "1034": {
+  "name": "Skadedjursbekämpning",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Fritid & övrigt"
+  ]
+ },
+ "1035": {
+  "name": "Garage, gård & förråd",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Fritid & övrigt"
+  ]
+ },
+ "1036": {
+  "name": "Ögon och öron",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa"
+  ]
+ },
+ "1037": {
+  "name": "Nyheter till julbordet",
+  "parents": [
+   "Alla varor",
+   "Nytt hos oss"
+  ]
+ },
+ "1038": {
+  "name": "Leksaksnyheter",
+  "parents": [
+   "Alla varor",
+   "Nytt hos oss"
+  ]
+ },
+ "1046": {
+  "name": "Övrig kaffedryck",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Kaffe"
+  ]
+ },
+ "1048": {
+  "name": "EKO nyheter",
+  "parents": [
+   "Alla varor",
+   "Nytt hos oss"
+  ]
+ },
+ "1050": {
+  "name": "Glögg & pepparkaksnyheter",
+  "parents": [
+   "Alla varor",
+   "Nytt hos oss"
+  ]
+ },
+ "1052": {
+  "name": "Färska örter",
+  "parents": [
+   "Alla varor",
+   "Frukt & grönt"
+  ]
+ },
+ "1053": {
+  "name": "Årets adventskalendrar",
+  "parents": [
+   "Alla varor",
+   "Nytt hos oss"
+  ]
+ },
+ "1054": {
+  "name": "Nyheter inom juldryck",
+  "parents": [
+   "Alla varor",
+   "Nytt hos oss"
+  ]
+ },
+ "1063": {
+  "name": "Nötter & torkad frukt",
+  "parents": [
+   "Alla varor",
+   "Skafferi"
+  ]
+ },
+ "1070": {
+  "name": "Enklare småbarnsliv",
+  "parents": [
+   "Alla varor"
+  ]
+ },
+ "1071": {
+  "name": "Babytillbehör",
+  "parents": [
+   "Alla varor",
+   "Enklare småbarnsliv"
+  ]
+ },
+ "1072": {
+  "name": "Leksaker",
+  "parents": [
+   "Alla varor",
+   "Enklare småbarnsliv"
+  ]
+ },
+ "1073": {
+  "name": "Enkel vardagsmat",
+  "parents": [
+   "Alla varor",
+   "Enklare småbarnsliv"
+  ]
+ },
+ "1074": {
+  "name": "Fredagstaco",
+  "parents": [
+   "Alla varor",
+   "Enklare småbarnsliv"
+  ]
+ },
+ "1075": {
+  "name": "Barnkalas",
+  "parents": [
+   "Alla varor",
+   "Enklare småbarnsliv"
+  ]
+ },
+ "1076": {
+  "name": "Barnens frukostfavoriter",
+  "parents": [
+   "Alla varor",
+   "Enklare småbarnsliv"
+  ]
+ },
+ "1077": {
+  "name": "Barnens gröna favoriter",
+  "parents": [
+   "Alla varor",
+   "Enklare småbarnsliv"
+  ]
+ },
+ "1078": {
+  "name": "Efter skolan",
+  "parents": [
+   "Alla varor",
+   "Enklare småbarnsliv"
+  ]
+ },
+ "1079": {
+  "name": "Mellis för små barn",
+  "parents": [
+   "Alla varor",
+   "Enklare småbarnsliv"
+  ]
+ },
+ "1080": {
+  "name": "Utflyktsmat",
+  "parents": [
+   "Alla varor",
+   "Enklare småbarnsliv"
+  ]
+ },
+ "1081": {
+  "name": "Helgmys",
+  "parents": [
+   "Alla varor",
+   "Enklare småbarnsliv"
+  ]
+ },
+ "1083": {
+  "name": "Lördagsgodis",
+  "parents": [
+   "Alla varor",
+   "Enklare småbarnsliv"
+  ]
+ },
+ "1084": {
+  "name": "Barnapotek",
+  "parents": [
+   "Alla varor",
+   "Enklare småbarnsliv"
+  ]
+ },
+ "1085": {
+  "name": "Blöjor och tillbehör",
+  "parents": [
+   "Alla varor",
+   "Enklare småbarnsliv"
+  ]
+ },
+ "1086": {
+  "name": "Barnens kroppsvård",
+  "parents": [
+   "Alla varor",
+   "Enklare småbarnsliv"
+  ]
+ },
+ "1087": {
+  "name": "Vintersäsong",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Fritid & övrigt"
+  ]
+ },
+ "1088": {
+  "name": "Mjölkersättning",
+  "parents": [
+   "Alla varor",
+   "Barn & baby"
+  ]
+ },
+ "1089": {
+  "name": "Mjölkersättning 0-6 mån",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Mjölkersättning"
+  ]
+ },
+ "1090": {
+  "name": "Mjölkersättning 6-12+ mån",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Mjölkersättning"
+  ]
+ },
+ "1091": {
+  "name": "Välling flerportion",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Välling & gröt"
+  ]
+ },
+ "1092": {
+  "name": "Välling drickfärdig",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Välling & gröt"
+  ]
+ },
+ "1093": {
+  "name": "Gröt flerportion",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Välling & gröt"
+  ]
+ },
+ "1094": {
+  "name": "Grötklämmisar",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Välling & gröt"
+  ]
+ },
+ "1095": {
+  "name": "Våtservetter & blöjbyte",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Blöjor"
+  ]
+ },
+ "1096": {
+  "name": "Minstingen",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Blöjor"
+  ]
+ },
+ "1097": {
+  "name": "Leksaker för större barn",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Leksaker baby & barn"
+  ]
+ },
+ "1098": {
+  "name": "Säkerhet",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Barntillbehör"
+  ]
+ },
+ "1099": {
+  "name": "Mun & tänder",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Barntillbehör"
+  ]
+ },
+ "1100": {
+  "name": "Nappar & Nappflaskor",
+  "parents": [
+   "Alla varor",
+   "Barn & baby"
+  ]
+ },
+ "1101": {
+  "name": "Julskinka",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Kött"
+  ]
+ },
+ "1102": {
+  "name": "Nyheter till badrumsskåpet",
+  "parents": [
+   "Alla varor",
+   "Nytt hos oss"
+  ]
+ },
+ "1104": {
+  "name": "Nya juldekorationer",
+  "parents": [
+   "Alla varor",
+   "Nytt hos oss"
+  ]
+ },
+ "1105": {
+  "name": "Nyheter till pepparkakshuset",
+  "parents": [
+   "Alla varor",
+   "Nytt hos oss"
+  ]
+ },
+ "1106": {
+  "name": "Nyheter inom träning & hälsa",
+  "parents": [
+   "Alla varor",
+   "Nytt hos oss"
+  ]
+ },
+ "1108": {
+  "name": "Nyheter i brödhyllan",
+  "parents": [
+   "Alla varor",
+   "Nytt hos oss"
+  ]
+ },
+ "1109": {
+  "name": "Blommor & plantering",
+  "parents": [
+   "Alla varor"
+  ]
+ },
+ "1110": {
+  "name": "Snittblommor",
+  "parents": [
+   "Alla varor",
+   "Blommor & plantering"
+  ]
+ },
+ "1111": {
+  "name": "Växter",
+  "parents": [
+   "Alla varor",
+   "Blommor & plantering"
+  ]
+ },
+ "1112": {
+  "name": "Fröer & lökar",
+  "parents": [
+   "Alla varor",
+   "Blommor & plantering"
+  ]
+ },
+ "1113": {
+  "name": "Jord & växtnäring",
+  "parents": [
+   "Alla varor",
+   "Blommor & plantering"
+  ]
+ },
+ "1114": {
+  "name": "Krukor & vaser",
+  "parents": [
+   "Alla varor",
+   "Blommor & plantering"
+  ]
+ },
+ "1115": {
+  "name": "Tillbehör & redskap",
+  "parents": [
+   "Alla varor",
+   "Blommor & plantering"
+  ]
+ },
+ "1118": {
+  "name": "Prismatch: Matlagningsost",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Mejeri, Ost & Juice"
+  ]
+ },
+ "1130": {
+  "name": "Jul",
+  "parents": [
+   "Alla varor"
+  ]
+ },
+ "1132": {
+  "name": "Julpynt & dekorationer",
+  "parents": [
+   "Alla varor",
+   "Jul"
+  ]
+ },
+ "1133": {
+  "name": "Glögg & pepparkakor",
+  "parents": [
+   "Alla varor",
+   "Jul"
+  ]
+ },
+ "1134": {
+  "name": "Julgodis",
+  "parents": [
+   "Alla varor",
+   "Jul"
+  ]
+ },
+ "1135": {
+  "name": "Lussekatter",
+  "parents": [
+   "Alla varor",
+   "Jul"
+  ]
+ },
+ "1136": {
+  "name": "Julens drycker",
+  "parents": [
+   "Alla varor",
+   "Jul"
+  ]
+ },
+ "1137": {
+  "name": "Julskinka & tillbehör",
+  "parents": [
+   "Alla varor",
+   "Jul"
+  ]
+ },
+ "1138": {
+  "name": "Tex mex",
+  "parents": [
+   "Alla varor",
+   "Skafferi"
+  ]
+ },
+ "1139": {
+  "name": "Bröd, chips & skal",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Tex mex"
+  ]
+ },
+ "1140": {
+  "name": "Kryddmixer",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Tex mex"
+  ]
+ },
+ "1141": {
+  "name": "Såser & tillbehör",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Tex mex"
+  ]
+ },
+ "1142": {
+  "name": "Asien",
+  "parents": [
+   "Alla varor",
+   "Skafferi"
+  ]
+ },
+ "1143": {
+  "name": "Asiatiska grönsakskonserver",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Asien"
+  ]
+ },
+ "1144": {
+  "name": "Såser & grytbaser",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Asien"
+  ]
+ },
+ "1145": {
+  "name": "Sushi & tillbehör",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Asien"
+  ]
+ },
+ "1146": {
+  "name": "Dumplings & vårrullar",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Asien"
+  ]
+ },
+ "1147": {
+  "name": "Julbaket",
+  "parents": [
+   "Alla varor",
+   "Jul"
+  ]
+ },
+ "1148": {
+  "name": "Allt till pepparkakshuset",
+  "parents": [
+   "Alla varor",
+   "Jul"
+  ]
+ },
+ "1149": {
+  "name": "Övrigt Asien",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Asien"
+  ]
+ },
+ "1151": {
+  "name": "Presentinslagning",
+  "parents": [
+   "Alla varor",
+   "Jul"
+  ]
+ },
+ "1152": {
+  "name": "Lucia",
+  "parents": [
+   "Alla varor",
+   "Jul"
+  ]
+ },
+ "1153": {
+  "name": "Julblommor",
+  "parents": [
+   "Alla varor",
+   "Jul"
+  ]
+ },
+ "1154": {
+  "name": "Gå bort presenter",
+  "parents": [
+   "Alla varor",
+   "Jul"
+  ]
+ },
+ "1155": {
+  "name": "Julost",
+  "parents": [
+   "Alla varor",
+   "Jul"
+  ]
+ },
+ "1156": {
+  "name": "Hårdost lagrad",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Ost"
+  ]
+ },
+ "1157": {
+  "name": "Allt till kalla julbordet",
+  "parents": [
+   "Alla varor",
+   "Jul"
+  ]
+ },
+ "1161": {
+  "name": "Brynfärg",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Ansiktsvård"
+  ]
+ },
+ "1169": {
+  "name": "Gör din egen adventskalender",
+  "parents": [
+   "Alla varor",
+   "Jul"
+  ]
+ },
+ "1173": {
+  "name": "Övrigt kontor",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Kontor & tillbehör"
+  ]
+ },
+ "1175": {
+  "name": "Gröna nyheter",
+  "parents": [
+   "Alla varor",
+   "Nytt hos oss"
+  ]
+ },
+ "1176": {
+  "name": "Brun utan sol",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Hudvård"
+  ]
+ },
+ "1177": {
+  "name": "Fikanyheter",
+  "parents": [
+   "Alla varor",
+   "Nytt hos oss"
+  ]
+ },
+ "1184": {
+  "name": "Färska hamburgare",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Kött"
+  ]
+ },
+ "1185": {
+  "name": "Övriga blöjor",
+  "parents": [
+   "Alla varor",
+   "Barn & baby",
+   "Blöjor"
+  ]
+ },
+ "1186": {
+  "name": "Iskaffe",
+  "parents": [
+   "Alla varor",
+   "Dryck",
+   "Kaffe"
+  ]
+ },
+ "1197": {
+  "name": "Lokala favoriter",
+  "parents": [
+   "Alla varor"
+  ]
+ },
+ "1199": {
+  "name": "Bosarpkyckling",
+  "parents": [
+   "Alla varor",
+   "Lokala favoriter"
+  ]
+ },
+ "1200": {
+  "name": "Norrlandsvilt",
+  "parents": [
+   "Alla varor",
+   "Lokala favoriter"
+  ]
+ },
+ "1201": {
+  "name": "Svenskt gårdsvilt",
+  "parents": [
+   "Alla varor",
+   "Lokala favoriter"
+  ]
+ },
+ "1202": {
+  "name": "Väddö gårdsmejeri",
+  "parents": [
+   "Alla varor",
+   "Lokala favoriter"
+  ]
+ },
+ "1203": {
+  "name": "Värmdö bryggeri",
+  "parents": [
+   "Alla varor",
+   "Lokala favoriter"
+  ]
+ },
+ "1204": {
+  "name": "Sövde musteri",
+  "parents": [
+   "Alla varor",
+   "Lokala favoriter"
+  ]
+ },
+ "1205": {
+  "name": "Roslagsmjölk",
+  "parents": [
+   "Alla varor",
+   "Lokala favoriter"
+  ]
+ },
+ "1207": {
+  "name": "Gateau",
+  "parents": [
+   "Alla varor",
+   "Lokala favoriter"
+  ]
+ },
+ "1208": {
+  "name": "Erssons",
+  "parents": [
+   "Alla varor",
+   "Lokala favoriter"
+  ]
+ },
+ "1209": {
+  "name": "Melins",
+  "parents": [
+   "Alla varor",
+   "Lokala favoriter"
+  ]
+ },
+ "1210": {
+  "name": "Englamust",
+  "parents": [
+   "Alla varor",
+   "Lokala favoriter"
+  ]
+ },
+ "1213": {
+  "name": "Nyheter i den asiatiska hyllan",
+  "parents": [
+   "Alla varor",
+   "Nytt hos oss"
+  ]
+ },
+ "1215": {
+  "name": "Nyheter inom dessertost",
+  "parents": [
+   "Alla varor",
+   "Nytt hos oss"
+  ]
+ },
+ "1219": {
+  "name": "Nytt i bakhyllan",
+  "parents": [
+   "Alla varor",
+   "Nytt hos oss"
+  ]
+ },
+ "1231": {
+  "name": "Vår delikatessdisk",
+  "parents": [
+   "Alla varor"
+  ]
+ },
+ "1232": {
+  "name": "Torrschampo",
+  "parents": [
+   "Alla varor",
+   "Apotek, skönhet & hälsa",
+   "Hårvård"
+  ]
+ },
+ "1248": {
+  "name": "Nyheter inom julklappsinslagning",
+  "parents": [
+   "Alla varor",
+   "Nytt hos oss"
+  ]
+ },
+ "1249": {
+  "name": "Nyheter inom julgodis &snacks",
+  "parents": [
+   "Alla varor",
+   "Nytt hos oss"
+  ]
+ },
+ "1254": {
+  "name": "Mjukost",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Ost"
+  ]
+ },
+ "1255": {
+  "name": "Drickkvarg",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Cottage cheese, kvarg & skyr"
+  ]
+ },
+ "1256": {
+  "name": "Roots of Malmö",
+  "parents": [
+   "Alla varor",
+   "Lokala favoriter"
+  ]
+ },
+ "1257": {
+  "name": "Kryddkorv",
+  "parents": [
+   "Alla varor",
+   "Kött, chark & fågel",
+   "Korv"
+  ]
+ },
+ "1258": {
+  "name": "Nytt inom ljus & belysning",
+  "parents": [
+   "Alla varor",
+   "Nytt hos oss"
+  ]
+ },
+ "1259": {
+  "name": "Fryst",
+  "parents": [
+   "Alla varor"
+  ]
+ },
+ "1260": {
+  "name": "Fryst kött, burgare & korv",
+  "parents": [
+   "Alla varor",
+   "Fryst"
+  ]
+ },
+ "1261": {
+  "name": "Fryst fågel",
+  "parents": [
+   "Alla varor",
+   "Fryst"
+  ]
+ },
+ "1262": {
+  "name": "Fryst fisk & skaldjur",
+  "parents": [
+   "Alla varor",
+   "Fryst"
+  ]
+ },
+ "1263": {
+  "name": "Fryst färdigmat",
+  "parents": [
+   "Alla varor",
+   "Fryst"
+  ]
+ },
+ "1264": {
+  "name": "Prismatch: Asiatiska smaker",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Skafferi"
+  ]
+ },
+ "1265": {
+  "name": "Fryst potatis & pommes",
+  "parents": [
+   "Alla varor",
+   "Fryst"
+  ]
+ },
+ "1266": {
+  "name": "Fryst vegetariskt",
+  "parents": [
+   "Alla varor",
+   "Fryst"
+  ]
+ },
+ "1267": {
+  "name": "Frysta grönsaker & örter",
+  "parents": [
+   "Alla varor",
+   "Fryst"
+  ]
+ },
+ "1268": {
+  "name": "Fryst frukt & bär",
+  "parents": [
+   "Alla varor",
+   "Fryst"
+  ]
+ },
+ "1269": {
+  "name": "Glass & glasstillbehör",
+  "parents": [
+   "Alla varor",
+   "Fryst"
+  ]
+ },
+ "1270": {
+  "name": "Fryst bröd & dessert",
+  "parents": [
+   "Alla varor",
+   "Fryst"
+  ]
+ },
+ "1271": {
+  "name": "Is",
+  "parents": [
+   "Alla varor",
+   "Fryst"
+  ]
+ },
+ "1277": {
+  "name": "Frysta hamburgare",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst kött, burgare & korv"
+  ]
+ },
+ "1278": {
+  "name": "Frysta köttbullar & biffar",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst kött, burgare & korv"
+  ]
+ },
+ "1279": {
+  "name": "Fryst kött & köttfärs",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst kött, burgare & korv"
+  ]
+ },
+ "1280": {
+  "name": "Fryst korv",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst kött, burgare & korv"
+  ]
+ },
+ "1281": {
+  "name": "Fryst vilt & övrigt kött",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst kött, burgare & korv"
+  ]
+ },
+ "1282": {
+  "name": "Fryst kyckling",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst fågel"
+  ]
+ },
+ "1283": {
+  "name": "Nuggets, kebab mm",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst fågel"
+  ]
+ },
+ "1284": {
+  "name": "Övrig fryst fågel",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst fågel"
+  ]
+ },
+ "1285": {
+  "name": "Fryst lax",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst fisk & skaldjur"
+  ]
+ },
+ "1286": {
+  "name": "Fryst torsk",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst fisk & skaldjur"
+  ]
+ },
+ "1287": {
+  "name": "Övrig fryst fisk",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst fisk & skaldjur"
+  ]
+ },
+ "1288": {
+  "name": "Fiskpinnar & panerad fisk",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst fisk & skaldjur"
+  ]
+ },
+ "1289": {
+  "name": "Frysta räkor",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst fisk & skaldjur"
+  ]
+ },
+ "1290": {
+  "name": "Frysta musslor",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst fisk & skaldjur"
+  ]
+ },
+ "1291": {
+  "name": "Övriga frysta skaldjur",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst fisk & skaldjur"
+  ]
+ },
+ "1292": {
+  "name": "Fryst rom",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst fisk & skaldjur"
+  ]
+ },
+ "1293": {
+  "name": "Frysta färdigrätter",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst färdigmat"
+  ]
+ },
+ "1294": {
+  "name": "Pytt",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst färdigmat"
+  ]
+ },
+ "1295": {
+  "name": "Pizza, paj & piroger",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst färdigmat"
+  ]
+ },
+ "1296": {
+  "name": "Vårrullar & dumplings",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst färdigmat"
+  ]
+ },
+ "1297": {
+  "name": "Pommes frites & strips",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst potatis & pommes"
+  ]
+ },
+ "1298": {
+  "name": "Potatisbullar & rösti",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst potatis & pommes"
+  ]
+ },
+ "1299": {
+  "name": "Övrig fryst potatis",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst potatis & pommes"
+  ]
+ },
+ "1300": {
+  "name": "Frysta vegonuggets & bites",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst vegetariskt"
+  ]
+ },
+ "1301": {
+  "name": "Fryst vegetarisk färs",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst vegetariskt"
+  ]
+ },
+ "1302": {
+  "name": "Fryst falafel",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst vegetariskt"
+  ]
+ },
+ "1303": {
+  "name": "Vegobollar & biffar",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst vegetariskt"
+  ]
+ },
+ "1304": {
+  "name": "Fryst vegetarisk korv",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst vegetariskt"
+  ]
+ },
+ "1305": {
+  "name": "Frysta vegetariska burgare & schnitzlar",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst vegetariskt"
+  ]
+ },
+ "1306": {
+  "name": "Frysta grönsaker",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Frysta grönsaker & örter"
+  ]
+ },
+ "1307": {
+  "name": "Wokgrönsaker",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Frysta grönsaker & örter"
+  ]
+ },
+ "1308": {
+  "name": "Frysta örter & kryddor",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Frysta grönsaker & örter"
+  ]
+ },
+ "1309": {
+  "name": "Fryst svamp",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Frysta grönsaker & örter"
+  ]
+ },
+ "1310": {
+  "name": "Mixade glasslådor",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Glass & glasstillbehör"
+  ]
+ },
+ "1311": {
+  "name": "Pinnglass",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Glass & glasstillbehör"
+  ]
+ },
+ "1312": {
+  "name": "Strutglass",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Glass & glasstillbehör"
+  ]
+ },
+ "1313": {
+  "name": "Isglass & sorbet",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Glass & glasstillbehör"
+  ]
+ },
+ "1314": {
+  "name": "Små glasspaket",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Glass & glasstillbehör"
+  ]
+ },
+ "1315": {
+  "name": "Stora glasspaket",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Glass & glasstillbehör"
+  ]
+ },
+ "1316": {
+  "name": "Glasstårta & dessert",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Glass & glasstillbehör"
+  ]
+ },
+ "1317": {
+  "name": "Vegansk & laktosfri glass",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Glass & glasstillbehör"
+  ]
+ },
+ "1318": {
+  "name": "Glasstillbehör",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Glass & glasstillbehör"
+  ]
+ },
+ "1319": {
+  "name": "Fryst bröd",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst bröd & dessert"
+  ]
+ },
+ "1320": {
+  "name": "Frysta dessertpajer & efterrätter",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst bröd & dessert"
+  ]
+ },
+ "1321": {
+  "name": "Frysta tårtor",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst bröd & dessert"
+  ]
+ },
+ "1322": {
+  "name": "Frysta bullar & kakor",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst bröd & dessert"
+  ]
+ },
+ "1323": {
+  "name": "Färdig is",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Is"
+  ]
+ },
+ "1324": {
+  "name": "Prismatch: Disk, Städ & Tvätt",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Hem & Hushåll"
+  ]
+ },
+ "1325": {
+  "name": "Prismatch: Toa & Hushållspapper",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Hem & Hushåll"
+  ]
+ },
+ "1326": {
+  "name": "Prismatch: Inredning",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Hem & Hushåll"
+  ]
+ },
+ "1327": {
+  "name": "Julbelysning",
+  "parents": [
+   "Alla varor",
+   "Jul"
+  ]
+ },
+ "1328": {
+  "name": "Juldukning",
+  "parents": [
+   "Alla varor",
+   "Jul"
+  ]
+ },
+ "1329": {
+  "name": "Prismatch: Mun & Tänder",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Hälsa & Skönhet"
+  ]
+ },
+ "1330": {
+  "name": "Prismatch: Hand & Duschtvål",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Hälsa & Skönhet"
+  ]
+ },
+ "1331": {
+  "name": "Prismatch: Ansiktsvård & Näsdukar",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Hälsa & Skönhet"
+  ]
+ },
+ "1332": {
+  "name": "Prismatch: Hand & Hudkräm",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Hälsa & Skönhet"
+  ]
+ },
+ "1333": {
+  "name": "Prismatch: Deodoranter",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Hälsa & Skönhet"
+  ]
+ },
+ "1334": {
+  "name": "Prismatch: Babyvård & Barntillbehör",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Barnmat, Blöjor & Barntillbehör"
+  ]
+ },
+ "1335": {
+  "name": "Prismatch: Schampo, Balsam & Styling",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Hälsa & Skönhet"
+  ]
+ },
+ "1336": {
+  "name": "Fryst deg",
+  "parents": [
+   "Alla varor",
+   "Fryst",
+   "Fryst bröd & dessert"
+  ]
+ },
+ "1337": {
+  "name": "Julkalendrar",
+  "parents": [
+   "Alla varor",
+   "Jul"
+  ]
+ },
+ "1339": {
+  "name": "Skyr",
+  "parents": [
+   "Alla varor",
+   "Mejeri, ost & juice",
+   "Cottage cheese, kvarg & skyr"
+  ]
+ },
+ "1340": {
+  "name": "Prismatch: Barnmat",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Barnmat, Blöjor & Barntillbehör"
+  ]
+ },
+ "1341": {
+  "name": "Prismatch: Hårborttagning & Rakning",
+  "parents": [
+   "Alla varor",
+   "Prismatch",
+   "Prismatch: Hälsa & Skönhet"
+  ]
+ },
+ "1342": {
+  "name": "Träning",
+  "parents": [
+   "Alla varor"
+  ]
+ },
+ "1343": {
+  "name": "Kosttillskott",
+  "parents": [
+   "Alla varor",
+   "Träning"
+  ]
+ },
+ "1344": {
+  "name": "Proteinpulver",
+  "parents": [
+   "Alla varor",
+   "Träning",
+   "Kosttillskott"
+  ]
+ },
+ "1345": {
+  "name": "Före träning",
+  "parents": [
+   "Alla varor",
+   "Träning",
+   "Kosttillskott"
+  ]
+ },
+ "1346": {
+  "name": "Återhämtning",
+  "parents": [
+   "Alla varor",
+   "Träning",
+   "Kosttillskott"
+  ]
+ },
+ "1347": {
+  "name": "Viktkontroll & måltidsersättning",
+  "parents": [
+   "Alla varor",
+   "Träning",
+   "Kosttillskott"
+  ]
+ },
+ "1348": {
+  "name": "Bars & mellanmål",
+  "parents": [
+   "Alla varor",
+   "Träning"
+  ]
+ },
+ "1349": {
+  "name": "Protein- & träningsbars",
+  "parents": [
+   "Alla varor",
+   "Träning",
+   "Bars & mellanmål"
+  ]
+ },
+ "1350": {
+  "name": "Energibars & rawbars",
+  "parents": [
+   "Alla varor",
+   "Träning",
+   "Bars & mellanmål"
+  ]
+ },
+ "1353": {
+  "name": "Torkad frukt & nötter",
+  "parents": [
+   "Alla varor",
+   "Träning",
+   "Bars & mellanmål"
+  ]
+ },
+ "1354": {
+  "name": "Färdiga mellanmål",
+  "parents": [
+   "Alla varor",
+   "Träning",
+   "Bars & mellanmål"
+  ]
+ },
+ "1355": {
+  "name": "Drycker",
+  "parents": [
+   "Alla varor",
+   "Träning"
+  ]
+ },
+ "1356": {
+  "name": "Energidrycker",
+  "parents": [
+   "Alla varor",
+   "Träning",
+   "Drycker"
+  ]
+ },
+ "1357": {
+  "name": "Sport- & vitamindryck",
+  "parents": [
+   "Alla varor",
+   "Träning",
+   "Drycker"
+  ]
+ },
+ "1358": {
+  "name": "Proteinshakes & proteindryck",
+  "parents": [
+   "Alla varor",
+   "Träning",
+   "Drycker"
+  ]
+ },
+ "1359": {
+  "name": "Träningsmat",
+  "parents": [
+   "Alla varor",
+   "Träning"
+  ]
+ },
+ "1360": {
+  "name": "Proteinrika råvaror",
+  "parents": [
+   "Alla varor",
+   "Träning",
+   "Träningsmat"
+  ]
+ },
+ "1361": {
+  "name": "Komplexa kolhydrater",
+  "parents": [
+   "Alla varor",
+   "Träning",
+   "Träningsmat"
+  ]
+ },
+ "1362": {
+  "name": "Nyttiga fetter",
+  "parents": [
+   "Alla varor",
+   "Träning",
+   "Träningsmat"
+  ]
+ },
+ "1363": {
+  "name": "Hälsosamma färdigrätter",
+  "parents": [
+   "Alla varor",
+   "Träning",
+   "Träningsmat"
+  ]
+ },
+ "1364": {
+  "name": "Matförvaring & dosering",
+  "parents": [
+   "Alla varor",
+   "Träning",
+   "Träningsmat"
+  ]
+ },
+ "1365": {
+  "name": "Proteinglassar",
+  "parents": [
+   "Alla varor",
+   "Träning",
+   "Bars & mellanmål"
+  ]
+ },
+ "1382": {
+  "name": "Matcha",
+  "parents": [
+   "Alla varor",
+   "Dryck"
+  ]
+ },
+ "1383": {
+  "name": "Frystorkade frukter & bär",
+  "parents": [
+   "Alla varor",
+   "Skafferi",
+   "Nötter & torkad frukt"
+  ]
+ },
+ "1384": {
+  "name": "Äntligen på hyllan!",
+  "parents": [
+   "Alla varor",
+   "Nytt hos oss"
+  ]
+ },
+ "1387": {
+  "name": "Säsongspynt",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll"
+  ]
+ },
+ "1388": {
+  "name": "Studentpynt",
+  "parents": [
+   "Alla varor",
+   "Hem & hushåll",
+   "Säsongspynt"
+  ]
+ },
+ "1395": {
+  "name": "Nya julblommor och kransar",
+  "parents": [
+   "Alla varor",
+   "Nytt hos oss"
+  ]
+ },
+ "1411": {
+  "name": "Per i Viken",
+  "parents": [
+   "Alla varor",
+   "Lokala favoriter"
+  ]
+ },
+ "1412": {
+  "name": "Sorunda",
+  "parents": [
+   "Alla varor",
+   "Lokala favoriter"
+  ]
+ },
+ "1413": {
+  "name": "Kalf & Hansen",
+  "parents": [
+   "Alla varor",
+   "Lokala favoriter"
+  ]
+ },
+ "1414": {
+  "name": "Österhagen Glass",
+  "parents": [
+   "Alla varor",
+   "Lokala favoriter"
+  ]
+ },
+ "1415": {
+  "name": "Gotlandschips",
+  "parents": [
+   "Alla varor",
+   "Lokala favoriter"
+  ]
+ },
+ "1416": {
+  "name": "Olof Viktors",
+  "parents": [
+   "Alla varor",
+   "Lokala favoriter"
+  ]
+ },
+ "1417": {
+  "name": "Pärlans konfektyr",
+  "parents": [
+   "Alla varor",
+   "Lokala favoriter"
+  ]
+ },
+ "1418": {
+  "name": "REKO",
+  "parents": [
+   "Alla varor",
+   "Lokala favoriter"
+  ]
+ },
+ "1456": {
+  "name": "Fynda upp till 50%",
+  "parents": [
+   "Alla varor",
+   "Fyndhörnan"
+  ]
+ },
+ "1465": {
+  "name": "Fyll Frysen",
+  "parents": [
+   "Alla varor",
+   "Köp fler spara mer"
+  ]
+ },
+ "1467": {
+  "name": "Fyndhörnan",
+  "parents": [
+   "Alla varor"
+  ]
+ },
+ "1481": {
+  "name": "Rädda barnen",
+  "parents": [
+   "Alla varor",
+   "Barn & baby"
+  ]
+ },
+ "1482": {
+  "name": "Ätbart & delikatesser",
+  "parents": [
+   "Alla varor",
+   "Jul",
+   "Gå bort presenter"
+  ]
+ },
+ "1483": {
+  "name": "Gott i glaset & varma drycker",
+  "parents": [
+   "Alla varor",
+   "Jul",
+   "Gå bort presenter"
+  ]
+ },
+ "1484": {
+  "name": "Choklad & konfektyr",
+  "parents": [
+   "Alla varor",
+   "Jul",
+   "Gå bort presenter"
+  ]
+ },
+ "1485": {
+  "name": "Skönhet & heminredning",
+  "parents": [
+   "Alla varor",
+   "Jul",
+   "Gå bort presenter"
+  ]
+ },
+ "1486": {
+  "name": "Julefterrätt",
+  "parents": [
+   "Alla varor",
+   "Jul"
+  ]
+ }
+}

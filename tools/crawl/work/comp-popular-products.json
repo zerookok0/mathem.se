@@ -1,0 +1,1865 @@
+{
+ "title": "Populärt just nu",
+ "blocks": [
+  {
+   "id": "popular-products",
+   "component": "list",
+   "title": "",
+   "products": [
+    {
+     "id": 2972,
+     "full_name": "Kiviks Fruktdryck Tropisk Multivitamin Koncentrat",
+     "brand": "Kiviks",
+     "brand_id": 193,
+     "brand_slug": "kiviks",
+     "name": "Fruktdryck Tropisk Multivitamin Koncentrat",
+     "name_extra": "200 ml",
+     "slug": "kiviks-fruktdryck-tropisk-multivitamin-koncentrat",
+     "gross_price": "9.42",
+     "gross_unit_price": "9.42",
+     "unit_price_quantity_abbreviation": "l",
+     "unit_price_quantity_name": "liter",
+     "client_classifiers": [
+      {
+       "name": "FSC Forest Steward Council Mix",
+       "image_url": "https://images.mathem.se/prod/certifications/78457bed-dbfc-4909-9a0f-ea5d9d1a324f.jpg?fit=bounds&format=auto&optimize=medium&width=58&s=0xf253a03a4c3b2caed3b1c8cee6f96d3f06b47810",
+       "is_important": false,
+       "description": ""
+      },
+      {
+       "name": "Veganskt",
+       "image_url": "https://www.mathem.se/static/products/img/classifier_icons/vegan.c0a8bf457926.png",
+       "is_important": false,
+       "description": "Varan är vegansk"
+      }
+     ],
+     "currency": "SEK",
+     "discount": null,
+     "promotion": null,
+     "promotions": [],
+     "availability": {
+      "is_available": true,
+      "description": "",
+      "description_short": "",
+      "code": "available"
+     },
+     "metadata": {
+      "is_sponsor_labeled": null,
+      "source_uuid": null,
+      "is_promoted": null,
+      "placement_id": null
+     },
+     "is_exempt_from_third_party_marketing": false,
+     "bonus_info": null,
+     "pills": [],
+     "images": [
+      {
+       "large": {
+        "url": "https://images.mathem.se/prod/local_products/944b9589-22a4-4e8e-8f6b-bf35c587348b.jpg?fit=bounds&format=auto&optimize=medium&width=792&s=0x69a44d93c1663200df019875df77edc2f83bf71c",
+        "width": 2004,
+        "height": 2531
+       },
+       "thumbnail": {
+        "url": "https://images.mathem.se/prod/local_products/944b9589-22a4-4e8e-8f6b-bf35c587348b.jpg?fit=bounds&format=auto&optimize=medium&width=238&s=0xb7ff285e3a3487b04087f0df9fdec83829541163",
+        "width": 2004,
+        "height": 2531
+       },
+       "variant": "main"
+      }
+     ],
+     "provider": "internal",
+     "absolute_url": "/se/products/2972-kiviks-fruktdryck-tropisk-multivitamin-koncentrat/",
+     "front_url": "https://www.mathem.se/se/products/2972-kiviks-fruktdryck-tropisk-multivitamin-koncentrat/"
+    },
+    {
+     "id": 65216,
+     "full_name": "Nocco Energidryck Arancia Apelsin/Granatäpple Sockerfri",
+     "brand": "Nocco",
+     "brand_id": 500,
+     "brand_slug": "nocco",
+     "name": "Energidryck Arancia Apelsin/Granatäpple Sockerfri",
+     "name_extra": "330 ml",
+     "slug": "nocco-energidryck-arancia-apelsin-granatapple-sock",
+     "gross_price": "19.20",
+     "gross_unit_price": "58.18",
+     "unit_price_quantity_abbreviation": "l",
+     "unit_price_quantity_name": "liter",
+     "client_classifiers": [],
+     "currency": "SEK",
+     "discount": null,
+     "promotion": null,
+     "promotions": [],
+     "availability": {
+      "is_available": true,
+      "description": "",
+      "description_short": "",
+      "code": "available"
+     },
+     "metadata": {
+      "is_sponsor_labeled": null,
+      "source_uuid": null,
+      "is_promoted": null,
+      "placement_id": null
+     },
+     "is_exempt_from_third_party_marketing": false,
+     "bonus_info": null,
+     "pills": [],
+     "images": [
+      {
+       "large": {
+        "url": "https://images.mathem.se/prod/local_products/c8d7bd38-d1c4-440d-af8d-58764c313284.jpg?fit=bounds&format=auto&optimize=medium&width=376&s=0x1479b811a5c440d4ead0a622beab013b92e76c6d",
+        "width": 937,
+        "height": 2490
+       },
+       "thumbnail": {
+        "url": "https://images.mathem.se/prod/local_products/c8d7bd38-d1c4-440d-af8d-58764c313284.jpg?fit=bounds&format=auto&optimize=medium&width=113&s=0x5bf392c07cc66fe739f4a293c68795824295843e",
+        "width": 937,
+        "height": 2490
+       },
+       "variant": "main"
+      }
+     ],
+     "provider": "internal",
+     "absolute_url": "/se/products/65216-nocco-energidryck-arancia-apelsin-granatapple-sock/",
+     "front_url": "https://www.mathem.se/se/products/65216-nocco-energidryck-arancia-apelsin-granatapple-sock/"
+    },
+    {
+     "id": 7290,
+     "full_name": "Pop Bakery Smördeg med Smör",
+     "brand": "Pop Bakery",
+     "brand_id": 4568,
+     "brand_slug": "pop-bakery",
+     "name": "Smördeg med Smör",
+     "name_extra": "250 g",
+     "slug": "pop-bakery-smordeg-med-smor",
+     "gross_price": "28.95",
+     "gross_unit_price": "115.80",
+     "unit_price_quantity_abbreviation": "kg",
+     "unit_price_quantity_name": "kilogram",
+     "client_classifiers": [
+      {
+       "name": "Färskvarugaranti i 6 dagar",
+       "image_url": "https://www.mathem.se/static/products/img/classifier_icons/expiry-6.1deeb099efd9.png",
+       "is_important": true,
+       "description": "Färskvarugaranti i 6 dagar"
+      }
+     ],
+     "currency": "SEK",
+     "discount": null,
+     "promotion": null,
+     "promotions": [],
+     "availability": {
+      "is_available": true,
+      "description": "",
+      "description_short": "",
+      "code": "available"
+     },
+     "metadata": {
+      "is_sponsor_labeled": null,
+      "source_uuid": null,
+      "is_promoted": null,
+      "placement_id": null
+     },
+     "is_exempt_from_third_party_marketing": false,
+     "bonus_info": null,
+     "pills": [],
+     "images": [
+      {
+       "large": {
+        "url": "https://images.mathem.se/prod/local_products/264151b9-538a-446c-bb71-5e21a8db62b2.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x6cb563ebe31a722eb521162e5f5d3ea391062523",
+        "width": 2400,
+        "height": 439
+       },
+       "thumbnail": {
+        "url": "https://images.mathem.se/prod/local_products/264151b9-538a-446c-bb71-5e21a8db62b2.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x0a3241c8d38f72e2eaa0aa1948dac462a7157857",
+        "width": 2400,
+        "height": 439
+       },
+       "variant": "main"
+      }
+     ],
+     "provider": "internal",
+     "absolute_url": "/se/products/7290-pop-bakery-smordeg-med-smor/",
+     "front_url": "https://www.mathem.se/se/products/7290-pop-bakery-smordeg-med-smor/"
+    },
+    {
+     "id": 10233,
+     "full_name": "Garant Eko Hallon EKO/KRAV Frysta",
+     "brand": "Garant Eko",
+     "brand_id": 141,
+     "brand_slug": "garant-eko",
+     "name": "Hallon EKO/KRAV Frysta",
+     "name_extra": "225 g",
+     "slug": "garant-eko-hallon-eko-krav-frysta",
+     "gross_price": "40.65",
+     "gross_unit_price": "180.67",
+     "unit_price_quantity_abbreviation": "kg",
+     "unit_price_quantity_name": "kilogram",
+     "client_classifiers": [
+      {
+       "name": "Fryst",
+       "image_url": "https://www.mathem.se/static/products/img/classifier_icons/frozen.c0e10914d59a.png",
+       "is_important": true,
+       "description": "Detta är en frysvara"
+      },
+      {
+       "name": "Ekologiskt",
+       "image_url": "https://www.mathem.se/static/products/img/classifier_icons/organic.8cd2f16bb368.png",
+       "is_important": false,
+       "description": "Varan är ekologisk"
+      },
+      {
+       "name": "Keyhole",
+       "image_url": "https://images.mathem.se/prod/certifications/5f5c5430-c904-4eac-95c2-0ca3fcd3a22a.png?fit=bounds&format=auto&optimize=medium&width=60&s=0x051f08078c9e1de8442281008925f278a52ae672",
+       "is_important": false,
+       "description": ""
+      },
+      {
+       "name": "KRAV",
+       "image_url": "https://images.mathem.se/prod/certifications/a4b8cf1b-a35c-4abe-9da3-18948b4cf568.png?fit=bounds&format=auto&optimize=medium&width=56&s=0xd07af5e9b3ab452c7d52ff5ff1ab77edb39b4ecc",
+       "is_important": false,
+       "description": ""
+      },
+      {
+       "name": "FSC Forest Steward Council Mix",
+       "image_url": "https://images.mathem.se/prod/certifications/78457bed-dbfc-4909-9a0f-ea5d9d1a324f.jpg?fit=bounds&format=auto&optimize=medium&width=58&s=0xf253a03a4c3b2caed3b1c8cee6f96d3f06b47810",
+       "is_important": false,
+       "description": ""
+      },
+      {
+       "name": "EU Organic Farming",
+       "image_url": "https://images.mathem.se/prod/certifications/4fbc23ed-5708-48c8-8c94-f920db9077f5.jpg?fit=bounds&format=auto&optimize=medium&width=60&s=0x9ed0741140e13cefa525cf1c3b00a7b044bc213c",
+       "is_important": false,
+       "description": ""
+      }
+     ],
+     "currency": "SEK",
+     "discount": null,
+     "promotion": null,
+     "promotions": [],
+     "availability": {
+      "is_available": true,
+      "description": "",
+      "description_short": "",
+      "code": "available"
+     },
+     "metadata": {
+      "is_sponsor_labeled": null,
+      "source_uuid": null,
+      "is_promoted": null,
+      "placement_id": null
+     },
+     "is_exempt_from_third_party_marketing": false,
+     "bonus_info": null,
+     "pills": [],
+     "images": [
+      {
+       "large": {
+        "url": "https://images.mathem.se/prod/local_products/728f7640-0904-4152-b1f8-e0436eefaa93.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x0618de9dd8c7c6110948a0880fdbbe79715ce041",
+        "width": 3036,
+        "height": 2732
+       },
+       "thumbnail": {
+        "url": "https://images.mathem.se/prod/local_products/728f7640-0904-4152-b1f8-e0436eefaa93.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x98b0bbe1bdcb2cd4018810717d2c3d60c6f89b64",
+        "width": 3036,
+        "height": 2732
+       },
+       "variant": "main"
+      }
+     ],
+     "provider": "internal",
+     "absolute_url": "/se/products/10233-garant-eko-hallon-eko-krav-frysta/",
+     "front_url": "https://www.mathem.se/se/products/10233-garant-eko-hallon-eko-krav-frysta/"
+    },
+    {
+     "id": 2302,
+     "full_name": "Ramlösa Citrus 12x33cl",
+     "brand": "Ramlösa",
+     "brand_id": 155,
+     "brand_slug": "ramlosa",
+     "name": "Ramlösa Citrus 12x33cl",
+     "name_extra": "3960 ml",
+     "slug": "ramlosa-ramlosa-citrus-12x33cl",
+     "gross_price": "39.95",
+     "gross_unit_price": "10.09",
+     "unit_price_quantity_abbreviation": "l",
+     "unit_price_quantity_name": "liter",
+     "client_classifiers": [],
+     "currency": "SEK",
+     "discount": null,
+     "promotion": {
+      "title": "Prismatch",
+      "description_short": "price_match",
+      "accessibility_text": "product.promotion.is_price_match.accessibility_text",
+      "display_style": "price_match"
+     },
+     "promotions": [
+      {
+       "title": "Prismatch",
+       "description_short": "price_match",
+       "accessibility_text": "product.promotion.is_price_match.accessibility_text",
+       "display_style": "price_match"
+      }
+     ],
+     "availability": {
+      "is_available": true,
+      "description": "",
+      "description_short": "",
+      "code": "available"
+     },
+     "metadata": {
+      "is_sponsor_labeled": null,
+      "source_uuid": null,
+      "is_promoted": null,
+      "placement_id": null
+     },
+     "is_exempt_from_third_party_marketing": false,
+     "bonus_info": null,
+     "pills": [
+      {
+       "type": "pill",
+       "placement": "default",
+       "item": {
+        "label": "Prismatch",
+        "variant": "promotion-3",
+        "size": "extra-small",
+        "accessibility_text": "product.promotion.is_price_match.accessibility_text"
+       }
+      }
+     ],
+     "images": [
+      {
+       "large": {
+        "url": "https://images.mathem.se/prod/local_products/58bd5fc8-875d-45f5-b801-9164ebda7ff6.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x04a63e592ff38aec26f92281d3825966c2720485",
+        "width": 3878,
+        "height": 3265
+       },
+       "thumbnail": {
+        "url": "https://images.mathem.se/prod/local_products/58bd5fc8-875d-45f5-b801-9164ebda7ff6.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x93eb85e99245a325522d1a199b6c9b9651c05c02",
+        "width": 3878,
+        "height": 3265
+       },
+       "variant": "main"
+      }
+     ],
+     "provider": "internal",
+     "absolute_url": "/se/products/2302-ramlosa-ramlosa-citrus-12x33cl/",
+     "front_url": "https://www.mathem.se/se/products/2302-ramlosa-ramlosa-citrus-12x33cl/"
+    },
+    {
+     "id": 39956,
+     "full_name": "Arla JÖRĐ® Barista Havredryck 3%",
+     "brand": "Arla JÖRĐ®",
+     "brand_id": 3714,
+     "brand_slug": "arla-jord-r",
+     "name": "Barista Havredryck 3%",
+     "name_extra": "1 l",
+     "slug": "arla-jord-r-barista-havredryck-3",
+     "gross_price": "17.95",
+     "gross_unit_price": "17.95",
+     "unit_price_quantity_abbreviation": "l",
+     "unit_price_quantity_name": "liter",
+     "client_classifiers": [
+      {
+       "name": "V Label Vegan",
+       "image_url": "https://images.mathem.se/prod/certifications/9a8aaa9c-eb8f-4782-b67a-47a34d710c9e.jpg?fit=bounds&format=auto&optimize=medium&width=60&s=0xa45c382a4f7f6d1a931ec7c89eb1f335c6f7ef01",
+       "is_important": false,
+       "description": ""
+      },
+      {
+       "name": "Veganskt",
+       "image_url": "https://www.mathem.se/static/products/img/classifier_icons/vegan.c0a8bf457926.png",
+       "is_important": false,
+       "description": "Varan är vegansk"
+      }
+     ],
+     "currency": "SEK",
+     "discount": {
+      "is_discounted": true,
+      "discount_source": "CAMPAIGN",
+      "discount_id": 422274,
+      "undiscounted_gross_price": "17.95",
+      "undiscounted_gross_unit_price": "17.95",
+      "description_short": "3 för 45 kr",
+      "discount_type": "price_discount",
+      "maximum_quantity": null,
+      "remaining_quantity": null,
+      "active_until": null,
+      "has_related_discount_products": false,
+      "is_silent": null
+     },
+     "promotion": {
+      "title": "3 för 45 kr",
+      "description_short": "3 för 45 kr",
+      "accessibility_text": "3 för 45 kr",
+      "display_style": "regular_discount"
+     },
+     "promotions": [
+      {
+       "title": "3 för 45 kr",
+       "description_short": "3 för 45 kr",
+       "accessibility_text": "3 för 45 kr",
+       "display_style": "regular_discount"
+      },
+      {
+       "title": "Prismatch",
+       "description_short": "price_match",
+       "accessibility_text": "product.promotion.is_price_match.accessibility_text",
+       "display_style": "price_match"
+      }
+     ],
+     "availability": {
+      "is_available": true,
+      "description": "",
+      "description_short": "",
+      "code": "available"
+     },
+     "metadata": {
+      "is_sponsor_labeled": null,
+      "source_uuid": null,
+      "is_promoted": null,
+      "placement_id": null
+     },
+     "is_exempt_from_third_party_marketing": false,
+     "bonus_info": null,
+     "pills": [
+      {
+       "type": "badge",
+       "placement": "on-image",
+       "item": {
+        "label": "3 för 45 kr",
+        "variant": "sale",
+        "size": "extra-small",
+        "accessibility_text": "3 för 45 kr"
+       }
+      },
+      {
+       "type": "pill",
+       "placement": "default",
+       "item": {
+        "label": "Prismatch",
+        "variant": "promotion-3",
+        "size": "extra-small",
+        "accessibility_text": "product.promotion.is_price_match.accessibility_text"
+       }
+      }
+     ],
+     "images": [
+      {
+       "large": {
+        "url": "https://images.mathem.se/prod/local_products/7d77a8da-fa36-44dd-b253-26ff03d60e76.jpg?fit=bounds&format=auto&optimize=medium&width=450&s=0xe489d0429108572bc4c3aa485faf09799a4a7937",
+        "width": 1089,
+        "height": 2421
+       },
+       "thumbnail": {
+        "url": "https://images.mathem.se/prod/local_products/7d77a8da-fa36-44dd-b253-26ff03d60e76.jpg?fit=bounds&format=auto&optimize=medium&width=135&s=0xadd06294e3b57cd503dfc3cef7e8e005b2dbcd92",
+        "width": 1089,
+        "height": 2421
+       },
+       "variant": "main"
+      }
+     ],
+     "provider": "internal",
+     "absolute_url": "/se/products/39956-arla-jord-r-barista-havredryck-3/",
+     "front_url": "https://www.mathem.se/se/products/39956-arla-jord-r-barista-havredryck-3/"
+    },
+    {
+     "id": 4947,
+     "full_name": "Coca-Cola Coca-Cola",
+     "brand": "Coca-Cola",
+     "brand_id": 649,
+     "brand_slug": "coca-cola",
+     "name": "Coca-Cola",
+     "name_extra": "1,5 l",
+     "slug": "coca-cola-coca-cola",
+     "gross_price": "22.50",
+     "gross_unit_price": "15.00",
+     "unit_price_quantity_abbreviation": "l",
+     "unit_price_quantity_name": "liter",
+     "client_classifiers": [],
+     "currency": "SEK",
+     "discount": null,
+     "promotion": null,
+     "promotions": [],
+     "availability": {
+      "is_available": true,
+      "description": "",
+      "description_short": "",
+      "code": "available"
+     },
+     "metadata": {
+      "is_sponsor_labeled": null,
+      "source_uuid": null,
+      "is_promoted": null,
+      "placement_id": null
+     },
+     "is_exempt_from_third_party_marketing": false,
+     "bonus_info": null,
+     "pills": [],
+     "images": [
+      {
+       "large": {
+        "url": "https://images.mathem.se/prod/local_products/fc82fa47-b5f9-401f-b7e6-26b1b9ecec37.jpg?fit=bounds&format=auto&optimize=medium&width=297&s=0x435531bac83ffaf345d91a923c2413f11300ce5c",
+        "width": 846,
+        "height": 2847
+       },
+       "thumbnail": {
+        "url": "https://images.mathem.se/prod/local_products/fc82fa47-b5f9-401f-b7e6-26b1b9ecec37.jpg?fit=bounds&format=auto&optimize=medium&width=89&s=0x48bd4465b674085b9e0052e3e68c3ee891e5a01b",
+        "width": 846,
+        "height": 2847
+       },
+       "variant": "main"
+      }
+     ],
+     "provider": "internal",
+     "absolute_url": "/se/products/4947-coca-cola-coca-cola/",
+     "front_url": "https://www.mathem.se/se/products/4947-coca-cola-coca-cola/"
+    },
+    {
+     "id": 12088,
+     "full_name": "Garant Eko Stora Vita Bönor EKO",
+     "brand": "Garant Eko",
+     "brand_id": 141,
+     "brand_slug": "garant-eko",
+     "name": "Stora Vita Bönor EKO",
+     "name_extra": "380 g",
+     "slug": "garant-eko-stora-vita-bonor-eko",
+     "gross_price": "12.00",
+     "gross_unit_price": "52.17",
+     "unit_price_quantity_abbreviation": "kg",
+     "unit_price_quantity_name": "kilogram",
+     "client_classifiers": [
+      {
+       "name": "Ekologiskt",
+       "image_url": "https://www.mathem.se/static/products/img/classifier_icons/organic.8cd2f16bb368.png",
+       "is_important": false,
+       "description": "Varan är ekologisk"
+      },
+      {
+       "name": "Keyhole",
+       "image_url": "https://images.mathem.se/prod/certifications/5f5c5430-c904-4eac-95c2-0ca3fcd3a22a.png?fit=bounds&format=auto&optimize=medium&width=60&s=0x051f08078c9e1de8442281008925f278a52ae672",
+       "is_important": false,
+       "description": ""
+      },
+      {
+       "name": "EU Organic Farming",
+       "image_url": "https://images.mathem.se/prod/certifications/4fbc23ed-5708-48c8-8c94-f920db9077f5.jpg?fit=bounds&format=auto&optimize=medium&width=60&s=0x9ed0741140e13cefa525cf1c3b00a7b044bc213c",
+       "is_important": false,
+       "description": ""
+      }
+     ],
+     "currency": "SEK",
+     "discount": {
+      "is_discounted": true,
+      "discount_source": "CAMPAIGN",
+      "discount_id": 432925,
+      "undiscounted_gross_price": "15.10",
+      "undiscounted_gross_unit_price": "65.65",
+      "description_short": "Extrapris",
+      "discount_type": "price_discount",
+      "maximum_quantity": null,
+      "remaining_quantity": null,
+      "active_until": null,
+      "has_related_discount_products": false,
+      "is_silent": null
+     },
+     "promotion": {
+      "title": "Extrapris",
+      "description_short": "Extrapris",
+      "accessibility_text": "Extrapris",
+      "display_style": "regular_discount"
+     },
+     "promotions": [
+      {
+       "title": "Extrapris",
+       "description_short": "Extrapris",
+       "accessibility_text": "Extrapris",
+       "display_style": "regular_discount"
+      }
+     ],
+     "availability": {
+      "is_available": true,
+      "description": "",
+      "description_short": "",
+      "code": "available"
+     },
+     "metadata": {
+      "is_sponsor_labeled": null,
+      "source_uuid": null,
+      "is_promoted": null,
+      "placement_id": null
+     },
+     "is_exempt_from_third_party_marketing": false,
+     "bonus_info": null,
+     "pills": [
+      {
+       "type": "badge",
+       "placement": "on-image",
+       "item": {
+        "label": "Extrapris",
+        "variant": "sale",
+        "size": "extra-small",
+        "accessibility_text": "Extrapris"
+       }
+      }
+     ],
+     "images": [
+      {
+       "large": {
+        "url": "https://images.mathem.se/prod/local_products/0f054f9c-b1f6-42a1-8167-31782526207e.jpg?fit=bounds&format=auto&optimize=medium&width=697&s=0x9f01e264b1ffb9ab80f27eef68e3f7f4e25dc133",
+        "width": 2097,
+        "height": 3010
+       },
+       "thumbnail": {
+        "url": "https://images.mathem.se/prod/local_products/0f054f9c-b1f6-42a1-8167-31782526207e.jpg?fit=bounds&format=auto&optimize=medium&width=209&s=0x1a1182f2ddd89ee10762038c527429ea31c29e75",
+        "width": 2097,
+        "height": 3010
+       },
+       "variant": "main"
+      }
+     ],
+     "provider": "internal",
+     "absolute_url": "/se/products/12088-garant-eko-stora-vita-bonor-eko/",
+     "front_url": "https://www.mathem.se/se/products/12088-garant-eko-stora-vita-bonor-eko/"
+    },
+    {
+     "id": 69415,
+     "full_name": "Valio Kvarg Jordgubb Laktosfri 7%",
+     "brand": "Valio",
+     "brand_id": 74,
+     "brand_slug": "valio",
+     "name": "Kvarg Jordgubb Laktosfri 7%",
+     "name_extra": "200 g",
+     "slug": "valio-kvarg-jordgubb-laktosfri-7",
+     "gross_price": "17.95",
+     "gross_unit_price": "89.75",
+     "unit_price_quantity_abbreviation": "kg",
+     "unit_price_quantity_name": "kilogram",
+     "client_classifiers": [
+      {
+       "name": "Färskvarugaranti i 5 dagar",
+       "image_url": "https://www.mathem.se/static/products/img/classifier_icons/expiry-5.503f47d76f75.png",
+       "is_important": true,
+       "description": "Färskvarugaranti i 5 dagar"
+      },
+      {
+       "name": "Lactose free",
+       "image_url": "https://www.mathem.se/static/products/img/classifier_icons/lactose-free.e8340100b1ab.png",
+       "is_important": false,
+       "description": "Varan är laktosfri"
+      }
+     ],
+     "currency": "SEK",
+     "discount": {
+      "is_discounted": true,
+      "discount_source": "CAMPAIGN",
+      "discount_id": 422323,
+      "undiscounted_gross_price": "17.95",
+      "undiscounted_gross_unit_price": "89.75",
+      "description_short": "2 för 30 kr",
+      "discount_type": "price_discount",
+      "maximum_quantity": null,
+      "remaining_quantity": null,
+      "active_until": null,
+      "has_related_discount_products": false,
+      "is_silent": null
+     },
+     "promotion": {
+      "title": "2 för 30 kr",
+      "description_short": "2 för 30 kr",
+      "accessibility_text": "2 för 30 kr",
+      "display_style": "regular_discount"
+     },
+     "promotions": [
+      {
+       "title": "2 för 30 kr",
+       "description_short": "2 för 30 kr",
+       "accessibility_text": "2 för 30 kr",
+       "display_style": "regular_discount"
+      }
+     ],
+     "availability": {
+      "is_available": true,
+      "description": "",
+      "description_short": "",
+      "code": "available"
+     },
+     "metadata": {
+      "is_sponsor_labeled": null,
+      "source_uuid": null,
+      "is_promoted": null,
+      "placement_id": null
+     },
+     "is_exempt_from_third_party_marketing": false,
+     "bonus_info": null,
+     "pills": [
+      {
+       "type": "badge",
+       "placement": "on-image",
+       "item": {
+        "label": "2 för 30 kr",
+        "variant": "sale",
+        "size": "extra-small",
+        "accessibility_text": "2 för 30 kr"
+       }
+      }
+     ],
+     "images": [
+      {
+       "large": {
+        "url": "https://images.mathem.se/prod/local_products/c3a2f8fd-22ab-404d-803a-726d3a44cd28.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x2d54cc46cd9facd723fe0d00c73a218c80cdef1b",
+        "width": 2972,
+        "height": 2636
+       },
+       "thumbnail": {
+        "url": "https://images.mathem.se/prod/local_products/c3a2f8fd-22ab-404d-803a-726d3a44cd28.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0xefa36ac66c1bc455efc9d760da2818e8d22a2c13",
+        "width": 2972,
+        "height": 2636
+       },
+       "variant": "main"
+      }
+     ],
+     "provider": "internal",
+     "absolute_url": "/se/products/69415-valio-kvarg-jordgubb-laktosfri-7/",
+     "front_url": "https://www.mathem.se/se/products/69415-valio-kvarg-jordgubb-laktosfri-7/"
+    },
+    {
+     "id": 66372,
+     "full_name": "Marabou Aladdin",
+     "brand": "Marabou",
+     "brand_id": 67,
+     "brand_slug": "marabou",
+     "name": "Aladdin",
+     "name_extra": "410 g",
+     "slug": "marabou-aladdin",
+     "gross_price": "99.95",
+     "gross_unit_price": "243.78",
+     "unit_price_quantity_abbreviation": "kg",
+     "unit_price_quantity_name": "kilogram",
+     "client_classifiers": [],
+     "currency": "SEK",
+     "discount": null,
+     "promotion": null,
+     "promotions": [],
+     "availability": {
+      "is_available": true,
+      "description": "",
+      "description_short": "",
+      "code": "available"
+     },
+     "metadata": {
+      "is_sponsor_labeled": null,
+      "source_uuid": null,
+      "is_promoted": null,
+      "placement_id": null
+     },
+     "is_exempt_from_third_party_marketing": false,
+     "bonus_info": null,
+     "pills": [],
+     "images": [
+      {
+       "large": {
+        "url": "https://images.mathem.se/prod/local_products/bef826ac-83f5-4e8e-a1e4-c4f18d47d166.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0xc942e2addc07ae1a01426c39d8bf39c44b0c974a",
+        "width": 3440,
+        "height": 2753
+       },
+       "thumbnail": {
+        "url": "https://images.mathem.se/prod/local_products/bef826ac-83f5-4e8e-a1e4-c4f18d47d166.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x7b63d2cf154ac3cf5043beffecc9e6d9993947c2",
+        "width": 3440,
+        "height": 2753
+       },
+       "variant": "main"
+      }
+     ],
+     "provider": "internal",
+     "absolute_url": "/se/products/66372-marabou-aladdin/",
+     "front_url": "https://www.mathem.se/se/products/66372-marabou-aladdin/"
+    },
+    {
+     "id": 65928,
+     "full_name": "Exotic Snacks Torkad Mango",
+     "brand": "Exotic Snacks",
+     "brand_id": 199,
+     "brand_slug": "exotic-snacks",
+     "name": "Torkad Mango",
+     "name_extra": "180 g",
+     "slug": "exotic-snacks-torkad-mango",
+     "gross_price": "29.00",
+     "gross_unit_price": "161.11",
+     "unit_price_quantity_abbreviation": "kg",
+     "unit_price_quantity_name": "kilogram",
+     "client_classifiers": [],
+     "currency": "SEK",
+     "discount": {
+      "is_discounted": true,
+      "discount_source": "CAMPAIGN",
+      "discount_id": 432846,
+      "undiscounted_gross_price": "39.70",
+      "undiscounted_gross_unit_price": "220.56",
+      "description_short": "Extrapris",
+      "discount_type": "price_discount",
+      "maximum_quantity": null,
+      "remaining_quantity": null,
+      "active_until": null,
+      "has_related_discount_products": false,
+      "is_silent": null
+     },
+     "promotion": {
+      "title": "Extrapris",
+      "description_short": "Extrapris",
+      "accessibility_text": "Extrapris",
+      "display_style": "regular_discount"
+     },
+     "promotions": [
+      {
+       "title": "Extrapris",
+       "description_short": "Extrapris",
+       "accessibility_text": "Extrapris",
+       "display_style": "regular_discount"
+      }
+     ],
+     "availability": {
+      "is_available": true,
+      "description": "",
+      "description_short": "",
+      "code": "available"
+     },
+     "metadata": {
+      "is_sponsor_labeled": null,
+      "source_uuid": null,
+      "is_promoted": null,
+      "placement_id": null
+     },
+     "is_exempt_from_third_party_marketing": false,
+     "bonus_info": null,
+     "pills": [
+      {
+       "type": "badge",
+       "placement": "on-image",
+       "item": {
+        "label": "Extrapris",
+        "variant": "sale",
+        "size": "extra-small",
+        "accessibility_text": "Extrapris"
+       }
+      }
+     ],
+     "images": [
+      {
+       "large": {
+        "url": "https://images.mathem.se/prod/local_products/d908a23a-8b7f-42fd-a027-21bee5663646.jpg?fit=bounds&format=auto&optimize=medium&width=613&s=0x40fe5ab5f7f2eb6a273b43021ddec68f85669434",
+        "width": 1473,
+        "height": 2401
+       },
+       "thumbnail": {
+        "url": "https://images.mathem.se/prod/local_products/d908a23a-8b7f-42fd-a027-21bee5663646.jpg?fit=bounds&format=auto&optimize=medium&width=184&s=0x4de03920b640dccf929e77dd884bcab4ce389228",
+        "width": 1473,
+        "height": 2401
+       },
+       "variant": "main"
+      }
+     ],
+     "provider": "internal",
+     "absolute_url": "/se/products/65928-exotic-snacks-torkad-mango/",
+     "front_url": "https://www.mathem.se/se/products/65928-exotic-snacks-torkad-mango/"
+    },
+    {
+     "id": 5192,
+     "full_name": "Korvbrödsbagarn Korvbröd 10-p",
+     "brand": "Korvbrödsbagarn",
+     "brand_id": 1168,
+     "brand_slug": "korvbrodsbagarn",
+     "name": "Korvbröd 10-p",
+     "name_extra": "270 g",
+     "slug": "korvbrodsbagarn-korvbrod-10-p",
+     "gross_price": "17.95",
+     "gross_unit_price": "66.48",
+     "unit_price_quantity_abbreviation": "kg",
+     "unit_price_quantity_name": "kilogram",
+     "client_classifiers": [
+      {
+       "name": "Från Sverige",
+       "image_url": "https://images.mathem.se/prod/certifications/7968cf6d-233c-4876-a819-860952485072.png?fit=bounds&format=auto&optimize=medium&width=60&s=0x0855339f011408d2ed0877723deffa89d2797c26",
+       "is_important": false,
+       "description": ""
+      },
+      {
+       "name": "Lactose free",
+       "image_url": "https://www.mathem.se/static/products/img/classifier_icons/lactose-free.e8340100b1ab.png",
+       "is_important": false,
+       "description": "Varan är laktosfri"
+      }
+     ],
+     "currency": "SEK",
+     "discount": null,
+     "promotion": {
+      "title": "Prismatch",
+      "description_short": "price_match",
+      "accessibility_text": "product.promotion.is_price_match.accessibility_text",
+      "display_style": "price_match"
+     },
+     "promotions": [
+      {
+       "title": "Prismatch",
+       "description_short": "price_match",
+       "accessibility_text": "product.promotion.is_price_match.accessibility_text",
+       "display_style": "price_match"
+      }
+     ],
+     "availability": {
+      "is_available": true,
+      "description": "",
+      "description_short": "",
+      "code": "available"
+     },
+     "metadata": {
+      "is_sponsor_labeled": null,
+      "source_uuid": null,
+      "is_promoted": null,
+      "placement_id": null
+     },
+     "is_exempt_from_third_party_marketing": false,
+     "bonus_info": null,
+     "pills": [
+      {
+       "type": "pill",
+       "placement": "default",
+       "item": {
+        "label": "Prismatch",
+        "variant": "promotion-3",
+        "size": "extra-small",
+        "accessibility_text": "product.promotion.is_price_match.accessibility_text"
+       }
+      }
+     ],
+     "images": [
+      {
+       "large": {
+        "url": "https://images.mathem.se/prod/local_products/200f875a-ae34-4c40-ba14-7698af9024eb.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x2bffc85173986284d643c541ed24a276a92499ee",
+        "width": 2410,
+        "height": 1839
+       },
+       "thumbnail": {
+        "url": "https://images.mathem.se/prod/local_products/200f875a-ae34-4c40-ba14-7698af9024eb.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x9aa0ce4d1ff80d7f4e8486d17f38547c27e0f648",
+        "width": 2410,
+        "height": 1839
+       },
+       "variant": "main"
+      }
+     ],
+     "provider": "internal",
+     "absolute_url": "/se/products/5192-korvbrodsbagarn-korvbrod-10-p/",
+     "front_url": "https://www.mathem.se/se/products/5192-korvbrodsbagarn-korvbrod-10-p/"
+    },
+    {
+     "id": 2978,
+     "full_name": "TUC Kex Original",
+     "brand": "TUC",
+     "brand_id": 913,
+     "brand_slug": "tuc",
+     "name": "TUC Kex Original",
+     "name_extra": "100 g",
+     "slug": "tuc-tuc-kex-original",
+     "gross_price": "10.95",
+     "gross_unit_price": "109.50",
+     "unit_price_quantity_abbreviation": "kg",
+     "unit_price_quantity_name": "kilogram",
+     "client_classifiers": [],
+     "currency": "SEK",
+     "discount": null,
+     "promotion": {
+      "title": "Prismatch",
+      "description_short": "price_match",
+      "accessibility_text": "product.promotion.is_price_match.accessibility_text",
+      "display_style": "price_match"
+     },
+     "promotions": [
+      {
+       "title": "Prismatch",
+       "description_short": "price_match",
+       "accessibility_text": "product.promotion.is_price_match.accessibility_text",
+       "display_style": "price_match"
+      }
+     ],
+     "availability": {
+      "is_available": true,
+      "description": "",
+      "description_short": "",
+      "code": "available"
+     },
+     "metadata": {
+      "is_sponsor_labeled": null,
+      "source_uuid": null,
+      "is_promoted": null,
+      "placement_id": null
+     },
+     "is_exempt_from_third_party_marketing": false,
+     "bonus_info": null,
+     "pills": [
+      {
+       "type": "pill",
+       "placement": "default",
+       "item": {
+        "label": "Prismatch",
+        "variant": "promotion-3",
+        "size": "extra-small",
+        "accessibility_text": "product.promotion.is_price_match.accessibility_text"
+       }
+      }
+     ],
+     "images": [
+      {
+       "large": {
+        "url": "https://images.mathem.se/prod/local_products/af52c435-fe9b-4ae6-8cfb-f8a6d94232f2.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0xd2d822d81a04c2e05f32a1089a18cd59438b6d4a",
+        "width": 3395,
+        "height": 1316
+       },
+       "thumbnail": {
+        "url": "https://images.mathem.se/prod/local_products/af52c435-fe9b-4ae6-8cfb-f8a6d94232f2.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x53f04535fd0e2925ffacc617aceae5cfb069f6a4",
+        "width": 3395,
+        "height": 1316
+       },
+       "variant": "main"
+      }
+     ],
+     "provider": "internal",
+     "absolute_url": "/se/products/2978-tuc-tuc-kex-original/",
+     "front_url": "https://www.mathem.se/se/products/2978-tuc-tuc-kex-original/"
+    },
+    {
+     "id": 5082,
+     "full_name": "Lecora Risgrynsgröt Laktosfri",
+     "brand": "Lecora",
+     "brand_id": 1066,
+     "brand_slug": "lecora",
+     "name": "Risgrynsgröt Laktosfri",
+     "name_extra": "500 g",
+     "slug": "lecora-risgrynsgrot-laktosfri",
+     "gross_price": "22.50",
+     "gross_unit_price": "45.00",
+     "unit_price_quantity_abbreviation": "kg",
+     "unit_price_quantity_name": "kilogram",
+     "client_classifiers": [
+      {
+       "name": "Färskvarugaranti i 6 dagar",
+       "image_url": "https://www.mathem.se/static/products/img/classifier_icons/expiry-6.1deeb099efd9.png",
+       "is_important": true,
+       "description": "Färskvarugaranti i 6 dagar"
+      },
+      {
+       "name": "Lactose free",
+       "image_url": "https://www.mathem.se/static/products/img/classifier_icons/lactose-free.e8340100b1ab.png",
+       "is_important": false,
+       "description": "Varan är laktosfri"
+      }
+     ],
+     "currency": "SEK",
+     "discount": null,
+     "promotion": null,
+     "promotions": [],
+     "availability": {
+      "is_available": true,
+      "description": "",
+      "description_short": "",
+      "code": "available"
+     },
+     "metadata": {
+      "is_sponsor_labeled": null,
+      "source_uuid": null,
+      "is_promoted": null,
+      "placement_id": null
+     },
+     "is_exempt_from_third_party_marketing": false,
+     "bonus_info": null,
+     "pills": [],
+     "images": [
+      {
+       "large": {
+        "url": "https://images.mathem.se/prod/local_products/ca7dfd13-9387-48f0-a58d-2baf9eb5575f.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x5b035908e2f65f0076132dc69f4698a5a946c919",
+        "width": 4608,
+        "height": 2062
+       },
+       "thumbnail": {
+        "url": "https://images.mathem.se/prod/local_products/ca7dfd13-9387-48f0-a58d-2baf9eb5575f.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x3006eebcad88c9b76557a9d2175abc31881d8d0a",
+        "width": 4608,
+        "height": 2062
+       },
+       "variant": "main"
+      }
+     ],
+     "provider": "internal",
+     "absolute_url": "/se/products/5082-lecora-risgrynsgrot-laktosfri/",
+     "front_url": "https://www.mathem.se/se/products/5082-lecora-risgrynsgrot-laktosfri/"
+    },
+    {
+     "id": 10947,
+     "full_name": "Paulúns Granola Hasselnötter & Dadlar",
+     "brand": "Paulúns",
+     "brand_id": 868,
+     "brand_slug": "pauluns",
+     "name": "Granola Hasselnötter & Dadlar",
+     "name_extra": "450 g",
+     "slug": "pauluns-granola-hasselnotter-dadlar",
+     "gross_price": "37.95",
+     "gross_unit_price": "84.33",
+     "unit_price_quantity_abbreviation": "kg",
+     "unit_price_quantity_name": "kilogram",
+     "client_classifiers": [
+      {
+       "name": "FSC Forest Steward Council Recycled",
+       "image_url": "https://images.mathem.se/prod/certifications/7b348bed-6e58-45c9-8b8f-2de433868104.png?fit=bounds&format=auto&optimize=medium&width=60&s=0xca9d9d2cc8edcebf89c56770bb9d3c146d3269cd",
+       "is_important": false,
+       "description": ""
+      }
+     ],
+     "currency": "SEK",
+     "discount": null,
+     "promotion": {
+      "title": "Prismatch",
+      "description_short": "price_match",
+      "accessibility_text": "product.promotion.is_price_match.accessibility_text",
+      "display_style": "price_match"
+     },
+     "promotions": [
+      {
+       "title": "Prismatch",
+       "description_short": "price_match",
+       "accessibility_text": "product.promotion.is_price_match.accessibility_text",
+       "display_style": "price_match"
+      }
+     ],
+     "availability": {
+      "is_available": true,
+      "description": "",
+      "description_short": "",
+      "code": "available"
+     },
+     "metadata": {
+      "is_sponsor_labeled": null,
+      "source_uuid": null,
+      "is_promoted": null,
+      "placement_id": null
+     },
+     "is_exempt_from_third_party_marketing": false,
+     "bonus_info": null,
+     "pills": [
+      {
+       "type": "pill",
+       "placement": "default",
+       "item": {
+        "label": "Prismatch",
+        "variant": "promotion-3",
+        "size": "extra-small",
+        "accessibility_text": "product.promotion.is_price_match.accessibility_text"
+       }
+      }
+     ],
+     "images": [
+      {
+       "large": {
+        "url": "https://images.mathem.se/prod/local_products/170697ad-fcc6-4fa1-bb80-80595fae70e3.jpg?fit=bounds&format=auto&optimize=medium&width=613&s=0x50e18af96c73d3ee2092879c38be197bf67053bc",
+        "width": 1838,
+        "height": 3000
+       },
+       "thumbnail": {
+        "url": "https://images.mathem.se/prod/local_products/170697ad-fcc6-4fa1-bb80-80595fae70e3.jpg?fit=bounds&format=auto&optimize=medium&width=184&s=0x271599cd4bf7a257b48ea31e0d3f0689301abbae",
+        "width": 1838,
+        "height": 3000
+       },
+       "variant": "main"
+      }
+     ],
+     "provider": "internal",
+     "absolute_url": "/se/products/10947-pauluns-granola-hasselnotter-dadlar/",
+     "front_url": "https://www.mathem.se/se/products/10947-pauluns-granola-hasselnotter-dadlar/"
+    },
+    {
+     "id": 65213,
+     "full_name": "Nestlé NAN Expertpro Sensitive 1 Drickfärdig Modersmjölksersättning",
+     "brand": "Nestlé",
+     "brand_id": 249,
+     "brand_slug": "nestle",
+     "name": "NAN Expertpro Sensitive 1 Drickfärdig Modersmjölksersättning",
+     "name_extra": "200 ml",
+     "slug": "nestle-nan-expertpro-sensitive-1-drickfardig-moder",
+     "gross_price": "13.72",
+     "gross_unit_price": "68.60",
+     "unit_price_quantity_abbreviation": "l",
+     "unit_price_quantity_name": "liter",
+     "client_classifiers": [],
+     "currency": "SEK",
+     "discount": null,
+     "promotion": null,
+     "promotions": [],
+     "availability": {
+      "is_available": true,
+      "description": "",
+      "description_short": "",
+      "code": "available"
+     },
+     "metadata": {
+      "is_sponsor_labeled": null,
+      "source_uuid": null,
+      "is_promoted": null,
+      "placement_id": null
+     },
+     "is_exempt_from_third_party_marketing": false,
+     "bonus_info": null,
+     "pills": [],
+     "images": [
+      {
+       "large": {
+        "url": "https://images.mathem.se/prod/local_products/223e1922-8be5-4648-90f4-796a6cd4f30a.jpg?fit=bounds&format=auto&optimize=medium&width=477&s=0x8ec773160b2e71b11334da12e886d3c623ce8602",
+        "width": 1816,
+        "height": 3808
+       },
+       "thumbnail": {
+        "url": "https://images.mathem.se/prod/local_products/223e1922-8be5-4648-90f4-796a6cd4f30a.jpg?fit=bounds&format=auto&optimize=medium&width=143&s=0x1219caffc6c8f6c29946cec94fe6439e87f64923",
+        "width": 1816,
+        "height": 3808
+       },
+       "variant": "main"
+      }
+     ],
+     "provider": "internal",
+     "absolute_url": "/se/products/65213-nestle-nan-expertpro-sensitive-1-drickfardig-moder/",
+     "front_url": "https://www.mathem.se/se/products/65213-nestle-nan-expertpro-sensitive-1-drickfardig-moder/"
+    },
+    {
+     "id": 8397,
+     "full_name": "Zeta Halkidiki Oliver utan Kärnor EKO",
+     "brand": "Zeta",
+     "brand_id": 110,
+     "brand_slug": "zeta",
+     "name": "Halkidiki Oliver utan Kärnor EKO",
+     "name_extra": "370 g",
+     "slug": "zeta-halkidiki-oliver-utan-karnor-eko",
+     "gross_price": "39.50",
+     "gross_unit_price": "232.35",
+     "unit_price_quantity_abbreviation": "kg",
+     "unit_price_quantity_name": "kilogram",
+     "client_classifiers": [
+      {
+       "name": "Ekologiskt",
+       "image_url": "https://www.mathem.se/static/products/img/classifier_icons/organic.8cd2f16bb368.png",
+       "is_important": false,
+       "description": "Varan är ekologisk"
+      },
+      {
+       "name": "EU Organic Farming",
+       "image_url": "https://images.mathem.se/prod/certifications/4fbc23ed-5708-48c8-8c94-f920db9077f5.jpg?fit=bounds&format=auto&optimize=medium&width=60&s=0x9ed0741140e13cefa525cf1c3b00a7b044bc213c",
+       "is_important": false,
+       "description": ""
+      }
+     ],
+     "currency": "SEK",
+     "discount": null,
+     "promotion": null,
+     "promotions": [],
+     "availability": {
+      "is_available": true,
+      "description": "",
+      "description_short": "",
+      "code": "available"
+     },
+     "metadata": {
+      "is_sponsor_labeled": null,
+      "source_uuid": null,
+      "is_promoted": null,
+      "placement_id": null
+     },
+     "is_exempt_from_third_party_marketing": false,
+     "bonus_info": null,
+     "pills": [],
+     "images": [
+      {
+       "large": {
+        "url": "https://images.mathem.se/prod/local_products/8416e256-3974-4c4b-8802-bf601f271208.jpg?fit=bounds&format=auto&optimize=medium&width=601&s=0xf6057a109957e471179f6f42648eb626e7291e71",
+        "width": 1503,
+        "height": 2500
+       },
+       "thumbnail": {
+        "url": "https://images.mathem.se/prod/local_products/8416e256-3974-4c4b-8802-bf601f271208.jpg?fit=bounds&format=auto&optimize=medium&width=180&s=0xbdfa5c0372662b106a4944d2aead960c95a3b4c4",
+        "width": 1503,
+        "height": 2500
+       },
+       "variant": "main"
+      }
+     ],
+     "provider": "internal",
+     "absolute_url": "/se/products/8397-zeta-halkidiki-oliver-utan-karnor-eko/",
+     "front_url": "https://www.mathem.se/se/products/8397-zeta-halkidiki-oliver-utan-karnor-eko/"
+    },
+    {
+     "id": 4979,
+     "full_name": "Garant Danskt Rågbröd",
+     "brand": "Garant",
+     "brand_id": 5,
+     "brand_slug": "garant",
+     "name": "Danskt Rågbröd",
+     "name_extra": "320 g",
+     "slug": "garant-danskt-ragbrod",
+     "gross_price": "18.95",
+     "gross_unit_price": "59.22",
+     "unit_price_quantity_abbreviation": "kg",
+     "unit_price_quantity_name": "kilogram",
+     "client_classifiers": [
+      {
+       "name": "Fryst",
+       "image_url": "https://www.mathem.se/static/products/img/classifier_icons/frozen.c0e10914d59a.png",
+       "is_important": true,
+       "description": "Detta är en frysvara"
+      }
+     ],
+     "currency": "SEK",
+     "discount": null,
+     "promotion": {
+      "title": "Prismatch",
+      "description_short": "price_match",
+      "accessibility_text": "product.promotion.is_price_match.accessibility_text",
+      "display_style": "price_match"
+     },
+     "promotions": [
+      {
+       "title": "Prismatch",
+       "description_short": "price_match",
+       "accessibility_text": "product.promotion.is_price_match.accessibility_text",
+       "display_style": "price_match"
+      }
+     ],
+     "availability": {
+      "is_available": true,
+      "description": "",
+      "description_short": "",
+      "code": "available"
+     },
+     "metadata": {
+      "is_sponsor_labeled": null,
+      "source_uuid": null,
+      "is_promoted": null,
+      "placement_id": null
+     },
+     "is_exempt_from_third_party_marketing": false,
+     "bonus_info": null,
+     "pills": [
+      {
+       "type": "pill",
+       "placement": "default",
+       "item": {
+        "label": "Prismatch",
+        "variant": "promotion-3",
+        "size": "extra-small",
+        "accessibility_text": "product.promotion.is_price_match.accessibility_text"
+       }
+      }
+     ],
+     "images": [
+      {
+       "large": {
+        "url": "https://images.mathem.se/prod/local_products/501f833c-7f82-4206-8b27-e738cb3f67d5.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x0151737483750ac9a3de8d52e1f2e8bf4c232b0b",
+        "width": 3000,
+        "height": 1766
+       },
+       "thumbnail": {
+        "url": "https://images.mathem.se/prod/local_products/501f833c-7f82-4206-8b27-e738cb3f67d5.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0xb6d24c29c98ec134913c522c00ea4b5877199925",
+        "width": 3000,
+        "height": 1766
+       },
+       "variant": "main"
+      }
+     ],
+     "provider": "internal",
+     "absolute_url": "/se/products/4979-garant-danskt-ragbrod/",
+     "front_url": "https://www.mathem.se/se/products/4979-garant-danskt-ragbrod/"
+    },
+    {
+     "id": 5351,
+     "full_name": "Arla® Mellanmjölk Lång Hållbarhet 1,5%",
+     "brand": "Arla®",
+     "brand_id": 3707,
+     "brand_slug": "arla-r",
+     "name": "Mellanmjölk Lång Hållbarhet 1,5%",
+     "name_extra": "1 l",
+     "slug": "arla-r-mellanmjolk-lang-hallbarhet-15",
+     "gross_price": "22.50",
+     "gross_unit_price": "22.50",
+     "unit_price_quantity_abbreviation": "l",
+     "unit_price_quantity_name": "liter",
+     "client_classifiers": [
+      {
+       "name": "FSC Forest Steward Council Mix",
+       "image_url": "https://images.mathem.se/prod/certifications/78457bed-dbfc-4909-9a0f-ea5d9d1a324f.jpg?fit=bounds&format=auto&optimize=medium&width=58&s=0xf253a03a4c3b2caed3b1c8cee6f96d3f06b47810",
+       "is_important": false,
+       "description": ""
+      }
+     ],
+     "currency": "SEK",
+     "discount": null,
+     "promotion": null,
+     "promotions": [],
+     "availability": {
+      "is_available": true,
+      "description": "",
+      "description_short": "",
+      "code": "available"
+     },
+     "metadata": {
+      "is_sponsor_labeled": null,
+      "source_uuid": null,
+      "is_promoted": null,
+      "placement_id": null
+     },
+     "is_exempt_from_third_party_marketing": false,
+     "bonus_info": null,
+     "pills": [],
+     "images": [
+      {
+       "large": {
+        "url": "https://images.mathem.se/prod/local_products/658e84a3-8848-4c5f-817e-a51d3ccb7b97.jpg?fit=bounds&format=auto&optimize=medium&width=466&s=0x173359386b91a562c4100f18969d1c473c5113c1",
+        "width": 1211,
+        "height": 2600
+       },
+       "thumbnail": {
+        "url": "https://images.mathem.se/prod/local_products/658e84a3-8848-4c5f-817e-a51d3ccb7b97.jpg?fit=bounds&format=auto&optimize=medium&width=140&s=0x9238c59fde232f8fc0c0ba0fb3f3797d86cadbdf",
+        "width": 1211,
+        "height": 2600
+       },
+       "variant": "main"
+      }
+     ],
+     "provider": "internal",
+     "absolute_url": "/se/products/5351-arla-r-mellanmjolk-lang-hallbarhet-15/",
+     "front_url": "https://www.mathem.se/se/products/5351-arla-r-mellanmjolk-lang-hallbarhet-15/"
+    },
+    {
+     "id": 8162,
+     "full_name": "Lindt Excellence Mörk Chokladkaka 70%",
+     "brand": "Lindt",
+     "brand_id": 52,
+     "brand_slug": "lindt",
+     "name": "Excellence Mörk Chokladkaka 70%",
+     "name_extra": "100 g",
+     "slug": "lindt-excellence-mork-chokladkaka-70",
+     "gross_price": "44.95",
+     "gross_unit_price": "449.50",
+     "unit_price_quantity_abbreviation": "kg",
+     "unit_price_quantity_name": "kilogram",
+     "client_classifiers": [],
+     "currency": "SEK",
+     "discount": {
+      "is_discounted": true,
+      "discount_source": "CAMPAIGN",
+      "discount_id": 404052,
+      "undiscounted_gross_price": "44.95",
+      "undiscounted_gross_unit_price": "449.50",
+      "description_short": "2 för 69 kr",
+      "discount_type": "price_discount",
+      "maximum_quantity": null,
+      "remaining_quantity": null,
+      "active_until": null,
+      "has_related_discount_products": false,
+      "is_silent": null
+     },
+     "promotion": {
+      "title": "2 för 69 kr",
+      "description_short": "2 för 69 kr",
+      "accessibility_text": "2 för 69 kr",
+      "display_style": "regular_discount"
+     },
+     "promotions": [
+      {
+       "title": "2 för 69 kr",
+       "description_short": "2 för 69 kr",
+       "accessibility_text": "2 för 69 kr",
+       "display_style": "regular_discount"
+      }
+     ],
+     "availability": {
+      "is_available": true,
+      "description": "",
+      "description_short": "",
+      "code": "available"
+     },
+     "metadata": {
+      "is_sponsor_labeled": null,
+      "source_uuid": null,
+      "is_promoted": null,
+      "placement_id": null
+     },
+     "is_exempt_from_third_party_marketing": false,
+     "bonus_info": null,
+     "pills": [
+      {
+       "type": "badge",
+       "placement": "on-image",
+       "item": {
+        "label": "2 för 69 kr",
+        "variant": "sale",
+        "size": "extra-small",
+        "accessibility_text": "2 för 69 kr"
+       }
+      }
+     ],
+     "images": [
+      {
+       "large": {
+        "url": "https://images.mathem.se/prod/local_products/0998cece-3bab-4f1a-b1f2-eba092fb001a.jpg?fit=bounds&format=auto&optimize=medium&width=463&s=0xba3de3c44e0b88ec18ba60e06ae92ca7db4f6c23",
+        "width": 1111,
+        "height": 2400
+       },
+       "thumbnail": {
+        "url": "https://images.mathem.se/prod/local_products/0998cece-3bab-4f1a-b1f2-eba092fb001a.jpg?fit=bounds&format=auto&optimize=medium&width=139&s=0x648826ea6bc031d411590217205876ada43f74e6",
+        "width": 1111,
+        "height": 2400
+       },
+       "variant": "main"
+      }
+     ],
+     "provider": "internal",
+     "absolute_url": "/se/products/8162-lindt-excellence-mork-chokladkaka-70/",
+     "front_url": "https://www.mathem.se/se/products/8162-lindt-excellence-mork-chokladkaka-70/"
+    },
+    {
+     "id": 4955,
+     "full_name": "Coca-Cola Zero Sugar",
+     "brand": "Coca-Cola",
+     "brand_id": 649,
+     "brand_slug": "coca-cola",
+     "name": "Coca-Cola Zero Sugar",
+     "name_extra": "1,5 l",
+     "slug": "coca-cola-coca-cola-zero-sugar",
+     "gross_price": "22.50",
+     "gross_unit_price": "15.00",
+     "unit_price_quantity_abbreviation": "l",
+     "unit_price_quantity_name": "liter",
+     "client_classifiers": [],
+     "currency": "SEK",
+     "discount": null,
+     "promotion": null,
+     "promotions": [],
+     "availability": {
+      "is_available": true,
+      "description": "",
+      "description_short": "",
+      "code": "available"
+     },
+     "metadata": {
+      "is_sponsor_labeled": null,
+      "source_uuid": null,
+      "is_promoted": null,
+      "placement_id": null
+     },
+     "is_exempt_from_third_party_marketing": false,
+     "bonus_info": null,
+     "pills": [],
+     "images": [
+      {
+       "large": {
+        "url": "https://images.mathem.se/prod/local_products/c5dfd1dd-cb7a-4854-9089-197df49d1728.jpg?fit=bounds&format=auto&optimize=medium&width=297&s=0xb5e446c6b8633c4dcbd3c0b1ffad0e2126b52c72",
+        "width": 846,
+        "height": 2846
+       },
+       "thumbnail": {
+        "url": "https://images.mathem.se/prod/local_products/c5dfd1dd-cb7a-4854-9089-197df49d1728.jpg?fit=bounds&format=auto&optimize=medium&width=89&s=0xdd5ac1e6c111e62139f2be6d0598690a56cbec59",
+        "width": 846,
+        "height": 2846
+       },
+       "variant": "main"
+      }
+     ],
+     "provider": "internal",
+     "absolute_url": "/se/products/4955-coca-cola-coca-cola-zero-sugar/",
+     "front_url": "https://www.mathem.se/se/products/4955-coca-cola-coca-cola-zero-sugar/"
+    },
+    {
+     "id": 2808,
+     "full_name": "Valio PROfeel Proteinmilkshake Choklad",
+     "brand": "Valio",
+     "brand_id": 74,
+     "brand_slug": "valio",
+     "name": "PROfeel Proteinmilkshake Choklad",
+     "name_extra": "250 ml",
+     "slug": "valio-profeel-proteinmilkshake-choklad",
+     "gross_price": "19.40",
+     "gross_unit_price": "77.60",
+     "unit_price_quantity_abbreviation": "l",
+     "unit_price_quantity_name": "liter",
+     "client_classifiers": [
+      {
+       "name": "Färskvarugaranti i 4 dagar",
+       "image_url": "https://www.mathem.se/static/products/img/classifier_icons/expiry-4.4f3528f72d28.png",
+       "is_important": true,
+       "description": "Färskvarugaranti i 4 dagar"
+      },
+      {
+       "name": "Rainforest Alliance",
+       "image_url": "https://images.mathem.se/prod/certifications/741a646e-7ba3-49ed-853d-702ac4040702.jpg?fit=bounds&format=auto&optimize=medium&width=60&s=0xa5336899d8d31053161e1ed8b5ed78a38bc24c85",
+       "is_important": false,
+       "description": ""
+      },
+      {
+       "name": "Lactose free",
+       "image_url": "https://www.mathem.se/static/products/img/classifier_icons/lactose-free.e8340100b1ab.png",
+       "is_important": false,
+       "description": "Varan är laktosfri"
+      }
+     ],
+     "currency": "SEK",
+     "discount": null,
+     "promotion": null,
+     "promotions": [],
+     "availability": {
+      "is_available": true,
+      "description": "",
+      "description_short": "",
+      "code": "available"
+     },
+     "metadata": {
+      "is_sponsor_labeled": null,
+      "source_uuid": null,
+      "is_promoted": null,
+      "placement_id": null
+     },
+     "is_exempt_from_third_party_marketing": false,
+     "bonus_info": null,
+     "pills": [],
+     "images": [
+      {
+       "large": {
+        "url": "https://images.mathem.se/prod/local_products/74e26edb-2a1e-4fd4-b295-0b2ad11c1064.jpg?fit=bounds&format=auto&optimize=medium&width=331&s=0x322a0b51c5f18cf12703897b5df3c7878bea2871",
+        "width": 828,
+        "height": 2500
+       },
+       "thumbnail": {
+        "url": "https://images.mathem.se/prod/local_products/74e26edb-2a1e-4fd4-b295-0b2ad11c1064.jpg?fit=bounds&format=auto&optimize=medium&width=99&s=0x396bf8eb00194373aec0c876c732df2d3746b386",
+        "width": 828,
+        "height": 2500
+       },
+       "variant": "main"
+      }
+     ],
+     "provider": "internal",
+     "absolute_url": "/se/products/2808-valio-profeel-proteinmilkshake-choklad/",
+     "front_url": "https://www.mathem.se/se/products/2808-valio-profeel-proteinmilkshake-choklad/"
+    },
+    {
+     "id": 5664,
+     "full_name": "Pågen Lingongrova",
+     "brand": "Pågen",
+     "brand_id": 97,
+     "brand_slug": "pagen",
+     "name": "Lingongrova",
+     "name_extra": "500 g",
+     "slug": "pagen-lingongrova",
+     "gross_price": "24.95",
+     "gross_unit_price": "49.90",
+     "unit_price_quantity_abbreviation": "kg",
+     "unit_price_quantity_name": "kilogram",
+     "client_classifiers": [
+      {
+       "name": "Färskvarugaranti i 3 dagar",
+       "image_url": "https://www.mathem.se/static/products/img/classifier_icons/expiry-3.b2649eefb5d1.png",
+       "is_important": true,
+       "description": "Färskvarugaranti i 3 dagar"
+      }
+     ],
+     "currency": "SEK",
+     "discount": null,
+     "promotion": null,
+     "promotions": [],
+     "availability": {
+      "is_available": true,
+      "description": "",
+      "description_short": "",
+      "code": "available"
+     },
+     "metadata": {
+      "is_sponsor_labeled": null,
+      "source_uuid": null,
+      "is_promoted": null,
+      "placement_id": null
+     },
+     "is_exempt_from_third_party_marketing": false,
+     "bonus_info": null,
+     "pills": [],
+     "images": [
+      {
+       "large": {
+        "url": "https://images.mathem.se/prod/local_products/6dd0ed47-4e33-416c-bd3c-b2cfa9185e11.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x06192a53805236d1dd3f84b486841b8e2431269f",
+        "width": 2450,
+        "height": 1989
+       },
+       "thumbnail": {
+        "url": "https://images.mathem.se/prod/local_products/6dd0ed47-4e33-416c-bd3c-b2cfa9185e11.jpg?fit=bounds&format=auto&optimize=medium&width=300&s=0x0344f5c9fb46c0b2d0ae0f0adbf07a87da9a2214",
+        "width": 2450,
+        "height": 1989
+       },
+       "variant": "main"
+      }
+     ],
+     "provider": "internal",
+     "absolute_url": "/se/products/5664-pagen-lingongrova/",
+     "front_url": "https://www.mathem.se/se/products/5664-pagen-lingongrova/"
+    },
+    {
+     "id": 2570,
+     "full_name": "Garant Mellanmjölk Längre Hållbarhet 1.5%",
+     "brand": "Garant",
+     "brand_id": 5,
+     "brand_slug": "garant",
+     "name": "Mellanmjölk Längre Hållbarhet 1.5%",
+     "name_extra": "1 l",
+     "slug": "garant-mellanmjolk-langre-hallbarhet-1-5",
+     "gross_price": "14.50",
+     "gross_unit_price": "14.50",
+     "unit_price_quantity_abbreviation": "l",
+     "unit_price_quantity_name": "liter",
+     "client_classifiers": [
+      {
+       "name": "Färskvarugaranti i 5 dagar",
+       "image_url": "https://www.mathem.se/static/products/img/classifier_icons/expiry-5.503f47d76f75.png",
+       "is_important": true,
+       "description": "Färskvarugaranti i 5 dagar"
+      },
+      {
+       "name": "Från Sverige",
+       "image_url": "https://images.mathem.se/prod/certifications/7968cf6d-233c-4876-a819-860952485072.png?fit=bounds&format=auto&optimize=medium&width=60&s=0x0855339f011408d2ed0877723deffa89d2797c26",
+       "is_important": false,
+       "description": ""
+      },
+      {
+       "name": "FSC Forest Steward Council Mix",
+       "image_url": "https://images.mathem.se/prod/certifications/78457bed-dbfc-4909-9a0f-ea5d9d1a324f.jpg?fit=bounds&format=auto&optimize=medium&width=58&s=0xf253a03a4c3b2caed3b1c8cee6f96d3f06b47810",
+       "is_important": false,
+       "description": ""
+      }
+     ],
+     "currency": "SEK",
+     "discount": {
+      "is_discounted": true,
+      "discount_source": "CAMPAIGN",
+      "discount_id": 422330,
+      "undiscounted_gross_price": "14.50",
+      "undiscounted_gross_unit_price": "14.50",
+      "description_short": "2 för 25 kr",
+      "discount_type": "price_discount",
+      "maximum_quantity": null,
+      "remaining_quantity": null,
+      "active_until": null,
+      "has_related_discount_products": false,
+      "is_silent": null
+     },
+     "promotion": {
+      "title": "2 för 25 kr",
+      "description_short": "2 för 25 kr",
+      "accessibility_text": "2 för 25 kr",
+      "display_style": "regular_discount"
+     },
+     "promotions": [
+      {
+       "title": "2 för 25 kr",
+       "description_short": "2 för 25 kr",
+       "accessibility_text": "2 för 25 kr",
+       "display_style": "regular_discount"
+      }
+     ],
+     "availability": {
+      "is_available": true,
+      "description": "",
+      "description_short": "",
+      "code": "available"
+     },
+     "metadata": {
+      "is_sponsor_labeled": null,
+      "source_uuid": null,
+      "is_promoted": null,
+      "placement_id": null
+     },
+     "is_exempt_from_third_party_marketing": false,
+     "bonus_info": null,
+     "pills": [
+      {
+       "type": "badge",
+       "placement": "on-image",
+       "item": {
+        "label": "2 för 25 kr",
+        "variant": "sale",
+        "size": "extra-small",
+        "accessibility_text": "2 för 25 kr"
+       }
+      }
+     ],
+     "images": [
+      {
+       "large": {
+        "url": "https://images.mathem.se/prod/local_products/a198aff1-30cb-44e0-9db3-341fe4a2b00c.jpg?fit=bounds&format=auto&optimize=medium&width=374&s=0x53e99c0dfd507b4097913fb335ab7d3ca538e63a",
+        "width": 1218,
+        "height": 3258
+       },
+       "thumbnail": {
+        "url": "https://images.mathem.se/prod/local_products/a198aff1-30cb-44e0-9db3-341fe4a2b00c.jpg?fit=bounds&format=auto&optimize=medium&width=112&s=0x5145488523ca6adcf5eae6e3b9308cf3d58b08f2",
+        "width": 1218,
+        "height": 3258
+       },
+       "variant": "main"
+      }
+     ],
+     "provider": "internal",
+     "absolute_url": "/se/products/2570-garant-mellanmjolk-langre-hallbarhet-1-5/",
+     "front_url": "https://www.mathem.se/se/products/2570-garant-mellanmjolk-langre-hallbarhet-1-5/"
+    }
+   ],
+   "description": null,
+   "tracking_properties": {
+    "location": "Popular Products",
+    "location_detail": null,
+    "location_id": null,
+    "location_type": null,
+    "list_name": "Popular Products",
+    "list_id": null,
+    "list_item_position": null,
+    "recipe_list_name": null,
+    "recipe_list_id": null,
+    "recipe_list_item_position": null,
+    "model_name": null,
+    "model_variant": null,
+    "model_version": null,
+    "model_timestamp": null,
+    "prediction_version": null,
+    "prediction_timestamp": null,
+    "product_collection": null,
+    "purpose_name": null,
+    "source_uuid": null,
+    "builder_session_uuid": null,
+    "dinner_list_context": null,
+    "click_event": null,
+    "banner_properties": null,
+    "sponsored_products": null,
+    "placement_id": null,
+    "placement_is_promoted": null
+   },
+   "button": {
+    "title": "Ladda fler varor...",
+    "target": {
+     "resolved_page": null,
+     "uri": "https://www.mathem.se/api/v1/products/popular/",
+     "method": "get_more_dynamic_content",
+     "title": ""
+    },
+    "style": "primary",
+    "size": "medium"
+   },
+   "banner": null,
+   "is_sponsor_labeled": null,
+   "is_product_tile": null,
+   "items": null,
+   "info_modal": null
+  }
+ ],
+ "provider": "internal",
+ "show_push_notification_dialog": false,
+ "description": null,
+ "metadata": null,
+ "onboarding": null,
+ "info_modal": null
+}

@@ -1,0 +1,170 @@
+{
+ "title": "Ditt Mathem",
+ "breadcrumbs": [
+  {
+   "id": "home-breadcrumb",
+   "component": "breadcrumb",
+   "title": "Hem",
+   "uri": "/se/"
+  },
+  {
+   "id": "for-you-breadcrumb",
+   "component": "breadcrumb",
+   "title": "Ditt Mathem",
+   "uri": ""
+  }
+ ],
+ "sections": [
+  {
+   "key": "usuals",
+   "title": "Vanliga",
+   "active": true,
+   "icon": {
+    "name": "sparkles",
+    "variant": "default",
+    "type": "outline",
+    "url": "https://www.mathem.se/static/img/icons/automatic-ai-icon-60x60@3x.322f646658ed.png"
+   },
+   "tracking_properties": {
+    "location": "For You",
+    "location_detail": null,
+    "location_id": null,
+    "location_type": null,
+    "list_name": null,
+    "list_id": null,
+    "list_item_position": null,
+    "recipe_list_name": null,
+    "recipe_list_id": null,
+    "recipe_list_item_position": null,
+    "model_name": null,
+    "model_variant": null,
+    "model_version": null,
+    "model_timestamp": null,
+    "prediction_version": null,
+    "prediction_timestamp": null,
+    "product_collection": null,
+    "purpose_name": null,
+    "source_uuid": null,
+    "builder_session_uuid": null,
+    "dinner_list_context": null,
+    "click_event": {
+     "action": "navigate_to",
+     "resource_type": "location",
+     "element_type": null,
+     "element_id": null,
+     "resource_value": "For You Usuals"
+    },
+    "banner_properties": null,
+    "sponsored_products": null,
+    "placement_id": null,
+    "placement_is_promoted": null
+   }
+  },
+  {
+   "key": "history",
+   "title": "Historik",
+   "active": false,
+   "icon": {
+    "name": "repeat",
+    "variant": "subdued",
+    "type": "outline",
+    "url": "https://www.mathem.se/static/img/icons/sync-icon-41x41@3x.9b6cfa5ec904.png"
+   },
+   "tracking_properties": {
+    "location": "For You",
+    "location_detail": null,
+    "location_id": null,
+    "location_type": null,
+    "list_name": null,
+    "list_id": null,
+    "list_item_position": null,
+    "recipe_list_name": null,
+    "recipe_list_id": null,
+    "recipe_list_item_position": null,
+    "model_name": null,
+    "model_variant": null,
+    "model_version": null,
+    "model_timestamp": null,
+    "prediction_version": null,
+    "prediction_timestamp": null,
+    "product_collection": null,
+    "purpose_name": null,
+    "source_uuid": null,
+    "builder_session_uuid": null,
+    "dinner_list_context": null,
+    "click_event": {
+     "action": "navigate_to",
+     "resource_type": "location",
+     "element_type": null,
+     "element_id": null,
+     "resource_value": "For You History"
+    },
+    "banner_properties": null,
+    "sponsored_products": null,
+    "placement_id": null,
+    "placement_is_promoted": null
+   }
+  },
+  {
+   "key": "lists",
+   "title": "Listor",
+   "active": false,
+   "icon": {
+    "name": "heart",
+    "variant": "subdued",
+    "type": "outline",
+    "url": "https://www.mathem.se/static/img/icons/favorite-icon-60x60@3x.b8aa1eabb248.png"
+   },
+   "tracking_properties": {
+    "location": "For You",
+    "location_detail": null,
+    "location_id": null,
+    "location_type": null,
+    "list_name": null,
+    "list_id": null,
+    "list_item_position": null,
+    "recipe_list_name": null,
+    "recipe_list_id": null,
+    "recipe_list_item_position": null,
+    "model_name": null,
+    "model_variant": null,
+    "model_version": null,
+    "model_timestamp": null,
+    "prediction_version": null,
+    "prediction_timestamp": null,
+    "product_collection": null,
+    "purpose_name": null,
+    "source_uuid": null,
+    "builder_session_uuid": null,
+    "dinner_list_context": null,
+    "click_event": {
+     "action": "navigate_to",
+     "resource_type": "location",
+     "element_type": null,
+     "element_id": null,
+     "resource_value": "For You Lists"
+    },
+    "banner_properties": null,
+    "sponsored_products": null,
+    "placement_id": null,
+    "placement_is_promoted": null
+   }
+  }
+ ],
+ "blocks": [
+  {
+   "id": "for-you-no-suggestions-tip",
+   "component": "tip",
+   "title": "Vi har inte koll på dina favoriter än",
+   "description": "När du har handlat hos oss ett par gånger sparar vi dina mest köpta varor här så du hittar dem snabbt.",
+   "image": {
+    "uri": "https://www.mathem.se/static/img/app/icon-star-32@3x.35782c960fe7.png"
+   },
+   "dismissal_url": null,
+   "variant": "default",
+   "button": null
+  }
+ ],
+ "onboarding": null,
+ "actions": null
+}

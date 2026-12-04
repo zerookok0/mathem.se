@@ -1,0 +1,212 @@
+[
+ {
+  "p": "/se/legal/allmanna-villkor/",
+  "status": 200,
+  "title": "Försäljnings- och användarvillkor",
+  "desc": "Försäljnings- och användarvillkor",
+  "chars": 69958,
+  "file": "se__legal__allmanna-villkor.txt",
+  "h1": [
+   "Försäljnings- och användarvillkor – Svenska",
+   "Terms of Sale and Use - English"
+  ]
+ },
+ {
+  "p": "/se/about/handla-pa-mathem/",
+  "status": 200,
+  "title": "Så handlar du på Mathem",
+  "desc": "Vi erbjuder utkörning av matvaror till mer än hälften av alla hushåll i Sverige. Här kan du läsa mer om hur du handlar på Mathem.",
+  "chars": 4758,
+  "file": "se__about__handla-pa-mathem.txt",
+  "h1": [
+   "Så handlar du på Mathem"
+  ]
+ },
+ {
+  "p": "/se/about/hemleverans/",
+  "status": 200,
+  "title": "Hemleverans",
+  "desc": "Handla mat och annat online på Mathem. Vi levererar hem till dig, ofta helt utan leveransavgift och ofta samma dag du beställer. Läs hur enkelt det fungerar här.",
+  "chars": 4301,
+  "file": "se__about__hemleverans.txt",
+  "h1": [
+   "Hemleverans hela dagen – med leveransavgift från 0 kronor"
+  ]
+ },
+ {
+  "p": "/se/about/farskvarugaranti/",
+  "status": 200,
+  "title": "Färskvarugaranti",
+  "desc": "Vi erbjuder vår egen kvalitet- och hållbarhetsgaranti på färskvaror, läs mer här.",
+  "chars": 2997,
+  "file": "se__about__farskvarugaranti.txt",
+  "h1": [
+   "Garanterat bra kvalitet"
+  ]
+ },
+ {
+  "p": "/se/about/kundtjanst/",
+  "status": 200,
+  "title": "Hjälp och kundservice",
+  "desc": "På Mathem handlar du enkelt online och i app. Släpp butiken och få mat, dryck, prylar, erbjudanden och tusentals recept hemlevererat från 0 kronor. ",
+  "chars": 2110,
+  "file": "se__about__kundtjanst.txt",
+  "h1": [
+   "Vad kan jag hjälpa dig med?"
+  ]
+ },
+ {
+  "p": "/se/about/leverantorsinformation/",
+  "status": 200,
+  "title": "Leverantörsinformation",
+  "desc": "På Mathem handlar du enkelt online och i app. Släpp butiken och få mat, dryck, prylar, erbjudanden och tusentals recept hemlevererat från 0 kronor. ",
+  "chars": 4726,
+  "file": "se__about__leverantorsinformation.txt",
+  "h1": [
+   "Information till nya leverantörer på Mathem"
+  ]
+ },
+ {
+  "p": "/se/about/presentkort/",
+  "status": 200,
+  "title": "Presentkort",
+  "desc": "Ge bort ett presentkort på Mathem! Här kan du beställa presentkort från Mathem, perfekt till julklapp eller födelsedagspresent.",
+  "chars": 2292,
+  "file": "se__about__presentkort.txt",
+  "h1": [
+   "Ge bort ett presentkort på Mathem"
+  ]
+ },
+ {
+  "p": "/se/business/foretag/",
+  "status": 200,
+  "title": "Mathem för företag",
+  "desc": "Här hittar du information om våra företagspaket, kontaktuppgifter för företag och populära varor.",
+  "chars": 3119,
+  "file": "se__business__foretag.txt",
+  "h1": [
+   "Leveranser direkt till jobbet!"
+  ]
+ },
+ {
+  "p": "/se/download-app/",
+  "status": 200,
+  "title": "Ladda ner Mathem-appen",
+  "desc": "Skaffa Mathems app för att handla, följa dina leveranser i realtid och få notiser när din beställning är på väg.",
+  "chars": 555,
+  "file": "se__download-app.txt",
+  "h1": [
+   "Hämta appen"
+  ]
+ },
+ {
+  "p": "/se/inspiration/inspiration/",
+  "status": 200,
+  "title": "Inspiration",
+  "desc": "På Mathem handlar du enkelt online och i app. Släpp butiken och få mat, dryck, prylar, erbjudanden och tusentals recept hemlevererat från 0 kronor. ",
+  "chars": 16516,
+  "file": "se__inspiration__inspiration.txt",
+  "h1": [
+   "Inspiration"
+  ]
+ },
+ {
+  "p": "/se/products/",
+  "status": 200,
+  "title": "Utforska vårt sortiment – Mathem",
+  "desc": "Beställ idag och få leverans redan imorgon. På Mathem hittar du tusentals garanterat fräscha varor, ett stort ekologiskt utbud och leveranser från 0 kr kr.",
+  "chars": 7006,
+  "file": "se__products.txt",
+  "h1": [
+   "Utforska vårt sortiment",
+   "Frukt & grönt",
+   "Mejeri, ost & juice"
+  ]
+ },
+ {
+  "p": "/se/products/discounts/",
+  "status": 200,
+  "title": "Rabatterade varor – Mathem",
+  "desc": "Beställ idag och få leverans redan imorgon. På Mathem hittar du tusentals garanterat fräscha varor, ett stort ekologiskt utbud och leveranser från 0 kr kr.",
+  "chars": 59751,
+  "file": "se__products__discounts.txt",
+  "h1": [
+   "Extrapris"
+  ]
+ },
+ {
+  "p": "/se/products/news/",
+  "status": 200,
+  "title": "Nya varor – Mathem",
+  "desc": "Beställ idag och få leverans redan imorgon. På Mathem hittar du tusentals garanterat fräscha varor, ett stort ekologiskt utbud och leveranser från 0 kr kr.",
+  "chars": 6899,
+  "file": "se__products__news.txt",
+  "h1": [
+   "Nytt i butiken"
+  ]
+ },
+ {
+  "p": "/se/user/login/",
+  "status": 200,
+  "title": "Logga in – Mathem",
+  "desc": "Logga in i butiken och börja handla.",
+  "chars": 814,
+  "file": "se__user__login.txt",
+  "h1": [
+   "Börja handla"
+  ]
+ },
+ {
+  "p": "/se/user/signup/",
+  "status": 200,
+  "title": "Skapa konto – Mathem",
+  "desc": "Skapa konto hos Mathem och börja handla.",
+  "chars": 771,
+  "file": "se__user__signup.txt",
+  "h1": [
+   "Välkommen till Mathem"
+  ]
+ },
+ {
+  "p": "/se/checkout/",
+  "status": 200,
+  "title": "Kassan – Mathem",
+  "desc": "Slutför ditt köp",
+  "chars": 520,
+  "file": "se__checkout.txt",
+  "h1": []
+ },
+ {
+  "p": "/se/legal/accessibility/",
+  "status": 200,
+  "title": "Tillgänglighetsredogörelse",
+  "desc": "Tillgänglighetsredogörelse",
+  "chars": 6122,
+  "file": "se__legal__accessibility.txt",
+  "h1": [
+   "Tillgänglighetsredogörelse"
+  ]
+ },
+ {
+  "p": "/se/legal/gdpr/",
+  "status": 200,
+  "title": "GDPR",
+  "desc": "GDPR",
+  "chars": 29497,
+  "file": "se__legal__gdpr.txt",
+  "h1": [
+   "Integritet på Mathem"
+  ]
+ },
+ {
+  "p": "/se/about/om-mathem/",
+  "status": 200,
+  "title": "Om Mathem – Vi ger människor friheten att leva mer",
+  "desc": "Här hittar du mer information om vårt företag, vårt erbjudande och vårt hållbarhetsarbete.",
+  "chars": 1709,
+  "file": "se__about__om-mathem.txt",
+  "h1": [
+   "Om Mathem"
+  ]
+ }
+]

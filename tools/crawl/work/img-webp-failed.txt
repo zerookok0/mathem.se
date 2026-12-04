@@ -1,0 +1,2 @@
+680203dbc8afd580.bin	cannot identify image file 'tools\\crawl\\work\\img-raw\\680203dbc8afd580.bin'
+680203dbc8afd580.jpg	cannot identify image file 'tools\\crawl\\work\\img-raw\\680203dbc8afd580.jpg'
