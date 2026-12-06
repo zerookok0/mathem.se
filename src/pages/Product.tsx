@@ -41,12 +41,35 @@ export function ProductPage() {
   const inCart = cart.items.find(i => i.id === (p && p.id));
 
   if (loading) {
+    // 商品详情页实际高约 1800–2200px；只占 500px 会导致正文到位时整页下移（实测 CLS 0.34）
     return (
       <div className="container" style={{ paddingTop: 32 }}>
         <div className="pdp">
           <div className="skeleton" style={{ height: 380 }} />
-          <div className="stack gap-3"><div className="skeleton" style={{ height: 28 }} /><div className="skeleton" style={{ height: 80 }} /><div className="skeleton" style={{ height: 48 }} /></div>
+          <div className="stack gap-3">
+            <div className="skeleton" style={{ height: 28 }} />
+            <div className="skeleton" style={{ height: 80 }} />
+            <div className="skeleton" style={{ height: 48 }} />
+          </div>
         </div>
+        <section className="section">
+          <div className="skeleton" style={{ width: 220, height: 26, marginBottom: 16 }} />
+          <div className="stack gap-3">
+            {Array.from({ length: 5 }).map((_, i) => <div key={i} className="skeleton" style={{ height: 44 }} />)}
+          </div>
+        </section>
+        <section className="section">
+          <div className="skeleton" style={{ width: 180, height: 26, marginBottom: 16 }} />
+          <div className="grid-products">
+            {Array.from({ length: 8 }).map((_, i) => <div key={i} className="skeleton" style={{ height: 268 }} />)}
+          </div>
+        </section>
+        <section className="section">
+          <div className="skeleton" style={{ width: 200, height: 26, marginBottom: 16 }} />
+          <div className="stack gap-3">
+            {Array.from({ length: 4 }).map((_, i) => <div key={i} className="skeleton" style={{ height: 60 }} />)}
+          </div>
+        </section>
       </div>
     );
   }

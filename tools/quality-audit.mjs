@@ -17,6 +17,7 @@ import fs from 'node:fs';
 const BASE = (process.argv[2] || 'http://127.0.0.1:4181').replace(/\/$/, '');
 const MOBILE = process.argv.includes('--mobile');
 const MOBILE_W = 375, MOBILE_H = 812;
+const DESKTOP_W = 1400, DESKTOP_H = 900;
 const MOBILE_UA = 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1';
 const argChrome = process.argv.indexOf('--chrome');
 const CHROME = argChrome > 0 ? process.argv[argChrome + 1] : [
@@ -195,12 +196,17 @@ const rows = [];
   await send('Page.addScriptToEvaluateOnNewDocument', { source: PERF_INIT }, sessionId);
 
   // --mobile：真机尺寸 + touch + 移动 UA（用 CDP 直接设置，不依赖 MCP 的 emulate）
+  // 固定视口：桌面 1400×900 / 移动 375×812，避免各机器默认窗口尺寸不同导致结果不可复现
   if (MOBILE) {
     await send('Emulation.setDeviceMetricsOverride', {
       width: MOBILE_W, height: MOBILE_H, deviceScaleFactor: 2, mobile: true,
     }, sessionId);
     await send('Emulation.setTouchEmulationEnabled', { enabled: true, maxTouchPoints: 5 }, sessionId);
     try { await send('Emulation.setUserAgentOverride', { userAgent: MOBILE_UA }, sessionId); } catch (e) {}
+  } else {
+    await send('Emulation.setDeviceMetricsOverride', {
+      width: DESKTOP_W, height: DESKTOP_H, deviceScaleFactor: 1, mobile: false,
+    }, sessionId);
   }
 
   console.log(`质量巡检 ${BASE}  （Chrome ${version['Browser']}${MOBILE ? ` · 移动端 ${MOBILE_W}×${MOBILE_H} @2x` : ' · 桌面'}）\n`);

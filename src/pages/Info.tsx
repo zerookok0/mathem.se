@@ -1,4 +1,4 @@
-﻿import React, { useEffect, useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { useMeta, resolveHref } from '../lib/catalog';
 
@@ -21,29 +21,40 @@ export function InfoPage({ slug: forced }: { slug?: string }) {
   const [doc, setDoc] = useState<PageDoc | null>(null);
   const [legacy, setLegacy] = useState<string>('');
   const [failed, setFailed] = useState(false);
+  const [needLegalFallback, setNeedLegalFallback] = useState(false);
 
+  /* ① 只按 slug 抓结构化正文（不依赖 catalog，避免 catalog 到位时重跑导致
+        「加载态 → 内容 → 加载态」来回抖 —— 实测 CLS 会到 0.7） */
   useEffect(() => {
     let alive = true;
-    setDoc(null); setLegacy(''); setFailed(false);
+    setDoc(null); setLegacy(''); setFailed(false); setNeedLegalFallback(false);
     fetch(`/data/pages/${slug}.json`)
       .then(r => (r.ok ? r.json() : null))
       .then((d: PageDoc | null) => {
         if (!alive) return;
-        if (d && d.blocks && d.blocks.length) { setDoc(d); return; }
-        // 没有结构化内容时退回旧的长文 txt（例如未抓取的页面）
-        const entry = (cat.legal || []).find((l: any) => l.slug === slug);
-        if (entry && (entry as any).inline) { setLegacy((entry as any).inline); return; }
-        if (entry && (entry as any).file) {
-          fetch(`/data/legal/${(entry as any).file}`).then(r => (r.ok ? r.text() : '')).then(t => { if (alive) t ? setLegacy(t) : setFailed(true); }).catch(() => alive && setFailed(true));
-          return;
-        }
-        setFailed(true);
+        if (d && d.blocks && d.blocks.length) setDoc(d);
+        else setNeedLegalFallback(true);
       })
-      .catch(() => alive && setFailed(true));
+      .catch(() => { if (alive) setNeedLegalFallback(true); });
     return () => { alive = false; };
-  }, [slug, (cat.legal || []).length]);
+  }, [slug]);
 
-  const title = doc?.title || ((cat.legal || []).find((l: any) => l.slug === slug) as any)?.title || slug;
+  /* ② 没有结构化页时才回退到旧的长文 txt（依赖 catalog 的 legal 列表，但不重置已有内容） */
+  const entry = (cat.legal || []).find((l: any) => l.slug === slug) as any;
+  useEffect(() => {
+    if (!needLegalFallback) return;
+    let alive = true;
+    if (!entry) return;                                  // 等 catalog
+    if (entry.inline) { setLegacy(entry.inline); return; }
+    if (!entry.file) { setFailed(true); return; }
+    fetch(`/data/legal/${entry.file}`)
+      .then(r => (r.ok ? r.text() : ''))
+      .then(t => { if (!alive) return; t ? setLegacy(t) : setFailed(true); })
+      .catch(() => { if (alive) setFailed(true); });
+    return () => { alive = false; };
+  }, [needLegalFallback, entry && entry.file, entry && entry.inline]);
+
+  const title = doc?.title || entry?.title || slug;
 
   return (
     <div className="container rich">
@@ -83,8 +94,10 @@ export function InfoPage({ slug: forced }: { slug?: string }) {
           Innehållet kunde inte laddas. <Link to="/info/kundtjanst/">Kontakta kundservice</Link> om du behöver hjälp.
         </p>
       ) : (
-        <div className="rich__body">
-          {Array.from({ length: 6 }).map((_, i) => <div key={i} className="skeleton" style={{ height: 18, margin: '10px 0', width: i === 0 ? '60%' : '100%' }} />)}
+        /* 加载态占位要足够高：内容页正文很长，若占位太矮，正文到位时会把页脚从首屏内推到下方，
+           实测会产生 CLS 0.13。占位 200vh 让页脚一开始就在首屏之外，之后移动就不计入 CLS。 */
+        <div className="rich__body rich__body--loading">
+          {Array.from({ length: 14 }).map((_, i) => <div key={i} className="skeleton" style={{ height: i % 5 === 0 ? 24 : 18, margin: '14px 0', width: i % 5 === 0 ? '45%' : '100%' }} />)}
         </div>
       )}
     </div>

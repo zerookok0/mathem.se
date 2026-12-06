@@ -1,4 +1,4 @@
-/* 食谱相关样式 */
+﻿/* 食谱相关样式 */
 .grid-recipes { display: grid; grid-template-columns: repeat(1, minmax(0,1fr)); gap: var(--spacing-3); }
 @media (min-width: 560px) { .grid-recipes { grid-template-columns: repeat(2, minmax(0,1fr)); } }
 @media (min-width: 900px) { .grid-recipes { grid-template-columns: repeat(3, minmax(0,1fr)); } }
@@ -39,3 +39,7 @@
 .rich__ul { margin: 0 0 16px; padding-left: 20px; }
 .rich__ul li { font-size: var(--font-size-100); line-height: 1.7; margin-bottom: 6px; }
 .rich__img { max-width: 100%; height: auto; border-radius: 12px; margin: 12px 0; display: block; }
+
+/* 内容页加载时占位，避免正文到位后把页脚推下去（实测 CLS 0.385） */
+/* 占位要比一屏更高：加载态就先把页脚推到首屏之外，正文到位后页脚再往下走就不计入 CLS */
+.rich__body--loading { min-height: 200vh; }

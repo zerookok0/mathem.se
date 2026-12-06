@@ -1,4 +1,4 @@
-﻿import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import {
   allRecipes, recipeBySlug, recipeTags, recipeUrl, recipesByTag, searchRecipes, useCatalog,
@@ -29,7 +29,7 @@ export function RecipeCard({ r }: { r: Recipe }) {
 
 export function RecipesIndex() {
   const meta = useCatalog();
-  useRecipes();
+  const recipesLoaded = useRecipes();
   const [sp, setSp] = useSearchParams();
   const q = sp.get('q') || '';
   const tag = sp.get('tag') || '';
@@ -53,6 +53,29 @@ export function RecipesIndex() {
 
   const featured = useMemo(() => all.slice().sort((a, b) => (b.likeCount || 0) - (a.likeCount || 0)).slice(0, 12), [all.length]);
   const weekly = useMemo(() => all.slice(40, 52), [all.length]);
+
+  // 食谱索引是重页面：加载完再渲染，否则「先空网格、再塞入 48 张卡」会把整个页面推下去（实测 CLS 0.30）
+  if (!recipesLoaded) {
+    return (
+      <div className="container">
+        <nav className="crumbs"><Link to="/">Hem</Link><span>/</span><span>Recept</span></nav>
+        <h1>Recept</h1>
+        <div className="skeleton" style={{ width: 340, height: 18, margin: '12px 0 20px' }} />
+        <div className="skeleton" style={{ width: '100%', maxWidth: 620, height: 44, borderRadius: 99, marginBottom: 20 }} />
+        <div className="grid-recipes">
+          {Array.from({ length: 12 }).map((_, i) => (
+            <div key={i} className="recipe-card">
+              <span className="recipe-card__media"><span className="skeleton" style={{ display: 'block', width: '100%', aspectRatio: '4 / 3' }} /></span>
+              <span className="recipe-card__body">
+                <span className="skeleton" style={{ display: 'block', width: '85%', height: 14, marginBottom: 8 }} />
+                <span className="skeleton" style={{ display: 'block', width: '60%', height: 12 }} />
+              </span>
+            </div>
+          ))}
+        </div>
+      </div>
+    );
+  }
 
   const goto = (p: number) => {
     const next: Record<string, string> = {};
