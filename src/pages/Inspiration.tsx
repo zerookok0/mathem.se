@@ -128,22 +128,21 @@ export function ArticlePage() {
       <div className="stack gap-6">
         {(a.sections || []).map((s, i) => <Block key={i} b={s} />)}
       </div>
-
-      <section className="section">
-        <div className="section__head"><h2 className="section__title">Läs mer</h2><Link className="section__link" to="/inspiration/">Alla artiklar</Link></div>
-        <div className="grid-recipes">
-          {allArticles().filter(x => x.slug !== a.slug && x.hasRecipes).slice(0, 4).map(x => <ArticleCard key={x.slug} a={x} />)}
-        </div>
-      </section>
     </div>
   );
+}
+
+/** 统一的区块标题（原站的 HeadingBlock / 各区块的 title 都是这种 h2） */
+function BlockTitle({ title }: { title?: string | null }) {
+  if (!title) return null;
+  return <h2 className="section__title" style={{ marginBottom: 8 }}>{title}</h2>;
 }
 
 function Block({ b }: { b: ArticleBlock }) {
   if (b.type === 'text') {
     return (
       <section>
-        {b.title && <h2 className="section__title" style={{ marginBottom: 8 }}>{b.title}</h2>}
+        <BlockTitle title={b.title} />
         {!!(b.paras && b.paras.length) && (
           <div className="rich-text">
             {b.paras.map((p, i) => <p key={i}>{p}</p>)}
@@ -156,10 +155,11 @@ function Block({ b }: { b: ArticleBlock }) {
 
   if (b.type === 'products') {
     const products: ProductSummary[] = byId(b.ids || [], 12);
-    if (!products.length) return null;
+    // 即使商品解析不到（原站已下架）也要保留标题与正文——原站这几扇门是有的
+    if (!products.length && !b.title && !(b.paras && b.paras.length)) return null;
     return (
       <section>
-        {b.title && <h2 className="section__title" style={{ marginBottom: 8 }}>{b.title}</h2>}
+        <BlockTitle title={b.title} />
         {!!(b.paras && b.paras.length) && <div className="rich-text">{b.paras.map((p, i) => <p key={i}>{p}</p>)}</div>}
         <div className="grid-products">
           {products.map(p => <ProductTile key={p.id} p={p} compact />)}
@@ -170,10 +170,10 @@ function Block({ b }: { b: ArticleBlock }) {
 
   if (b.type === 'recipes') {
     const items = (b.ids || []).map(id => recipeById(id)).filter(Boolean) as Recipe[];
-    if (!items.length) return null;
+    if (!items.length && !b.title && !(b.paras && b.paras.length)) return null;
     return (
       <section>
-        {b.title && <h2 className="section__title" style={{ marginBottom: 8 }}>{b.title}</h2>}
+        <BlockTitle title={b.title} />
         {!!(b.paras && b.paras.length) && <div className="rich-text">{b.paras.map((p, i) => <p key={i}>{p}</p>)}</div>}
         <div className="grid-recipes">
           {items.slice(0, 12).map(r => (
@@ -197,10 +197,10 @@ function Block({ b }: { b: ArticleBlock }) {
 
   if (b.type === 'links') {
     const links = (b.links || []).filter(l => l.href);
-    if (!links.length) return null;
+    if (!links.length && !b.title) return null;
     return (
       <section>
-        {b.title && <h2 className="section__title" style={{ marginBottom: 8 }}>{b.title}</h2>}
+        <BlockTitle title={b.title} />
         <div className="grid-recipes">
           {links.slice(0, 12).map((l, i) => (
             <Link key={i} to={l.href!.startsWith('/inspiration/') ? l.href!.replace('/inspiration/', '/inspiration/') : l.href!} className="recipe-card">
@@ -217,15 +217,16 @@ function Block({ b }: { b: ArticleBlock }) {
 
   if (b.type === 'cards') {
     const cards = (b.cards || []).filter(c => c.title || (c.paras && c.paras.length));
-    if (!cards.length) return null;
+    if (!cards.length && !b.title) return null;
     return (
       <section>
-        {b.title && <h2 className="section__title" style={{ marginBottom: 8 }}>{b.title}</h2>}
+        <BlockTitle title={b.title} />
         <div className="grid-reasons">
           {cards.slice(0, 12).map((c, i) => (
             <div key={i} className="card-box">
               <div className="card-box__body stack gap-2">
-                {c.title && <strong>{c.title}</strong>}
+                {/* 原站这些卡片标题是 H3（例如 julkalender 底部的 Glöggmys / Jul i butiken / Gör eget julgodis） */}
+                {c.title && <h3 className="section__title" style={{ fontSize: 18, margin: 0 }}>{c.title}</h3>}
                 {(c.paras || []).map((p, j) => <span key={j} style={{ fontSize: 14, color: 'var(--color-semantic-text-subdued)' }}>{p}</span>)}
                 {c.href && <Link className="section__link row gap-1" to={c.href}>Läs mer <IconChevronRight size={14} /></Link>}
               </div>
@@ -236,5 +237,7 @@ function Block({ b }: { b: ArticleBlock }) {
     );
   }
 
+  // HeadingBlock（原站的纯标题分隔块，例如 julkalender 的「Öppnade luckor」）
+  if (b.title) return <section><h2 className="section__title">{b.title}</h2></section>;
   return null;
 }
