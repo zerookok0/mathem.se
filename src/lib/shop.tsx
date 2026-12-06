@@ -1,5 +1,5 @@
 ﻿import React, { createContext, useContext, useEffect, useMemo, useRef, useState, useCallback } from 'react';
-import { formatSek } from './catalog';
+import { formatSek, loadIndex, productOf as productById } from './catalog';
 
 /* ==========================================================================
    购物车 / 收藏 / 用户 / 提示 —— 全局状态（localStorage 持久化）
@@ -73,6 +73,30 @@ export function ShopProvider({ children }) {
   useEffect(() => { write(LS_FAV, favorites); }, [favorites]);
   useEffect(() => { write(LS_USER, user); }, [user]);
 
+  /* 兼容历史购物车：早前从列表页加购的商品 img 被存成了 null（slim() 读错字段），
+     这里在索引到位后按 id 回填一次，用户无需重新加购即可看到图片。 */
+  useEffect(() => {
+    if (!cart.items.some((it: any) => !it.img)) return;
+    let alive = true;
+    loadIndex().then(() => {
+      if (!alive) return;
+      setCart((c: any) => {
+        let changed = false;
+        const items = c.items.map((it: any) => {
+          if (it.img) return it;
+          const p = productById(it.id);
+          const img = p ? (p.thumb || p.img) : null;
+          if (!img) return it;
+          changed = true;
+          return { ...it, img };
+        });
+        return changed ? { ...c, items } : c;
+      });
+    });
+    return () => { alive = false; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [cart.items.map((i: any) => i.id + ':' + (i.img || '-')).join(',')]);
+
   const showToast = useCallback((msg, ms = 2200) => {
     setToast(msg);
     if (toastTimer.current) clearTimeout(toastTimer.current);
@@ -142,10 +166,14 @@ export function newOrderNumber() {
 }
 
 export function slim(p, qty) {
+  // 列表页给的是 ProductSummary（只有 img/thumb 字符串），详情页给的是 ProductFull（有 images[]）。
+  // 这里此前只读 p.images ⇒ 从列表页加购的商品 img 存成 null，购物车里就没图（用户实测发现）。
+  // 现在两条路径都覆盖：优先 img/thumb，其次 images[0].thumb/large。
+  const fromImages = p.images && p.images[0] ? (p.images[0].thumb || p.images[0].large) : null;
   return {
     id: p.id, slug: p.slug, name: p.name, extra: p.extra, brand: p.brand,
     price: p.price, unitPrice: p.unitPrice, unitAbbr: p.unitAbbr,
-    img: p.images && p.images[0] ? (p.images[0].thumb || p.images[0].large) : null,
+    img: p.thumb || p.img || fromImages || null,
     qty, restricted: !!p.restricted,
   };
 }
