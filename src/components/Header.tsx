@@ -260,8 +260,8 @@ export function CartDrawer({ onClose }: { onClose: () => void }) {
           <ul style={{ display: 'grid', gap: 12 }}>
             {cart.items.map(it => (
               <li key={it.id} className="row gap-3" style={{ alignItems: 'flex-start' }}>
-                <Link to={`/products/${it.id}-${it.slug}/`} onClick={onClose}>
-                  {it.img ? <img src={it.img} alt="" width={56} height={56} style={{ objectFit: 'contain', background: '#fff', border: '1px solid var(--color-semantic-divider-subdued)', borderRadius: 8 }} /> : null}
+                <Link to={`/products/${it.id}-${it.slug}/`} onClick={onClose} className="thumb-box thumb-box--sm">
+                  {it.img ? <img src={it.img} alt="" loading="lazy" /> : null}
                 </Link>
                 <div className="grow">
                   <Link to={`/products/${it.id}-${it.slug}/`} onClick={onClose} style={{ fontWeight: 700, fontSize: 14 }}>{it.name} {it.extra}</Link>

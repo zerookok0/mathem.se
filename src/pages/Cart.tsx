@@ -40,8 +40,8 @@ export function CartPage() {
                 <ul style={{ display: 'grid', gap: 16 }}>
                   {cart.items.map(it => (
                     <li key={it.id} className="row gap-3" style={{ alignItems: 'flex-start', borderBottom: '1px solid var(--color-semantic-divider-subdued)', paddingBottom: 16 }}>
-                      <Link to={`/products/${it.id}-${it.slug}/`} aria-label={`${it.name} ${it.extra || ''}`}>
-                        {it.img ? <img src={imgUrl(it.img, 200) || ''} alt="" width={72} height={72} style={{ objectFit: 'contain', border: '1px solid var(--color-semantic-divider-subdued)', borderRadius: 8, background: '#fff' }} /> : null}
+                      <Link to={`/products/${it.id}-${it.slug}/`} aria-label={`${it.name} ${it.extra || ''}`} className="thumb-box thumb-box--md">
+                        {it.img ? <img src={imgUrl(it.img, 200) || ''} alt="" loading="lazy" /> : null}
                       </Link>
                       <div className="grow">
                         <Link to={`/products/${it.id}-${it.slug}/`} style={{ fontWeight: 700 }}>{it.name} {it.extra}</Link>

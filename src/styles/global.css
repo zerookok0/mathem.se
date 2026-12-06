@@ -413,6 +413,21 @@ input, select, textarea { font: inherit; }
 .cookie-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px; border: 1px solid var(--color-semantic-divider-subdued); border-radius: var(--border-radius-small-medium); }
 .cookie-row strong { display: block; font-size: 15px; }
 
+/* ---------- 购物车/抽屉缩略图：固定方框 ----------
+   此前直接用 <img width=56 height=72>：它既是 flex 子项（会被压缩），又按各自原始比例显示，
+   导致几件商品的缩略图大小不一、右侧文字列起点对不齐。现在统一为固定方框 + 内部 contain。 */
+.thumb-box {
+  flex: 0 0 auto; display: flex; align-items: center; justify-content: center;
+  background: #fff; border: var(--border-width-1) solid var(--color-semantic-divider-subdued);
+  border-radius: var(--border-radius-small); overflow: hidden;
+}
+.thumb-box--sm { width: 56px; height: 56px; min-width: 56px; }
+.thumb-box--md { width: 72px; height: 72px; min-width: 72px; }
+.thumb-box img {
+  width: auto; height: auto; max-width: calc(100% - 8px); max-height: calc(100% - 8px);
+  object-fit: contain; display: block;
+}
+
 /* 原站顶部搜索框是短圆角矩形（约 460px），不是通栏 */
 .header .searchbar { max-width: 460px; width: 100%; }
 
