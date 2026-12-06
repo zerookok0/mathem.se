@@ -32,8 +32,10 @@ export function ProductRowCard({ p }: { p: ProductSummary }) {
           {p.thumb || p.img
             ? <img src={(p.thumb || p.img) as string} alt={p.name} width={89} height={89} loading="lazy" />
             : <span className="prow__ph" aria-hidden="true" />}
-          <div className="prow__classifiers" aria-hidden="true">
-            <span className="prow__cls prow__cls--expiry" title="Färskvarugaranti" />
+          <div className="prow__classifiers">
+            {((p as any).cls || []).slice(0, 3).map((c: any, i: number) => (
+              <img key={i} className="prow__cls" src={c.icon} alt={c.name || ''} title={c.name || ''} width={12} height={12} loading="lazy" />
+            ))}
           </div>
         </div>
 

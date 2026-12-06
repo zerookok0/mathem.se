@@ -41,7 +41,7 @@
   background: var(--color-semantic-surface-sale); color: #fff;
   font-size: 12px; line-height: 1.4; padding: 0 8px; border-radius: 99px; }
 .prow__classifiers { position: absolute; left: 0; bottom: 0; display: flex; gap: 4px; }
-.prow__cls { width: 12px; height: 12px; border-radius: 3px; background: rgba(72, 69, 65, .18); }
+.prow__cls { width: 12px; height: 12px; object-fit: contain; display: block; }
 .prow__body { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
 .prow__name { font-size: 14px; line-height: 19.6px; font-weight: 600; color: var(--color-semantic-text-default);
   text-decoration: none; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
@@ -80,7 +80,7 @@
 
 /* ---------- "Redo för ett nytt sätt att handla?"：通栏背景图 ---------- */
 .redo { position: relative; margin: 32px 0 0; }
-.redo__bg { width: 100%; height: auto; aspect-ratio: 2560 / 1440; object-fit: cover; display: block; max-height: 642px; }
+.redo__bg { width: 100%; height: auto; aspect-ratio: 1889 / 642; object-fit: cover; display: block; max-height: 642px; }
 .redo__inner { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
   gap: 16px; text-align: center; padding: 24px; }
 .redo__title { font-size: 28px; font-weight: 700; margin: 0; color: #fff; text-shadow: 0 1px 12px rgba(0,0,0,.35); }

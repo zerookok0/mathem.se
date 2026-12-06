@@ -1,4 +1,4 @@
-﻿/* 食谱相关样式 */
+/* 食谱相关样式 */
 .grid-recipes { display: grid; grid-template-columns: repeat(1, minmax(0,1fr)); gap: var(--spacing-3); }
 @media (min-width: 560px) { .grid-recipes { grid-template-columns: repeat(2, minmax(0,1fr)); } }
 @media (min-width: 900px) { .grid-recipes { grid-template-columns: repeat(3, minmax(0,1fr)); } }
@@ -6,8 +6,9 @@
 
 .recipe-card { display: flex; flex-direction: column; border: var(--border-width-1) solid var(--color-semantic-divider-subdued); border-radius: var(--border-radius-small-medium); overflow: hidden; background: #fff; }
 .recipe-card:hover { border-color: var(--color-semantic-border-hover); }
-.recipe-card__media { display: block; aspect-ratio: 4 / 3; background: var(--color-semantic-surface-subdued); }
-.recipe-card__media img { width: 100%; height: 100%; object-fit: cover; }
+.recipe-card__media { display: block; overflow: hidden; border-radius: var(--border-radius-small-medium); background: var(--color-semantic-surface-subdued); }
+/* 比例必须加在 img 上：加在容器上会被图片固有尺寸顶掉（容器 height:100% 与图片互相依赖 → 退化成 1:1） */
+.recipe-card__media img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
 .recipe-card__ph { display: grid; place-items: center; height: 100%; font-size: 34px; }
 .recipe-card__body { display: flex; flex-direction: column; gap: 4px; padding: var(--spacing-3); }
 .recipe-card__title { font-weight: var(--font-family-main-weight-bold); font-size: var(--font-size-100); line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }

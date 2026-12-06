@@ -352,6 +352,10 @@ for (const p of products) {
     thumb: thumbRaw,
     avail: p.availability ? !!p.availability.is_available : true,
     restricted: !!p.is_restricted,
+    // 商品卡左下角那排认证/产地图标（瑞典国旗、KRAV、MSC、保鲜期…）：轻索引行要用到
+    classifiers: (p.client_classifiers || [])
+      .map(c => ({ name: c.name || '', icon: localImg(clean(c.image_url)) }))
+      .filter(c => c.icon),
     s,
   };
   summaries.push(summary);
@@ -572,9 +576,11 @@ console.log(`articles: ${articles.length}  有图 ${articles.filter(a => a.image
 // 让首页不必再拉 1.77MB 的 index-light.json；其它页面照旧按需拉索引。
 const lightRowOf = (p) => {
   const cats = expandCats(p.cats);
+  // 认证/产地图标（原站商品卡左下角那排 12px 小图标：瑞典国旗、KRAV、MSC、保鲜期…）
+  const cls = (p.classifiers || []).filter(c => c.icon).slice(0, 3).map(c => `${c.icon.replace('/img/', '').replace('.webp', '')}~${c.name}`.replace(/~/g, '@'));
   return [p.id, p.name, p.extra || '', p.brand || '', p.brandId ?? 0, p.price ?? -1, p.unitPrice ?? -1, p.unitAbbr || '',
     p.disc && p.disc.was != null ? p.disc.was : -1, p.disc ? (p.disc.percent || 0) : 0,
-    p.pills.slice(0, 3).map(x => `${x.label}~${x.variant || ''}`).join('|'), cats.join('|'), p.img || '', p.thumb || '', p.avail ? 1 : 0, p.restricted ? 1 : 0];
+    p.pills.slice(0, 3).map(x => `${x.label}~${x.variant || ''}`).join('|'), cats.join('|'), p.img || '', p.thumb || '', p.avail ? 1 : 0, p.restricted ? 1 : 0, cls.join('|')];
 };
 const homeIds = new Set();
 for (const b of homeBlocks) for (const id of b.ids) homeIds.add(id);

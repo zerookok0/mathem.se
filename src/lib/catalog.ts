@@ -423,6 +423,7 @@ export function unpackRows(rows: any[]): ProductSummary[] {
       topCat: (() => { const c = row[11] ? String(row[11]).split('|').filter(Boolean).map(Number) : []; return c.length ? c[c.length - 1] : 0; })(),
       cats: row[11] ? String(row[11]).split('|').filter(Boolean).map(Number) : [],
       img: row[12] || null, thumb: row[13] || null, avail: !!row[14], restricted: !!row[15],
+      cls: row[16] ? String(row[16]).split('|').filter(Boolean).map(x => { const i = x.lastIndexOf('@'); return i < 0 ? { icon: '/img/' + x + '.webp', name: '' } : { icon: '/img/' + x.slice(0, i) + '.webp', name: x.slice(i + 1) }; }) : [],
     } as ProductSummary;
   });
 }

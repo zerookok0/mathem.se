@@ -13,7 +13,10 @@ import { Link } from 'react-router-dom';
 import { useMeta, categoryById, categoryUrl, unpackRows, ProductSummary, Recipe, resolveHref } from '../lib/catalog';
 import { ProductRowGrid } from '../components/ProductRow';
 import { RecipeCard } from './Recipes';
-import { IconChevronRight, IconTag } from '../components/Icons';
+import { IconChevronRight, IconTag, IconShield, IconTruck, IconGift, IconClock } from '../components/Icons';
+
+/* Fler anledningar 的 4 个图标（各对应一条卖点，此前 4 项复用了同一个价格标签图标） */
+const FLER_ICONS = [<IconShield key='s' size={20} />, <IconGift key='g' size={20} />, <IconTag key='t' size={20} />, <IconTruck key='k' size={20} />];
 
 type Mods = any;
 
@@ -147,7 +150,7 @@ export function Home() {
           <div className="fler-grid">
             {(hm.fler.items || []).map((it: any, i: number) => (
               <div key={i} className="fler-item">
-                <span className="fler-item__icon"><IconTag size={20} /></span>
+                <span className="fler-item__icon">{FLER_ICONS[i % FLER_ICONS.length]}</span>
                 <h3 className="fler-item__title">{it.title}</h3>
                 <p className="fler-item__text">{it.text}</p>
               </div>
