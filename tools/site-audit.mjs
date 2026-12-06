@@ -1,4 +1,4 @@
-/**
+﻿/**
  * 全站自检（零依赖，Node 自带 WebSocket 直连 Chrome DevTools 协议）
  *   node tools/site-audit.mjs [baseUrl]
  *
@@ -17,6 +17,7 @@ import path from 'node:path';
 import fs from 'node:fs';
 
 const BASE = (process.argv[2] || 'http://127.0.0.1:4181').replace(/\/$/, '');
+const MOBILE = process.argv.includes('--mobile');
 const CHROME = [
   process.env.CHROME_PATH,
   'C:/Program Files/Google/Chrome/Application/chrome.exe',
@@ -118,7 +119,10 @@ const rows = [];
   await send('Runtime.enable', {}, sid);
   await send('Log.enable', {}, sid);
   await send('Network.enable', {}, sid);
-  await send('Emulation.setDeviceMetricsOverride', { width: 1400, height: 900, deviceScaleFactor: 1, mobile: false }, sid);
+  await send('Emulation.setDeviceMetricsOverride', MOBILE
+    ? { width: 375, height: 812, deviceScaleFactor: 2, mobile: true }
+    : { width: 1400, height: 900, deviceScaleFactor: 1, mobile: false }, sid);
+  if (MOBILE) await send('Emulation.setTouchEmulationEnabled', { enabled: true, maxTouchPoints: 5 }, sid);
 
   let consoleErrs = [], netFails = [];
   on(msg => {

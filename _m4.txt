@@ -1,0 +1,4 @@
+﻿补移动端全站巡检模式 + 把两套新巡检接进 npm run
+
+- tools/site-audit.mjs 增加 --mobile（375×812@2x + touch），实测 49 条路由移动端全过
+- package.json 新增 npm run audit:site / audit:flow，README 记录用法
