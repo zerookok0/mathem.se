@@ -357,12 +357,16 @@ input, select, textarea { font: inherit; }
 body { padding-bottom: 64px; }
 @media (min-width: 1024px) { body { padding-bottom: 0; } }
 
-/* ---------- 触控目标：文本类链接补足到 ≥24px（WCAG 2.2 AA 目标尺寸） ---------- */
+/* ---------- 触控目标：文本类链接补足到 ≥24px（WCAG 2.2 AA 目标尺寸） ----------
+   只用 min-height + 纵向 padding 补高度。不要横向外扩：`padding-inline + 负 margin`
+   或 `::after { inset: 0 -6px }` 都会让元素/伪元素超出父容器，实测把 section 与文档撑宽 6px
+   （移动端 376 > 375 出现横向滚动）。文本链文本宽度本身已 ≥24px，无需横向补。 */
 .tile__name { padding: 3px 0; }
-.tile__meta a, .crumbs a, .section__link, .footer__bottom-links a, .header__action > span { display: inline-block; padding: 4px 0; min-height: 24px; }
-.tile__meta a, .crumbs a, .section__link { padding-inline: 6px; margin-inline: -6px; }
-.card-box__body a, .crumb-list a { display: inline-block; min-height: 24px; padding-inline: 4px; margin-inline: -4px; }
-.footer a { display: block; padding: 6px 6px; margin-left: -6px; min-height: 24px; }
+.tile__meta a, .crumbs a, .section__link, .footer__bottom-links a, .header__action > span {
+  display: inline-block; padding: 4px 0; min-height: 24px; min-width: 24px;
+}
+.card-box__body a, .crumb-list a { display: inline-block; min-height: 24px; min-width: 24px; padding: 4px 0; }
+.footer a { display: block; padding: 6px 0; min-height: 24px; }
 .header__nav a { padding-inline: 6px; }
 .chip { min-height: 32px; display: inline-flex; align-items: center; justify-content: center; }
 .suggest__item { min-height: 48px; }
@@ -408,8 +412,14 @@ body { padding-bottom: 64px; }
 .support-fab:hover { filter: brightness(.94); }
 @media (max-width: 767px) { .support-fab { bottom: 76px; } }
 
-/* 原站顶部搜索框是短圆角矩形（约 460px），不是通栏 */
-.header .searchbar { max-width: 460px; width: 100%; }
+/* ---------- 移动端隐藏桌面专属元素（放在文件最后 + !important） ----------
+   原因：`.btn { display:inline-flex }`(第 69 行) 与 `.header__action { display:inline-flex }`(第 144 行)
+   都排在本文件更靠后的位置，与 `.hide-mobile { display: none }`(第 65 行) 特异性相同 ⇒ 后者被覆盖，
+   导致移动端把「Logga in / Favoriter / Skapa konto」全显示出来，头部宽 520 > 视口 375，
+   整页被撑宽 145px（真机上会横向滚动）。 */
+@media (max-width: 1023px) {
+  .hide-mobile { display: none !important; }
+}
 
 /* ---------- 页脚 Hantera cookies 按钮 + 设置弹窗 ---------- */
 .footer__cookiebtn { background: none; border: 0; padding: 6px 6px; margin-left: -6px; cursor: pointer; font: inherit; font-weight: 700;
@@ -419,3 +429,12 @@ body { padding-bottom: 64px; }
   width: min(560px, calc(100vw - 32px)); box-shadow: 0 20px 60px rgba(23, 0, 30, .35); }
 .cookie-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px; border: 1px solid var(--color-semantic-divider-subdued); border-radius: var(--border-radius-small-medium); }
 .cookie-row strong { display: block; font-size: 15px; }
+
+/* 原站顶部搜索框是短圆角矩形（约 460px），不是通栏 */
+.header .searchbar { max-width: 460px; width: 100%; }
+
+/* 长文案按钮：允许折行（例如「Lägg till alla 12 ingredienser (413,81 kr)」在 375 宽下会超出） */
+.btn--wrap { white-space: normal; max-width: 100%; height: auto; }
+
+/* 瑞典语长复合词在窄屏无法折行会把容器撑宽（实测 h1「Tillgänglighetsredogörelse」把文档撑到 382 > 375） */
+h1, h2, h3, h4, .rich__h2, .rich__h3, .rich__p, .rich__ul li, .tile__name, .pdp__title { overflow-wrap: break-word; }

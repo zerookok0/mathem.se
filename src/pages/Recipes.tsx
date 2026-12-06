@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+﻿import React, { useEffect, useMemo, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import {
   allRecipes, recipeBySlug, recipeTags, recipeUrl, recipesByTag, searchRecipes, useCatalog,
@@ -358,7 +358,7 @@ export function RecipePage() {
 
           {!!ingredientProducts.length && (
             <div className="row gap-3" style={{ marginBottom: 16, flexWrap: 'wrap' }}>
-              <button className="btn btn--primary" onClick={addAllIngredients}>
+              <button className="btn btn--primary btn--wrap" onClick={addAllIngredients}>
                 <IconGift size={18} /> Lägg till alla {ingredientProducts.length} ingredienser ({(ingredientProducts.reduce((n, p) => n + p.price, 0) / 100).toFixed(2).replace('.', ',')} kr)
               </button>
               {addedMsg && <span className="badge-stock"><IconCheck size={16} /> {addedMsg}</span>}

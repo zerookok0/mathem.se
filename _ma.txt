@@ -1,0 +1,36 @@
+﻿全站同类问题排查（含手机版）：新增布局/遮挡几何巡检 + 修 5 处真问题
+
+一、新增 tools/layout-audit.mjs（npm run audit:layout，支持 --mobile / --selftest）
+对 34 条代表路由逐条检查五类几何问题（桌面 1400×900 与移动 375×812@2x 各跑一遍）：
+  A 小图标被宽泛规则放大（属性声明 12px 却渲染成 89px —— 就是上轮那个 bug 的签名）
+  B 绝对定位浮层遮住卡内主图（遮挡 > 40% 即报）
+  C 横向溢出 / 内部内容超出容器
+  D 元素跑出视口左右边界
+  E 被 overflow:hidden 裁掉且无省略号的长文本
+仪器有效性已用合成坏例验证：把角标放大到 90px + 注入覆盖浮层 → 巡检报 A=58、B=1（52% 遮挡）并 FAIL。
+（过程中发现自检注入一度无效，根因是我自己的 `max-height:16px` 压过了 `height` 的 !important —— 已修正注入方式。）
+
+二、查出并修掉的 5 处真问题（桌面/移动都有代表性）
+1) 【真 bug · 移动端全站】头部超出视口 145px：`.hide-mobile { display:none }`(第65行) 被
+   `.btn { display:inline-flex }`(第69行) 与 `.header__action`(第144行) 同特异性后来居上覆盖，
+   导致移动端把「Logga in / Favoriter / Skapa konto」全显示出来，头部宽 520 > 视口 375，
+   整页被撑宽（真机会横向滚动）。修复：文末加 @media (max-width:1023px){ .hide-mobile{display:none !important} }
+2) 【真 bug · 长期漏检】我的巡检口径错了：用 innerWidth 判「scrollWidth > innerWidth」，
+   而移动端内容撑宽时 innerWidth 会一起膨胀到 520 ⇒ 判据恒为假，等于没检。
+   已把 layout-audit 与 quality-audit 的参照宽改成 visualViewport.width（契约 §9-8 同理）。
+3) 【真 bug · 移动端】为凑 WCAG 24px 触控目标加的 `padding-inline:6px; margin-inline:-6px`
+   让元素超出父容器 6px（食谱详情被撑到 376 > 375）。改为只用 min-height 补高度 +
+   min-width:24px（不改外边距，实测品牌链接「FINI」宽 23px 会被质量巡检判为小目标，已补足）。
+4) 【真 bug · 内容页】瑞典语长复合词不可断行：h1「Tillgänglighetsredogörelse」宽 366 > 容器 343，
+   把 /tillganglighet/ 文档撑到 382 > 375。修复：标题与富文本 overflow-wrap: break-word。
+5) 【真 bug · 食谱详情】「Lägg till alla 12 ingredienser (413,81 kr)」按钮 white-space:nowrap 宽 360
+   → 超出视口。修复：新增 .btn--wrap（white-space:normal / max-width:100% / height:auto）并应用到该按钮。
+
+三、结果
+- 几何巡检：桌面 34/34 · 移动 34/34（修复前移动端 0/34）
+- 质量巡检：桌面 18/18 · 移动 18/18（触控目标无 <24px）
+- 全站路由 49/49 · 移动 49/49 · 交互 13/13 · 契约 /bp/ PASS · 运行时 13/13 · head true ·
+  结账 14/14 · 冒烟 54/54 · 审计 31/31 · 体检 50/50
+- A（图标放大）与 B（浮层遮挡）在全站两个视口下均为 0
+
+回归防护：`npm run audit:layout [--mobile]` 纳入常规巡检；--selftest 可随时验证仪器有效性。

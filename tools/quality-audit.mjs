@@ -1,4 +1,4 @@
-﻿/**
+/**
  * 线上/本地质量巡检（零依赖：用 Node 自带的 WebSocket 直连 Chrome DevTools 协议）
  *
  *   node tools/quality-audit.mjs https://你的域名
@@ -111,8 +111,9 @@ const AUDIT_FN = `async () => {
 
   const perf = window.__PERF__ || {};
   // 移动端专属检查：横向溢出 + 触控目标尺寸
-  const overflowX = document.documentElement.scrollWidth > window.innerWidth + 1;
-  if (overflowX) issues.push('横向溢出: ' + document.documentElement.scrollWidth + ' > ' + window.innerWidth);
+  const vwRef = Math.round((window.visualViewport && window.visualViewport.width) || window.innerWidth);
+  const overflowX = document.documentElement.scrollWidth > vwRef + 1;
+  if (overflowX) issues.push('横向溢出: ' + document.documentElement.scrollWidth + ' > 可视宽 ' + vwRef);
   // WCAG 2.2 AA 目标尺寸：24×24；但「在句子/段落文本中的链接」是标准豁免
   const inlineInText = (el) => {
     const p = el.parentElement;

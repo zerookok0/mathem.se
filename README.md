@@ -179,6 +179,9 @@ npm run audit:site -- https://<你的域名>   # 全站 49 条路由（空页/40
 npm run audit:site -- https://<你的域名> --mobile
 npm run audit:contract -- https://<你的域名>        # 契约硬核复核：/bp/ 与连接器包逐字节比对（16 文件）
 npm run audit:contract:runtime -- https://<你的域名>  # 契约运行时复核 12 项（R1 红线/字段属性/form 无 action/不拦截提交/SW/CSP 相关/UTM/三处同源）
+npm run audit:layout -- https://<你的域名>          # 布局/遮挡几何巡检 34 页（图标被放大、浮层遮挡、横向溢出、出界、裁字）
+npm run audit:layout -- https://<你的域名> --mobile
+npm run audit:layout -- https://<你的域名> --selftest  # 注入合成坏例，验证巡检本身有效
 npm run audit:flow -- https://<你的域名>   # 13 项真实交互（菜单/搜索/加购/改数量/结账三处同源与提交/登录/注册/收藏/cookie 弹窗/分页/移动标签栏）
 npm run quality -- https://<你的域名> --mobile  # 同上，但按移动端 375×812@2x + touch + 移动 UA 跑
 ```
