@@ -1,7 +1,7 @@
-﻿import React, { useEffect, useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import { ShopProvider, useShop } from './lib/shop';
-import { Header, CartDrawer, TabBar } from './components/Header';
+import { Header, CartDrawer } from './components/Header';
 import { Footer } from './components/Footer';
 import { Home } from './pages/Home';
 import { CategoryPage, CategoriesIndex } from './pages/Category';
@@ -41,7 +41,6 @@ export function Shell({ children }: { children: React.ReactNode }) {
       <Header />
       <main id="main-content">{children}</main>
       <Footer />
-      <TabBar />
       {cartOpen && <CartDrawer onClose={() => setCartOpen(false)} />}
       <Toast />
     </>

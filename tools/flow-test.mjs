@@ -235,21 +235,24 @@ const check = (name, ok, detail = '') => {
   const pageState = await ev(`(() => { const t = (document.body.innerText.match(/Sida \\d+ av \\d+/) || [''])[0]; return { t, tiles: document.querySelectorAll('.tile, .prow').length }; })()`);
   check('列表页翻页可用', paging.ok && /Sida 2/.test(pageState.t), `${pageState.t} 卡片 ${pageState.tiles}`);
 
-  /* ---------- 9. 移动端底部标签栏 ---------- */
+  /* ---------- 9. 移动端顶部汉堡菜单（原站手机版没有底部标签栏，导航靠汉堡 + mega 菜单） ---------- */
   await setViewport(375, 812, true);
   await goto('/categories/78-mejeri-ost-juice/');
-  const tabbar = await ev(`(() => {
-    const items = [...document.querySelectorAll('.tabbar__item')];
-    return { count: items.length, labels: items.map(i => i.textContent.trim().slice(0, 10)) };
+  const hamburger = await ev(`(() => {
+    const b = [...document.querySelectorAll('button')].find(x => (x.getAttribute('aria-label') || '') === 'Meny');
+    if (!b) return { ok: false, why: '找不到汉堡按钮' };
+    const box = b.getBoundingClientRect();
+    b.click();
+    return { ok: true, w: Math.round(box.width), h: Math.round(box.height) };
   })()`);
-  const tabNav = await ev(`(() => {
-    const k = [...document.querySelectorAll('.tabbar__item')].find(i => /Kategor/.test(i.textContent));
-    if (k) k.click();
-    return !!k;
+  await sleep(1200);
+  const drawerOpen = await ev(`(() => {
+    const d = document.querySelector('.drawer');           // 注意别匹配到 .drawer-scrim（它在前、且没有链接）
+    return { open: !!d, links: d ? d.querySelectorAll('a').length : 0, noTabbar: !document.querySelector('.tabbar') };
   })()`);
-  await sleep(1500);
-  const afterTab = await ev(`location.pathname`);
-  check('移动端底部标签栏可导航', tabbar.count >= 4 && tabNav && /categories|account|cart|search/.test(afterTab), `${tabbar.count} 项 → ${afterTab}`);
+  check('移动端汉堡菜单可打开分类抽屉（且无自造底部标签栏）',
+    hamburger.ok && drawerOpen.open && drawerOpen.links > 0 && drawerOpen.noTabbar,
+    `抽屉链接 ${drawerOpen.links} · 无 tabbar=${drawerOpen.noTabbar}`);
 
   close(); proc.kill();
   try { fs.rmSync(profile, { recursive: true, force: true }); } catch { }

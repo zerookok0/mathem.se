@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import {
   IconCart, IconClose, IconHeart, IconMenu, IconSearch, IconUser, IconChevronDown, IconPlus, IconMinus, IconTrash, IconTruck, IconClock, IconGift,
@@ -316,11 +316,11 @@ export function Header() {
             <div className="grow hide-mobile" style={{ display: 'flex' }}>
               <SearchBox />
             </div>
-            <nav className="header__actions">
-              <Link className="header__action hide-mobile" to={user ? '/account/' : '/login/'}>
+            <nav className="header__actions hide-mobile">
+              <Link className="header__action" to={user ? '/account/' : '/login/'}>
                 <IconUser /><span>{user ? (user.name || 'Mitt konto') : 'Logga in'}</span>
               </Link>
-              <Link className="header__action hide-mobile" to="/account/favorites/">
+              <Link className="header__action" to="/account/favorites/">
                 <IconHeart /><span>Favoriter</span>
               </Link>
               <button className="header__action" onClick={() => setCartOpen(true)} style={{ position: 'relative' }}>
@@ -329,10 +329,18 @@ export function Header() {
                 {totals.count > 0 && <span className="header__cart-count">{totals.count}</span>}
               </button>
               {/* 原站右上角是橙色的「Skapa konto」按钮（k-button--small k-button--primary） */}
-              <Link className="btn btn--primary btn--sm header__signup hide-mobile" to="/register/">Skapa konto</Link>
+              <Link className="btn btn--primary btn--sm header__signup" to="/register/">Skapa konto</Link>
             </nav>
           </div>
-          <div className="show-mobile" style={{ paddingBottom: 10 }}><SearchBox /></div>
+          {/* 原站手机版：第一行只有 汉堡+居中 logo，购物车在**搜索行最右端**（NavbarSearchContainer 内含 "Sök 0,00 kr"） */}
+          <div className="header__searchrow show-mobile">
+            <SearchBox />
+            <button className="header__action" onClick={() => setCartOpen(true)} style={{ position: 'relative' }} aria-label="Varukorg">
+              <IconCart />
+              <span>{formatSek(totals.amount)}</span>
+              {totals.count > 0 && <span className="header__cart-count">{totals.count}</span>}
+            </button>
+          </div>
           <nav className="header__nav">
             <button
               className="header__navitem"
@@ -357,27 +365,5 @@ export function Header() {
       </header>
       {catDrawer && <CategoryDrawer onClose={() => setCatDrawer(false)} />}
     </>
-  );
-}
-
-/* ---------------------------------------------------------------- 底部标签栏（移动端） */
-export function TabBar() {
-  const { totals, setCartOpen, user } = useShop();
-  const items = [
-    { icon: <IconMenu size={22} />, label: 'Kategorier', to: '/categories/' },
-    { icon: <IconSearch size={22} />, label: 'Sök', to: '/search/' },
-    { icon: <IconHeart size={22} />, label: 'Favoriter', to: '/account/favorites/' },
-    { icon: <IconUser size={22} />, label: 'Konto', to: user ? '/account/' : '/login/' },
-  ];
-  return (
-    <nav className="tabbar" aria-label="Snabbnavigering">
-      {items.map(i => <Link key={i.label} to={i.to} className="tabbar__item">{i.icon}<span>{i.label}</span></Link>)}
-      <button className="tabbar__item" onClick={() => setCartOpen(true)}>
-        <span style={{ position: 'relative' }}><IconCart size={22} />
-          {totals.count > 0 && <span className="header__cart-count" style={{ transform: 'translate(10px,-26px)' }}>{totals.count}</span>}
-        </span>
-        <span>Varukorg</span>
-      </button>
-    </nav>
   );
 }
