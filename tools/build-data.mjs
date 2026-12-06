@@ -661,7 +661,7 @@ fs.writeFileSync(path.join(OUT, 'index-light.json'), JSON.stringify(light));
 // 汇总输出（不含大索引，页面运行时按需拉取）
 const catalog = {
   generatedAt: new Date().toISOString(),
-  counts: { products: summaries.length, categories: categories.length, brands: brands.length },
+  counts: { products: summaries.length, categories: categories.length, brands: brands.filter(b => b.productCount > 0).length },
   categories,
   brands: brands.filter(b => b.productCount > 0),
   chunks,
