@@ -17,6 +17,26 @@ const OUT_PRODUCTS = path.join(OUT, 'products');
 const CHUNK_SIZE = 500;
 
 const readJson = (f, fb) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return fb; } };
+/* 抓来的文案里含原始 HTML（<br /> 之类）与实体 —— 统一清洗成纯文本；
+   截断时按词边界收尾，避免出现 "...ingår i Mathems koncept - recept m" 这种半个词（用户实测过）。 */
+const stripRich = (s) => String(s || '')
+  .replace(/<br\s*\/?>/gi, ' ')
+  .replace(/<[^>]+>/g, ' ')
+  .replace(/&nbsp;/g, ' ')
+  .replace(/&amp;/g, '&')
+  .replace(/&quot;/g, '"')
+  .replace(/&#39;/g, "'")
+  .replace(/&lt;/g, '<')
+  .replace(/&gt;/g, '>')
+  .replace(/\s+/g, ' ')
+  .trim();
+const truncateWords = (s, n) => {
+  const t = stripRich(s);
+  if (t.length <= n) return t;
+  const cut = t.slice(0, n);
+  const sp = cut.lastIndexOf(' ');
+  return (sp > n * 0.6 ? cut.slice(0, sp) : cut).trim() + '…';
+};
 const slugify = (s) => String(s || '').toLowerCase().replace(/å/g, 'a').replace(/ä/g, 'a').replace(/ö/g, 'o').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 /* `--copy-only`：只把 src/data 复制到 dist/data（vite build 会清空 dist，所以放在构建之后跑） */
@@ -194,18 +214,30 @@ for (const c of categories) {
 }
 for (const c of categories) if (c.parent != null) catIndex.get(c.parent).children.push(c.id);
 
-/* 商品数：按 url 推导出的真实层级向上汇总 */
-for (const p of products) {
-  for (const cat of (p.categories || [])) {
-    const node = catIndex.get(cat.id);
-    if (!node) continue;
-    const seen = new Set();
-    for (const cid of (node.chain && node.chain.length ? node.chain : [cat.id])) {
-      if (seen.has(cid)) continue;
-      seen.add(cid);
-      catCount.set(cid, (catCount.get(cid) || 0) + 1);
-    }
+/* 祖先链：顺着 parent 指针向上走。比从 URL 段推的 chain 可靠 ——
+   很多子分类的 URL 只有一段（/categories/1134-julgodis/），用 URL 推会把它们当成 level-1。
+   分类计数与商品行的 cats 展开都统一用这套（否则会出现「写着 829 varor、实际 692」的错位）。 */
+const ancestorsOf = (cid) => {
+  const out = [];
+  let n = catIndex.get(cid);
+  let guard = 0;
+  while (n && n.parent != null && guard++ < 12) {
+    out.push(n.parent);
+    n = catIndex.get(n.parent);
   }
+  return out;
+};
+const expandCats = (cats) => {
+  const ancestors = new Set();
+  for (const cid of cats) for (const a of ancestorsOf(cid)) ancestors.add(a);
+  const out = [...ancestors, ...cats];
+  return [...new Set(out)].filter(cid => catIndex.has(cid));
+};
+
+/* 商品数：与商品行完全同一套展开逻辑，保证「计数 == 页面能查到的商品数」 */
+for (const p of products) {
+  const cats = expandCats((p.categories || []).map(c => c.id).filter(Boolean));
+  for (const cid of cats) catCount.set(cid, (catCount.get(cid) || 0) + 1);
 }
 for (const c of categories) c.productCount = catCount.get(c.id) || 0;
 
@@ -456,7 +488,7 @@ for (const r of recipeRaw) {
     slug: r.slug,
     url: '/recipes/' + r.id + '-' + r.slug + '/',
     title: r.title,
-    lead: (r.lead || '').slice(0, 220),
+    lead: truncateWords(r.lead, 220),
     image: localImg(clean(r.image || '')),
     provider: r.provider,
     difficulty: r.difficulty,
@@ -539,7 +571,7 @@ console.log(`articles: ${articles.length}  有图 ${articles.filter(a => a.image
 // 首页要展示的商品（3 个板块 + 8 个部门滑轨，去重）直接嵌进 catalog.json，
 // 让首页不必再拉 1.77MB 的 index-light.json；其它页面照旧按需拉索引。
 const lightRowOf = (p) => {
-  const cats = p.cats.filter(cid => catIndex.has(cid));
+  const cats = expandCats(p.cats);
   return [p.id, p.name, p.extra || '', p.brand || '', p.brandId ?? 0, p.price ?? -1, p.unitPrice ?? -1, p.unitAbbr || '',
     p.disc && p.disc.was != null ? p.disc.was : -1, p.disc ? (p.disc.percent || 0) : 0,
     p.pills.slice(0, 3).map(x => `${x.label}~${x.variant || ''}`).join('|'), cats.join('|'), p.img || '', p.thumb || '', p.avail ? 1 : 0, p.restricted ? 1 : 0];
@@ -601,12 +633,7 @@ fs.writeFileSync(path.join(OUT, 'search-index.txt'), lines.join('\n'));
 
 // 列表页用的精简索引（首页轮播/分类页只要 45KB 级别）
 const lightOrder = catSeed.map(c => c.id);
-const light = summaries.map(p => {
-  const cats = p.cats.filter(cid => catIndex.has(cid));
-  return [p.id, p.name, p.extra || '', p.brand || '', p.brandId ?? 0, p.price ?? -1, p.unitPrice ?? -1, p.unitAbbr || '',
-    p.disc && p.disc.was != null ? p.disc.was : -1, p.disc ? (p.disc.percent || 0) : 0,
-    p.pills.slice(0, 3).map(x => `${x.label}~${x.variant || ''}`).join('|'), cats.join('|'), p.img || '', p.thumb || '', p.avail ? 1 : 0, p.restricted ? 1 : 0];
-});
+const light = summaries.map(lightRowOf);   // 与首页同一套行构造（含祖先分类展开，见 lightRowOf）
 fs.writeFileSync(path.join(OUT, 'index-light.json'), JSON.stringify(light));
 
 // 汇总输出（不含大索引，页面运行时按需拉取）

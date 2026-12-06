@@ -87,7 +87,10 @@ export function CategoryPage() {
 
       <h1 style={{ marginBottom: 4 }}>{cat.name}</h1>
       <p style={{ color: 'var(--color-semantic-text-subdued)' }}>
-        {filtered.length} varor {cat.productCount !== filtered.length ? `av ${cat.productCount}` : ''} · hemleverans samma dag
+        {/* 索引没到位前不要渲染 "0 varor"（用户实测会先闪一下 0 varor av 829 再出现商品） */}
+        {indexReady()
+          ? `${filtered.length} varor ${cat.productCount !== filtered.length ? `av ${cat.productCount}` : ''} · hemleverans samma dag`
+          : 'Laddar varor …'}
       </p>
 
       <div className={'cat-layout' + (kids.length ? ' cat-layout--side' : '')}>

@@ -88,7 +88,7 @@ export function ShopProvider({ children }) {
       return { ...c, items };
     });
     setCartOpen(true);
-    showToast(`${product.name} · 已加入购物车`);
+    showToast(`${product.name} · tillagd i varukorgen`);
   }, [showToast]);
 
   const setQty = useCallback((id, qty) => {
