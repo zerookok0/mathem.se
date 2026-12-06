@@ -53,6 +53,13 @@ function safeJson(s) { try { return JSON.parse(s); } catch (e) { return null; } 
 export async function onRequestPost(context) {
   const { request } = context;
   const url = new URL(request.url);
+
+  /* 契约 §6 🟡 防重放：不需要 CSRF token/nonce，服务端比对 Origin === 本站 origin 即可。
+     同源请求的 Origin 一定等于 Request 的 origin；跨站重放才会不一致 → 直接判失败。 */
+  const origin = request.headers.get('Origin');
+  if (origin && origin !== url.origin) {
+    return fail('origin_mismatch', 'Begäran kom från en annan webbplats. Ladda om kassan och försök igen.');
+  }
   const bodyText = await request.text().catch(() => '');
 
   let summary = readSummary(bodyText);

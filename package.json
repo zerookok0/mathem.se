@@ -18,7 +18,9 @@
     "typecheck": "tsc --noEmit",
     "crawl:products": "node tools/crawl/02-products.js",
     "crawl:recipes": "node tools/crawl/12-recipes.cjs",
-    "crawl:editorial": "node tools/crawl/18-editorial-close.cjs"
+    "crawl:editorial": "node tools/crawl/18-editorial-close.cjs",
+    "audit:contract": "node tools/contract-deep-audit.mjs",
+    "audit:contract:runtime": "node tools/contract-runtime-audit.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",
