@@ -11,6 +11,7 @@ import { formatSek } from '../lib/catalog';
 import { imgUrl } from '../components/ProductTile';
 import { IconCheck, IconLock, IconTruck, IconClock, IconShield } from '../components/Icons';
 import { fbTrack, readPriceCart, bindConnectorEvents } from '../lib/pixel';
+import { ensureConnectorBound, connectorBound, connectorLoadedFlag, connectorSocketState } from '../lib/connector';
 
 const COUNTRIES = [
   { v: 'SE', t: 'Sverige (SE)' },
@@ -85,22 +86,43 @@ export function Checkout() {
     return () => mo.disconnect();
   }, []);
 
+  /* ---------- connector 启动保障 ----------
+     connector 的 boot() 早于 React 挂载，若此时卡字段还不存在，它 bind 一次就永久放弃
+     （自带防重入标记，再插脚本也会被挡）。这里在挂载后检测 bind 成功的客观标记 `bp-input`，
+     未绑定就重新触发一次 boot；仍失败则在 #bp-error 给出明确提示，绝不让按钮"点了没反应"。 */
+  useEffect(() => {
+    let alive = true;
+    ensureConnectorBound().then((ok) => {
+      if (!alive || ok) return;
+      const err = document.getElementById('bp-error');
+      if (err && !err.textContent) {
+        err.textContent = 'Betalningsmodulen kunde inte startas. Ladda om sidan och försök igen.';
+      }
+      // 便于排查：把事实打到控制台
+      console.warn('[checkout] connector 未绑定卡表单（bp-input 标记缺失）', {
+        loadedFlag: connectorLoadedFlag(),
+        socket: connectorSocketState(),
+      });
+    });
+    return () => { alive = false; };
+  }, []);
+
   /* ---------- 兜底守卫（契约 §4.2：站点要兜底就必须在 connector 之后注册） ----------
      connector 在**捕获阶段**接管 `#bp-submit` 的 click 与 `#bp-form` 的 submit，
      并且 `preventDefault + stopPropagation` —— 事件到不了这里。
-     只有它没接管时（脚本被拦、面板通道还没 bind）本监听才会执行：
-     阻止原生 GET 提交（避免表单内容跑到地址栏），同时给出可再点的提示。
-     注意：这里**不**在 click 阶段做任何事，不写 disabled，也不做程序化提交。 */
+     只有它**确实没绑定**时本监听才写提示（用 bind 成功的客观标记判断，而不用 window.BPConnector：
+     那个对象只要脚本跑过就存在，与是否绑定无关 —— 之前正是这个误判导致"点了没反应且无提示"）。 */
   useEffect(() => {
     const form = document.getElementById('bp-form');
     if (!form) return;
     const guard = (e: Event) => {
       if (e.defaultPrevented) return;
       e.preventDefault();
-      const alive = !!(window as any).BPConnector;
-      const err = document.getElementById('bp-error');
-      if (!alive && err && !err.textContent) {
-        err.textContent = 'Betalningsmodulen kunde inte startas. Ladda om sidan och försök igen.';
+      if (!connectorBound()) {
+        const err = document.getElementById('bp-error');
+        if (err && !err.textContent) {
+          err.textContent = 'Betalningsmodulen kunde inte startas. Ladda om sidan och försök igen.';
+        }
       }
     };
     form.addEventListener('submit', guard);
@@ -213,7 +235,7 @@ export function Checkout() {
             <div className="card-box__body">
               {/* 合计：文本 + 机器可读整数，同源 */}
               <div className="total row" style={{ justifyContent: 'space-between', alignItems: 'baseline', marginBottom: 12 }}>
-                <span style={{ fontWeight: 700 }}>合计</span>
+                <span style={{ fontWeight: 700 }}>Totalt</span>
                 <span id="bp-total" data-amount={String(grandTotal)} data-currency="SEK" style={{ fontSize: 24, fontWeight: 700 }}>
                   {totalAmountStr}
                 </span>

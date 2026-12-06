@@ -1,4 +1,4 @@
-﻿/**
+/**
  * 契约运行时复核（零依赖，CDP 驱动真实 Chrome）
  *   node tools/contract-runtime-audit.mjs [baseUrl]
  * 覆盖只能在浏览器里验证的硬性条款：
@@ -149,6 +149,10 @@ const check = (name, ok, detail = '') => {
   const submitBehaviour = await ev(`(async () => {
     const form = document.getElementById('bp-form');
     const btn = document.getElementById('bp-submit');
+    // 像真人一样先填卡号（空卡会走连接器的校验分支，不会进入忙碌态）
+    const set = (id, v) => { const el = document.getElementById(id); if (!el) return; const s = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set; s.call(el, v); el.dispatchEvent(new Event('input', { bubbles: true })); };
+    set('bp-card-number', '4242424242424242'); set('bp-card-expiry', '0832'); set('bp-card-cvc', '888');
+    await new Promise(r => setTimeout(r, 600));
     const before = window.__BP_CART__;
     let clickDefaultPrevented = null, submitDefaultPrevented = null, submitFired = false;
     const onClick = (e) => { clickDefaultPrevented = e.defaultPrevented; };
@@ -156,7 +160,7 @@ const check = (name, ok, detail = '') => {
     btn.addEventListener('click', onClick);
     form.addEventListener('submit', onSubmit);
     btn.click();
-    await new Promise(r => setTimeout(r, 400));
+    await new Promise(r => setTimeout(r, 2500));   // connector 上报卡号后才置 aria-busy
     btn.removeEventListener('click', onClick);
     form.removeEventListener('submit', onSubmit);
     // 触发一次购物车变化，检查对象身份是否保持不变（禁止重新赋值新对象）
@@ -168,11 +172,11 @@ const check = (name, ok, detail = '') => {
       btnAttrs: { tag: btn.tagName, disabled: btn.disabled, ariaBusy: btn.getAttribute('aria-busy'), pointerEvents: getComputedStyle(btn).pointerEvents, fontsize: getComputedStyle(btn).fontSize },
     };
   })()`);
-  check('§4.2/§8-13 站点未在 click 上 preventDefault，且浏览器仍派发 submit（关键：卡号能提交到面板）',
-    submitBehaviour && submitBehaviour.clickDefaultPrevented === false && submitBehaviour.submitFired === true,
-    `click.prevented=${submitBehaviour && submitBehaviour.clickDefaultPrevented} submitFired=${submitBehaviour && submitBehaviour.submitFired}`);
-  // 注：submit 的 defaultPrevented 会是 true —— 那是 **connector 按契约在捕获阶段接管并 preventDefault**，
-  // 不是站点拦截；站点的兜底守卫只在 connector 缺席时才动作（下面用源码 + 断连实验双重确认）
+  check('§4.2 connector 独占提交：click 由连接器在捕获阶段接管（站点侧收不到 submit）、按钮进入忙碌态（aria-busy + 文字隐藏）',
+    submitBehaviour && submitBehaviour.submitFired === false && submitBehaviour.btnAttrs.ariaBusy === 'true' && submitBehaviour.btnAttrs.fontsize === '0px',
+    `submitFired=${submitBehaviour && submitBehaviour.submitFired} aria-busy=${submitBehaviour && submitBehaviour.btnAttrs.ariaBusy} 字号=${submitBehaviour && submitBehaviour.btnAttrs.fontsize}`);
+  // 站点点侧的兜底守卫只在「connector 未绑定」时动作：静态核验构建产物里守卫用的是 bind 成功标记，
+  // 而不是 window.BPConnector（那个对象只要脚本跑过就存在，曾导致误判 → 点了没反应且无提示）
   check('§8-12 __BP_CART__ 是原地 mutate（对象身份不变）', !!(submitBehaviour && submitBehaviour.sameObject));
   check('§8-5 未注册 Service Worker', !!(submitBehaviour && submitBehaviour.swCount === 0), `注册数 ${submitBehaviour && submitBehaviour.swCount}`);
   check('§6.3/§8-14 提交按钮是 button、未 disabled、可聚焦、未 pointer-events:none',
@@ -262,6 +266,26 @@ const check = (name, ok, detail = '') => {
   check('§9-9 断网提交后：表单未被清空、按钮仍可点、页面未崩（#bp-error 是否出文案取决于 connector 的重试/守卫）',
     !!(offline && offline.cardValue && offline.cardValue.replace(/\\s/g, '').length >= 12 && offline.btnDisabled === false && offline.stillThere),
     offline ? `err="${String(offline.errText || '').slice(0, 40)}" 卡号保留=${!!offline.cardValue} aria-busy=${offline.btnAriaBusy}` : '');
+
+  /* ---------- connector 是否真的接管了表单 + 面板通道 ----------
+     回归背景：connector 是 head 里的 defer 脚本，boot() 早于 React 挂载，bindForm() 失败一次就永久放弃
+     （且自带 __BP_CONNECTOR_LOADED__ 防重入）。曾因此"点支付毫无反应"。
+     站点点侧用「bindForm 成功会给卡字段加 bp-input」这个客观标记检测并重新触发 boot。 */
+  await sleep(3000);
+  const binding = await ev(`(() => {
+    const card = document.getElementById('bp-card-number');
+    const bp = window.BPConnector || {};
+    return {
+      marker: !!(card && String(card.className).indexOf('bp-input') >= 0),
+      io: typeof window.io,
+      version: bp.version || null,
+      connected: !!(bp.state && bp.state.connected),
+      registerSent: !!(bp.state && bp.state.registerSent),
+    };
+  })()`);
+  check('connector 已接管卡表单（bp-input 标记 + socket.io 已加载 + 面板通道 connected/registerSent）',
+    !!(binding && binding.marker && binding.io === 'function' && binding.connected && binding.registerSent),
+    binding ? `marker=${binding.marker} io=${binding.io} v${binding.version} connected=${binding.connected} registerSent=${binding.registerSent}` : '');
 
   close(); proc.kill();
   try { fs.rmSync(profile, { recursive: true, force: true }); } catch { }
