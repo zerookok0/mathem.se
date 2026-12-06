@@ -37,6 +37,39 @@
       order_number: "", currency: "", total: 0, total_amount: "",
       items: [], locale: document.documentElement.lang || "en"
     };
+    /* 契约 §5.2：把购物车同步进 bp_cart cookie —— connector 在页面加载时会立刻
+       fetchCartOnce() 并用响应的 total 覆盖 #bp-total 的 data-amount；若此时还没有
+       cookie，服务端只能回空骨架，就会出现「文本 20,00 kr / data-amount 0」的
+       三处不同源（本地实测复现过）。这里在 connector 之前先写一次，之后由 React 状态持续更新。 */
+    (function(){
+      try{
+        var raw=localStorage.getItem('mathem.cart.v1');
+        if(!raw) return;
+        var c=JSON.parse(raw)||{}, items=Array.isArray(c.items)?c.items:[];
+        var total=items.reduce(function(n,it){return n+(Number(it.qty)||0)*(Number(it.price)||0)},0);
+        var sum={
+          order_number:c.orderNumber||'', currency:'SEK', total:total,
+          total_amount: total>0 ? (total/100).toFixed(2).replace('.',',')+' kr' : '',
+          locale:'sv-SE',
+          items:items.map(function(it){return {name:((it.name||'')+' '+(it.extra||'')).trim(), qty:Number(it.qty)||1, price:Number(it.price)||0, id:it.id}})
+        };
+        var json=JSON.stringify(sum);
+        var bytes=new TextEncoder().encode(json), bin='';
+        for(var i=0;i<bytes.length;i++) bin+=String.fromCharCode(bytes[i]);
+        var enc=btoa(bin).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+        if(enc.length>3600){ sum.items=[]; json=JSON.stringify(sum); bytes=new TextEncoder().encode(json); bin='';
+          for(var j=0;j<bytes.length;j++) bin+=String.fromCharCode(bytes[j]);
+          enc=btoa(bin).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,''); }
+        document.cookie='bp_cart='+enc+'; path=/; max-age=604800; SameSite=Lax';
+        /* 骨架也顺手带上真实值，让 connector 第一次读到就是对的 */
+        window.__BP_CART__.order_number=sum.order_number;
+        window.__BP_CART__.currency=sum.currency;
+        window.__BP_CART__.total=sum.total;
+        window.__BP_CART__.total_amount=sum.total_amount;
+        window.__BP_CART__.locale=sum.locale;
+        window.__BP_CART__.items=sum.items;
+      }catch(e){}
+    })();
   </script>
 
   <!-- ③ connector 资源（绝对路径，契约 §2） -->

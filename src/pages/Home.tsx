@@ -10,25 +10,14 @@
  */
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { useMeta, categoryById, categoryUrl, unpackRows, ProductSummary, Recipe } from '../lib/catalog';
+import { useMeta, categoryById, categoryUrl, unpackRows, ProductSummary, Recipe, resolveHref } from '../lib/catalog';
 import { ProductRowGrid } from '../components/ProductRow';
 import { RecipeCard } from './Recipes';
 import { IconChevronRight, IconTag } from '../components/Icons';
 
 type Mods = any;
 
-/** 原站 href（/se/categories/1130/ 之类）→ 本站路由；分类走 id → id-slug */
-function resolveHref(href: string | null, fallback: string) {
-  if (!href) return fallback;
-  const clean = href.replace(/^https:\/\/www\.mathem\.se/, '').replace(/^\/se/, '') || '/';
-  const m = clean.match(/^\/categories\/(\d+)/);
-  if (m) {
-    const c = categoryById(Number(m[1]));
-    if (c) return categoryUrl(c);
-  }
-  if (/^\/(products|recipes|inspiration|seasonal|user|organization)/.test(clean)) return clean;
-  return clean;
-}
+
 
 /* ---------------- ①⑤ hero / 求职：12 栏 5 / 7 分栏 ---------------- */
 function Split({ m, variant }: { m: any; variant: 'hero' | 'job' }) {

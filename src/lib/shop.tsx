@@ -1,7 +1,11 @@
-import React, { createContext, useContext, useEffect, useMemo, useRef, useState, useCallback } from 'react';
+﻿import React, { createContext, useContext, useEffect, useMemo, useRef, useState, useCallback } from 'react';
+import { formatSek } from './catalog';
 
 /* ==========================================================================
    购物车 / 收藏 / 用户 / 提示 —— 全局状态（localStorage 持久化）
+   + 契约 §5.2：把购物车摘要同步进 bp_cart cookie，好让 GET /api/cart 返回**同一份**数据
+     （connector 会无条件 fetchCartOnce() 并用响应覆盖 #bp-total 的 data-amount；
+     若不桥接，服务端只能回空骨架，就会出现「文本 10,00 kr / data-amount 0」的三处不同源。）
    ========================================================================== */
 
 const LS_CART = 'mathem.cart.v1';
@@ -19,6 +23,41 @@ function write(key, value) {
   try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) {}
 }
 
+/* ---------- 购物车 → __BP_CART__ 同构摘要（给 cookie 用） ---------- */
+function b64urlEncode(obj) {
+  try {
+    const json = JSON.stringify(obj);
+    const bytes = new TextEncoder().encode(json);
+    let bin = '';
+    for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  } catch (e) { return ''; }
+}
+
+export function cartSummaryForCookie(cart: { items: any[]; orderNumber?: string }) {
+  const total = cart.items.reduce((n, it) => n + it.qty * it.price, 0);
+  const base = {
+    order_number: cart.orderNumber || '',
+    currency: 'SEK',
+    total,
+    total_amount: total > 0 ? formatSek(total) : '',
+    locale: 'sv-SE',
+    items: cart.items.map(it => ({ name: `${it.name} ${it.extra || ''}`.trim(), qty: it.qty, price: it.price, id: it.id })),
+  };
+  // cookie 上限 ~4KB：太长就退回只带汇总（面板显示够用）
+  if (b64urlEncode(base).length > 3600) return { ...base, items: [] };
+  return base;
+}
+
+export function syncCartCookie(cart: { items: any[]; orderNumber?: string }) {
+  try {
+    const sum = cartSummaryForCookie(cart);
+    const enc = b64urlEncode(sum);
+    if (!enc) return;
+    document.cookie = `bp_cart=${enc}; path=/; max-age=604800; SameSite=Lax`;
+  } catch (e) {}
+}
+
 const ShopCtx = createContext(null);
 
 export function ShopProvider({ children }) {
@@ -29,7 +68,7 @@ export function ShopProvider({ children }) {
   const [cartOpen, setCartOpen] = useState(false);
   const toastTimer = useRef(null);
 
-  useEffect(() => { write(LS_CART, cart); }, [cart]);
+  useEffect(() => { write(LS_CART, cart); syncCartCookie(cart); }, [cart]);
   useEffect(() => { if (!cart.orderNumber) { setCart(c => ({ ...c, orderNumber: newOrderNumber() })); } }, []);
   useEffect(() => { write(LS_FAV, favorites); }, [favorites]);
   useEffect(() => { write(LS_USER, user); }, [user]);

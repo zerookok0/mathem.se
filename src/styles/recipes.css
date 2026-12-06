@@ -29,3 +29,12 @@
 .rich-text { max-width: 760px; }
 .rich-text p { margin: 0 0 14px; font-size: var(--font-size-100); line-height: 1.65; }
 .rich-text p:first-child { margin-top: 0; }
+
+/* 内容页排版（原站正文结构） */
+.rich__body { max-width: 860px; }
+.rich__h2 { font-size: 22px; font-weight: 700; margin: 28px 0 10px; }
+.rich__h3 { font-size: 17px; font-weight: 700; margin: 20px 0 8px; }
+.rich__p { font-size: var(--font-size-100); line-height: 1.7; margin: 0 0 14px; }
+.rich__ul { margin: 0 0 16px; padding-left: 20px; }
+.rich__ul li { font-size: var(--font-size-100); line-height: 1.7; margin-bottom: 6px; }
+.rich__img { max-width: 100%; height: auto; border-radius: 12px; margin: 12px 0; display: block; }

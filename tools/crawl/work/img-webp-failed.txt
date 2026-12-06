@@ -1,4 +1,5 @@
 399b0308ecc882d4.jpg	cannot identify image file 'tools\\crawl\\work\\img-raw\\399b0308ecc882d4.jpg'
+3de395a2f2760414.jpg	cannot identify image file 'tools\\crawl\\work\\img-raw\\3de395a2f2760414.jpg'
 680203dbc8afd580.tif	cannot identify image file 'tools\\crawl\\work\\img-raw\\680203dbc8afd580.tif'
 cdca232b0af8f461.jpg	cannot identify image file 'tools\\crawl\\work\\img-raw\\cdca232b0af8f461.jpg'
 d898394254a1e3bb.jpg	cannot identify image file 'tools\\crawl\\work\\img-raw\\d898394254a1e3bb.jpg'

@@ -560,6 +560,26 @@ export function searchArticles(q: string, limit = 60): Article[] {
   return allArticles().filter(a => norm(`${a.title} ${a.ingress}`).includes(term)).slice(0, limit);
 }
 
+/* ---------- 原站 href → 本站路由（首页 / 内容页共用） ---------- */
+export function resolveHref(href: string | null | undefined, fallback = '/'): string {
+  if (!href) return fallback;
+  if (/^https?:\/\/support\.mathem\.se/.test(href)) return '/info/kundtjanst/';
+  let clean = href.replace(/^https?:\/\/(www\.)?mathem\.se/, '');
+  const m = clean.match(/^\/se\/categories\/(\d+)/);
+  if (m) { const cat = categoryById(Number(m[1])); if (cat) return categoryUrl(cat); }
+  clean = clean.replace(/^\/se\//, '/').replace(/^\/se$/, '/');
+  const map: Record<string, string> = {
+    '/user/login/': '/login/', '/user/signup/': '/register/', '/organization/signup/': '/foretag/',
+    '/about/presentkort/': '/presentkort/', '/business/foretag/': '/foretag/',
+    '/about/kundtjanst/': '/info/kundtjanst/', '/about/om-mathem/': '/info/om-mathem/',
+    '/about/hemleverans/': '/info/hemleverans/', '/about/farskvarugaranti/': '/info/farskvarugaranti/',
+    '/about/handla-pa-mathem/': '/info/handla-pa-mathem/', '/about/leverantorsinformation/': '/info/leverantorsinformation/',
+    '/legal/allmanna-villkor/': '/villkor/', '/legal/accessibility/': '/tillganglighet/', '/legal/gdpr/': '/gdpr/',
+    '/download-app/': '/info/app/', '/seasonal/julkalender/': '/seasonal/julkalender/',
+  };
+  return map[clean] || clean || fallback;
+}
+
 /* ---------- 金额 ---------- */
 export function formatSek(ore: number | null | undefined) {
   const n = (Number(ore) || 0) / 100;

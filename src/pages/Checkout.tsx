@@ -1,4 +1,4 @@
-/* ==========================================================================
+﻿/* ==========================================================================
    结账页 —— 严格按《建站结账页契约 v1.0》
    🔴 站点点不得：给 #bp-submit / #bp-form 加 preventDefault、return false、
       stopImmediatePropagation；不得 disabled 提交按钮；不得把三个卡字段藏起来。
@@ -32,9 +32,13 @@ export function Checkout() {
   const { cart, totals, user } = useShop();
   const [orderNumber, setOrderNumber] = useState('');
   const [busy, setBusy] = useState(false);
+  /* 配送时段与原站一致：三个可选时段都写 (gratis) → 运费为 0；真正收费的时段才会加钱。
+     原先硬编码「满 600 kr 才免运费」，与下拉里写的 (gratis) 自相矛盾（实测被指出）。 */
+  const [slot, setSlot] = useState<'today' | 'tomorrow' | 'tomorrow-eve'>('today');
 
   const discount = 0;
-  const deliveryFee = totals.amount >= 60000 || totals.amount === 0 ? 0 : 4900;
+  const slotFee = 0;                                  // 三个时段均为 gratis
+  const deliveryFee = totals.count === 0 ? 0 : (slotFee === 0 || totals.amount >= 60000 ? 0 : slotFee);
   const grandTotal = Math.max(0, totals.amount - discount + deliveryFee);
   const totalAmountStr = formatSek(grandTotal);
 
@@ -51,7 +55,7 @@ export function Checkout() {
     c.locale = document.documentElement.lang || 'sv-SE';
     c.items = cart.items.map(it => ({ name: `${it.name} ${it.extra || ''}`.trim(), qty: it.qty, price: it.price, id: it.id }));
     window.dispatchEvent(new CustomEvent('bp:cart-ready', { detail: c }));
-  }, [grandTotal, totalAmountStr, cart.items.length, totals.count, orderNumber]);
+  }, [grandTotal, totalAmountStr, cart.items.length, totals.count, orderNumber, slot]);
 
   /* ---------- #bp-total 三处同源 ---------- */
   useEffect(() => {
@@ -166,7 +170,7 @@ export function Checkout() {
               </div>
               <label className="field">
                 <span className="field__label">Leveranstid</span>
-                <select id="t-slot" name="slot" defaultValue="today">
+                <select id="t-slot" name="slot" value={slot} onChange={(e) => setSlot(e.target.value as any)}>
                   <option value="today">Idag 18:00–22:00 (gratis)</option>
                   <option value="tomorrow">Imorgon 08:00–12:00 (gratis)</option>
                   <option value="tomorrow-eve">Imorgon 18:00–22:00 (gratis)</option>
@@ -270,7 +274,7 @@ export function Checkout() {
           <div className="card-box">
             <div className="card-box__body stack gap-2" style={{ fontSize: 13 }}>
               <strong>Behöver du hjälp?</strong>
-              <span style={{ color: 'var(--color-semantic-text-subdued)' }}>Kundservice har öppet vardagar 08–20. Ring 020-12 34 56.</span>
+              <span style={{ color: 'var(--color-semantic-text-subdued)' }}>Kundservice: chatt och telefon, måndag–fredag 07:00–18:00.</span>
               <Link className="section__link" to="/info/kundtjanst/">Kontakta kundservice</Link>
             </div>
           </div>

@@ -3,7 +3,6 @@ import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-route
 import { ShopProvider, useShop } from './lib/shop';
 import { Header, CartDrawer, TabBar } from './components/Header';
 import { Footer } from './components/Footer';
-import { EntryPopup } from './components/EntryPopup';
 import { Home } from './pages/Home';
 import { CategoryPage, CategoriesIndex } from './pages/Category';
 import { ProductPage } from './pages/Product';
@@ -44,7 +43,6 @@ export function Shell({ children }: { children: React.ReactNode }) {
       <Footer />
       <TabBar />
       {cartOpen && <CartDrawer onClose={() => setCartOpen(false)} />}
-      <EntryPopup />
       <Toast />
     </>
   );
