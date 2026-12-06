@@ -1,4 +1,4 @@
-﻿/* ==========================================================================
+/* ==========================================================================
    目录数据层
    数据来源：/data/catalog.json（分类/品牌/首页元数据）
             /data/index-light.json（全量商品列表，压缩数组）
@@ -20,6 +20,8 @@ export interface ProductSummary {
   pillList: Pill[];
   topCat: number; cats: number[]; img: string | null; thumb: string | null;
   avail: boolean; restricted: boolean; s?: string;
+  /** 认证角标（FSC / 北欧天鹅 / 年龄限制 / 原产地旗）：图片左下角 16px 小图标 */
+  cls?: { name: string; icon: string }[];
 }
 export interface ProductFull extends ProductSummary {
   images: ImageVariant[];
@@ -100,6 +102,8 @@ export interface RawProduct {
   price: number; unitPrice: number | null; unitAbbr: string | null;
   discWas: number | null; discPct: number; pills: Pill[]; cats: number[];
   img: string; thumb: string; avail: boolean; restricted: boolean;
+  /** 认证角标（FSC / 北欧天鹅 / 年龄限制 / 原产地旗），来自索引第 16 列 */
+  cls?: { name: string; icon: string }[];
   hay?: string;
 }
 
@@ -140,6 +144,12 @@ function unpack(light: any[][]) {
       }) : [],
       cats: row[11] ? String(row[11]).split('|').filter(Boolean).map(Number) : [],
       img: row[12] || '', thumb: row[13] || '', avail: !!row[14], restricted: !!row[15],
+      // 第 16 列 = 认证角标（`<图标哈希>@<名称>` 用 | 连接）。这里此前漏解析，
+      // 导致除首页（走 unpackRows）以外所有列表页都不显示角标。
+      cls: row[16] ? String(row[16]).split('|').filter(Boolean).map((x: string) => {
+        const i = x.lastIndexOf('@');
+        return i < 0 ? { icon: '/img/' + x + '.webp', name: '' } : { icon: '/img/' + x.slice(0, i) + '.webp', name: x.slice(i + 1) };
+      }) : [],
     };
     S.rows.push(p);
     S.byId.set(p.id, p);
@@ -236,6 +246,9 @@ export function toSummary(p: RawProduct): ProductSummary {
     disc: p.discWas != null ? { price: p.price, was: p.discWas, percent: p.discPct || Math.round(((p.discWas - p.price) / p.discWas) * 100), text: null } : (p.discPct ? { price: p.price, was: null, percent: p.discPct, text: null } : null),
     pills: p.pills.map(x => x.label), pillList: p.pills, topCat: p.cats.length ? p.cats[p.cats.length - 1] : 0, cats: p.cats,
     img: p.img || null, thumb: p.thumb || null, avail: p.avail, restricted: p.restricted,
+    // 认证角标（FSC / 北欧天鹅 / 年龄限制 / 原产地旗）：此前这里漏了，导致除首页外
+    // （首页走 unpackRows）所有列表页都不显示角标 —— 现在统一带上
+    cls: ((p as any).cls || []) as { name: string; icon: string }[],
     s: p.hay,
   };
 }
@@ -395,7 +408,7 @@ export function searchCategories(q: string, limit = 12): CategoryNode[] {
 
 /* ---------- 榜单 ---------- */
 export function discountedProducts(limit = 40): ProductSummary[] {
-  return S.rows.filter(p => p.discPrice != null).slice(0, limit).map(toSummary);
+  return S.rows.filter(p => p.discWas != null).slice(0, limit).map(toSummary);
 }
 export function popularProducts(limit = 40): ProductSummary[] {
   return S.rows.slice(0, limit).map(toSummary);

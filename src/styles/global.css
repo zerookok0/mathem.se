@@ -215,8 +215,12 @@ input, select, textarea { font: inherit; }
 .tile__price-was { font-size: var(--font-size-075); color: var(--color-semantic-text-subdued); text-decoration: line-through; }
 .tile__unit { font-size: var(--font-size-050); color: var(--color-semantic-text-subdued); }
 .tile__cta { margin-top: var(--spacing-2); }
-.tile__classifier { position: absolute; bottom: var(--spacing-2); left: var(--spacing-2); display: flex; gap: 3px; }
-.tile__classifier img { width: 20px; height: 20px; object-fit: contain; }
+.tile__classifier { position: absolute; bottom: var(--spacing-2); left: var(--spacing-2); display: flex; gap: 8px; align-items: center; }
+/* 原站实测角标 16×16（宽的按比例）；用更高特异性压过 `.tile__media img { width:100%;height:100% }`，否则会被拉成整张图 */
+.tile__media .tile__classifier img {
+  width: auto; height: 16px; max-height: 16px; max-width: 34px; flex: 0 0 auto;
+  object-fit: contain; padding: 0; border-radius: 4px; background: rgba(255, 255, 255, .9);
+}
 
 .stepper { display: inline-flex; align-items: center; background: var(--color-semantic-button-stepper-default); border-radius: var(--border-radius-full); overflow: hidden; }
 .stepper button { border: 0; background: transparent; cursor: pointer; width: 34px; height: 34px; display: inline-flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 700; color: var(--color-semantic-text-default); }

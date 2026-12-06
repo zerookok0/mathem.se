@@ -84,6 +84,14 @@ export function ProductTile({ p, source = '', compact = false }: { p: ProductSum
           ? <img src={imgUrl(p.thumb || p.img, 400) || ''} alt={p.name} loading="lazy" decoding="async" />
           : <span style={{ color: 'var(--color-semantic-text-subdued)', fontSize: 12 }}>Ingen bild</span>}
         <span className="tile__pills"><Pills p={p} max={2} /></span>
+        {/* 认证角标（原站同款：图片左下角 16×16，FSC / 北欧天鹅 / 年龄限制 / 原产地旗等） */}
+        {!!((p as any).cls || []).length && (
+          <span className="tile__classifier">
+            {((p as any).cls as { name: string; icon: string }[]).slice(0, 3).map((c, i) => (
+              <img key={i} src={c.icon} alt={c.name || ''} title={c.name || ''} loading="lazy" />
+            ))}
+          </span>
+        )}
       </Link>
       <button
         className="tile__fav"

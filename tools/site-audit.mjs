@@ -1,4 +1,4 @@
-﻿/**
+/**
  * 全站自检（零依赖，Node 自带 WebSocket 直连 Chrome DevTools 协议）
  *   node tools/site-audit.mjs [baseUrl]
  *
@@ -162,6 +162,20 @@ const rows = [];
       if (v.skeletons > 0) issues.push(`残留骨架 ${v.skeletons}`);
       if (route !== '/den-har-sidan-finns-inte/' && v.is404) issues.push('显示 404 文案');
       if (route === '/den-har-sidan-finns-inte/' && !v.is404) issues.push('404 路由未显示 404 文案');
+    }
+    // 认证角标不该盖住商品图：原站实测 16×16；曾被 `.prow__media img` 特异性压成 89px 整张图
+    if (route === '/' || route === '/products/discounts/' || route === '/categories/78-mejeri-ost-juice/') {
+      const cls = await send('Runtime.evaluate', {
+        expression: `(() => {
+          const icons = [...document.querySelectorAll('.prow__cls, .tile__classifier img')];
+          const big = icons.filter(i => i.getBoundingClientRect().height > 20);
+          const prodImgs = [...document.querySelectorAll('.prow__media img:not(.prow__cls), .tile__media img:not(.tile__classifier img)')];
+          return { icons: icons.length, big: big.length, broken: icons.filter(i => i.complete && i.naturalWidth === 0).length, prod: prodImgs.length, prodOk: prodImgs.filter(i => i.naturalWidth > 0).length };
+        })()`, returnByValue: true,
+      }, sid);
+      const c = cls.result && cls.result.result ? cls.result.result.value : null;
+      if (c && c.big > 0) issues.push(`认证角标过大 ${c.big}/${c.icons} 个（>20px，会盖住商品图）`);
+      if (c && c.broken > 0) issues.push(`认证角标破图 ${c.broken} 个`);
     }
     // 数据文件 404 视为硬失败；图片 404 单独提示
     const dataFails = netFails.filter(f => f.includes('/data/'));

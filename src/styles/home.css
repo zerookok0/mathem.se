@@ -1,4 +1,4 @@
-﻿/* 首页 —— 严格按原站 2026-12-05 真实 DOM / 计算样式还原
+/* 首页 —— 严格按原站 2026-12-05 真实 DOM / 计算样式还原
    数值来源：原站渲染后实测（hero h1 41px/700、CTA 48px 高红橙 #FFA424、卡片边框 #C3BDB6 圆角 16、
    商品行 406×110 图 89、Allt 卡 260×367 图 258×194、区块标题 36px/700） */
 
@@ -40,8 +40,14 @@
 .prow__pill { position: absolute; top: 4px; left: 4px; z-index: 2;
   background: var(--color-semantic-surface-sale); color: #fff;
   font-size: 12px; line-height: 1.4; padding: 0 8px; border-radius: 99px; }
-.prow__classifiers { position: absolute; left: 0; bottom: 0; display: flex; gap: 4px; }
-.prow__cls { width: 12px; height: 12px; object-fit: contain; display: block; }
+/* 认证角标（FSC / 北欧天鹅 / 年龄限制 / 原产地旗等）：原站实测 16×16、贴在商品图左下角、间距 8px。
+   注意特异性：`.prow__media img`(0,1,1) 会盖掉 `.prow__cls`(0,1,0)，曾导致 12px 角标被拉成 89px 整张图，
+   把商品图完全遮住 —— 所以这里必须用 `.prow__media img.prow__cls`(0,2,1)。 */
+.prow__classifiers { position: absolute; left: 4px; bottom: 4px; display: flex; gap: 8px; align-items: center; }
+.prow__media img.prow__cls {
+  width: auto; height: 16px; max-height: 16px; max-width: 34px; flex: 0 0 auto;
+  object-fit: contain; border-radius: 4px; background: rgba(255, 255, 255, .9); padding: 1px; display: block;
+}
 .prow__body { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
 .prow__name { font-size: 14px; line-height: 19.6px; font-weight: 600; color: var(--color-semantic-text-default);
   text-decoration: none; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
