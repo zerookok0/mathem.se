@@ -22,7 +22,12 @@ export function ProductListPage({ kind }: { kind?: 'discounts' | 'news' }) {
   const all: ProductSummary[] = useMemo(() => {
     const rows = rawProducts();
     if (kind === 'discounts') return rows.filter(p => p.discWas != null).map(toSummary);
-    if (kind === 'news') return rows.slice().reverse().map(toSummary);
+    if (kind === 'news') {
+      // 原站「Nyheter」= 分类「Nytt hos oss」(940)；此前把整库倒序当新品，页面会写着 11739 varor
+      const news = rows.filter(r => String(r[11] || '').split('|').includes('940'));
+      const src = news.length ? news : rows.slice(-600);
+      return src.slice().reverse().map(toSummary);
+    }
     return rows.map(toSummary);
   }, [kind, ready, meta.counts.products]);
 
