@@ -1,0 +1,5 @@
+﻿修 package.json：上一次替换把反引号 n 当字面量写进了 scripts，导致 JSON 非法
+
+（本次自检时用 `node -e "require('./package.json')"` 抓到 "Expected double-quoted property name"，
+ 立刻修正为真正的换行；同时确认 README 未受影响。构建复跑通过：体检 50/0。）
+教训：PowerShell 单引号字符串里的 `n 不是换行，已改为不依赖字符串拼接的写法。

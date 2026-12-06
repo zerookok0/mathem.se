@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "mathem-clone",
   "private": true,
   "version": "1.0.0",
@@ -12,7 +12,9 @@
     "build:only": "vite build",
     "preview": "vite preview --port 4174",
     "verify": "node tools/preflight-deploy.mjs && node tools/verify-contract.mjs && node tools/test-checkout-contract.mjs && node tools/test-functions-smoke.mjs && node tools/audit-links.mjs",
-    "quality": "node tools/quality-audit.mjs",`n    "audit:site": "node tools/site-audit.mjs",`n    "audit:flow": "node tools/flow-test.mjs",
+    "quality": "node tools/quality-audit.mjs",
+    "audit:site": "node tools/site-audit.mjs",
+    "audit:flow": "node tools/flow-test.mjs",
     "typecheck": "tsc --noEmit",
     "crawl:products": "node tools/crawl/02-products.js",
     "crawl:recipes": "node tools/crawl/12-recipes.cjs",

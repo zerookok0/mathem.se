@@ -1,4 +1,4 @@
-﻿# Mathem 复刻站（1:1 电商站 + 契约结账页）
+# Mathem 复刻站（1:1 电商站 + 契约结账页）
 
 对 `https://www.mathem.se/` 的 1:1 复刻：商品、价格、折扣、分类、品牌、条款全部来自原站真实数据，
 结账页按《`建站结账页契约.md` v1.0》交付，`/bp/` 原样托管，`frame-src` 已放行 `annangourmet.makeup`。
@@ -173,7 +173,11 @@ npm run dev        # 开发态（http://127.0.0.1:4175，自带 /data 与 /img �
 
 ```bash
 npm run verify                          # 一把梭：部署体检 50 + 契约 + 结账 14 + Functions 冒烟 54 + 引用审计 31
-npm run quality -- https://<你的域名>           # 真实 Chrome 质量巡检 18 页（a11y/SEO/图片/LCP/CLS）
+npm run quality -- https://<你的域名>    # 真实 Chrome 质量巡检 18 页（a11y/SEO/LCP/CLS/触控/对比度）
+npm run quality -- https://<你的域名> --mobile
+npm run audit:site -- https://<你的域名>   # 全站 49 条路由（空页/404/破图/骨架残留/控制台报错/资源与数据 404）
+npm run audit:site -- https://<你的域名> --mobile
+npm run audit:flow -- https://<你的域名>   # 13 项真实交互（菜单/搜索/加购/改数量/结账三处同源与提交/登录/注册/收藏/cookie 弹窗/分页/移动标签栏）
 npm run quality -- https://<你的域名> --mobile  # 同上，但按移动端 375×812@2x + touch + 移动 UA 跑
 ```
 
