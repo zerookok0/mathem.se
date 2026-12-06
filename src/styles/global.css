@@ -397,3 +397,12 @@ body { padding-bottom: 64px; }
 
 /* 原站顶部搜索框是短圆角矩形（约 460px），不是通栏 */
 .header .searchbar { max-width: 460px; width: 100%; }
+
+/* ---------- 页脚 Hantera cookies 按钮 + 设置弹窗 ---------- */
+.footer__cookiebtn { background: none; border: 0; padding: 6px 6px; margin-left: -6px; cursor: pointer; font: inherit; font-weight: 700;
+  color: var(--color-semantic-text-interactive-footer); text-align: left; min-height: 24px; }
+.footer__cookiebtn:hover { text-decoration: underline; }
+.cookie-modal { background: #fff; color: var(--color-semantic-text-default); border-radius: var(--border-radius-medium); padding: 20px;
+  width: min(560px, calc(100vw - 32px)); box-shadow: 0 20px 60px rgba(23, 0, 30, .35); }
+.cookie-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px; border: 1px solid var(--color-semantic-divider-subdued); border-radius: var(--border-radius-small-medium); }
+.cookie-row strong { display: block; font-size: 15px; }

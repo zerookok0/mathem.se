@@ -545,8 +545,24 @@ const homeRecipes = recipes
   .map(r => ({ id: r.id, slug: r.slug, url: r.url, title: r.title, image: r.image, difficulty: r.difficulty, totalDuration: r.totalDuration, cookingDuration: r.cookingDuration }));
 
 // ---------------------------------------------------------------- Inspiration 编辑文章
-const editorialRaw = readJson(path.join(WORK, 'editorial.json'), []);
-const seasonalSlugs = new Set(readJson(path.join(WORK, 'seasonal-slugs.json'), []));
+// 内容页里补一页「Cookies och spårning」：直接从抓到的 GDPR 正文里抽对应章节
+// （原站的「Hantera cookies」是个按钮而不是页面，这里只作为弹窗里的「阅读政策」入口）
+const pagesDir = path.join(ROOT, 'src', 'data', 'pages');
+if (fs.existsSync(path.join(pagesDir, 'gdpr.json'))) {
+  const gdpr = readJson(path.join(pagesDir, 'gdpr.json'), { blocks: [] });
+  const start = gdpr.blocks.findIndex(b => b.type === 'h' && /cookies och spå/i.test(b.text || ''));
+  if (start >= 0) {
+    const next = gdpr.blocks.findIndex((b, i) => i > start && b.type === 'h' && (b.level || 2) <= 2);
+    const slice = gdpr.blocks.slice(start, next > start ? next : undefined);
+    fs.writeFileSync(path.join(pagesDir, 'cookies.json'), JSON.stringify({
+      slug: 'cookies', title: 'Cookies och spårning', source: 'mathem.se /se/legal/gdpr',
+      blocks: slice,
+    }));
+    console.log(`cookies.json: 从 GDPR 抽出 ${slice.length} 块（章节「Cookies och spårning」）`);
+  }
+}
+
+const editorialRaw = readJson(path.join(WORK, 'editorial.json'), []);const seasonalSlugs = new Set(readJson(path.join(WORK, 'seasonal-slugs.json'), []));
 const articles = editorialRaw.map(a => ({
   slug: a.slug,
   url: '/inspiration/' + a.slug + '/',

@@ -1,6 +1,7 @@
-import React, { useMemo, useState } from 'react';
+﻿import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ProductGrid, ProductTile } from '../components/ProductTile';
+import { ProductRowGrid } from '../components/ProductRow';
 import { Carousel } from '../components/Carousel';
 import { departments, categoryUrl, useCatalog, rawProducts, toSummary, indexReady, ProductSummary } from '../lib/catalog';
 
@@ -77,7 +78,13 @@ export function ProductListPage({ kind }: { kind?: 'discounts' | 'news' }) {
       </div>
 
       {!ready && <div className="grid-products">{[...Array(10)].map((_, i) => <div key={i} className="skeleton" style={{ height: 260 }} />)}</div>}
-      {ready && (slice.length ? <ProductGrid products={slice} source={'list-' + (kind || 'all')} /> : <div className="empty-state">Inga varor.</div>)}
+      {ready && (slice.length
+        ? (kind
+            // 原站实测：特价页 /products/discounts/ 与新品页 /products/news/ 用「上图下字」磁贴
+            ? <ProductGrid products={slice} source={'list-' + kind} />
+            // 而「全部商品」/products/ 用的是横向行卡（实测 72 个 product-row）
+            : <ProductRowGrid products={slice} columns={3} />)
+        : <div className="empty-state">Inga varor.</div>)}
 
       {pages > 1 && (
         <nav className="row gap-2" style={{ justifyContent: 'center', margin: '24px 0', flexWrap: 'wrap' }}>

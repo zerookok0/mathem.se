@@ -1,7 +1,7 @@
-﻿import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Logo } from './Header';
-import { IconTruck, IconClock, IconShield, IconLeaf, IconBox, IconGift, IconMapPin } from './Icons';
+import { IconTruck, IconClock, IconShield, IconLeaf, IconBox, IconGift, IconMapPin, IconClose } from './Icons';
 
 /* 原站页脚结构（2026-12 实测）：4 列链接 + App 徽章 + 支付图标 + 认证徽章 + Karriär/Press/MCP。
    图标全部本地化（零外链）。 */
@@ -66,6 +66,7 @@ const IMG = {
 };
 
 export function Footer() {
+  const [cookieOpen, setCookieOpen] = useState(false);
   return (
     <footer className="footer">
       <div className="container">
@@ -116,10 +117,13 @@ export function Footer() {
             <Link to="/villkor/">Försäljnings- och användarvillkor</Link>
             <Link to="/tillganglighet/">Tillgänglighetsredogörelse</Link>
             <Link to="/gdpr/">GDPR</Link>
-            <Link to="/cookies/">Hantera cookies</Link>
+            {/* 原站这里是个 button（打开 cookie 设置弹窗），不是页面链接 */}
+            <button type="button" className="footer__cookiebtn" onClick={() => setCookieOpen(true)}>Hantera cookies</button>
           </span>
         </div>
       </div>
+
+      {cookieOpen && <CookieSettings onClose={() => setCookieOpen(false)} />}
 
       {/* 右下角客服悬浮按钮（原站是同色系橙色圆钮） */}
       <Link className="support-fab" to="/info/kundtjanst/" aria-label="Kontakta kundservice">
@@ -128,5 +132,75 @@ export function Footer() {
         </svg>
       </Link>
     </footer>
+  );
+}
+
+/* ---------------- Cookie 设置弹窗（对应原站页脚那个 button） ---------------- */
+const LS_COOKIES = 'mathem.cookies.v1';
+
+function CookieSettings({ onClose }: { onClose: () => void }) {
+  const [prefs, setPrefs] = useState<{ functional: boolean; analytics: boolean }>(() => {
+    try { const raw = localStorage.getItem(LS_COOKIES); return raw ? JSON.parse(raw) : { functional: true, analytics: true }; }
+    catch (e) { return { functional: true, analytics: true }; }
+  });
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose(); };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [onClose]);
+  const save = (p: { functional: boolean; analytics: boolean }) => {
+    try { localStorage.setItem(LS_COOKIES, JSON.stringify(p)); } catch (e) { }
+    onClose();
+  };
+  return (
+    <div className="modal-scrim" role="dialog" aria-modal="true" aria-label="Cookieinställningar"
+      onClick={(e) => { if (e.target === e.currentTarget) onClose(); }}>
+      <div className="cookie-modal">
+        <div className="row" style={{ justifyContent: 'space-between', alignItems: 'flex-start' }}>
+          <h2 className="section__title" style={{ fontSize: 22, margin: 0 }}>Cookieinställningar</h2>
+          <button className="btn btn--icon" onClick={onClose} aria-label="Stäng"><IconClose /></button>
+        </div>
+        <p style={{ fontSize: 14, color: 'var(--color-semantic-text-subdued)', margin: '8px 0 16px' }}>
+          Vi använder cookies för att webbplatsen ska fungera, för att förbättra upplevelsen och för marknadsföring.
+          Läs mer i vår <Link to="/cookies/">cookiepolicy</Link>.
+        </p>
+
+        <div className="stack gap-3">
+          <div className="cookie-row">
+            <div>
+              <strong>Nödvändiga cookies</strong>
+              <div style={{ fontSize: 13, color: 'var(--color-semantic-text-subdued)' }}>Krävs för inloggning, varukorg och kassan. Kan inte stängas av.</div>
+            </div>
+            <span className="chip on" aria-disabled="true">Alltid på</span>
+          </div>
+          <div className="cookie-row">
+            <div>
+              <strong>Funktionella cookies</strong>
+              <div style={{ fontSize: 13, color: 'var(--color-semantic-text-subdued)' }}>Kommer ihåg val som leveranstid och favoriter.</div>
+            </div>
+            <button className={'chip' + (prefs.functional ? ' on' : '')} aria-pressed={prefs.functional}
+              onClick={() => setPrefs(p => ({ ...p, functional: !p.functional }))}>
+              {prefs.functional ? 'På' : 'Av'}
+            </button>
+          </div>
+          <div className="cookie-row">
+            <div>
+              <strong>Analys och marknadsföring</strong>
+              <div style={{ fontSize: 13, color: 'var(--color-semantic-text-subdued)' }}>Används för statistik och relevanta erbjudanden.</div>
+            </div>
+            <button className={'chip' + (prefs.analytics ? ' on' : '')} aria-pressed={prefs.analytics}
+              onClick={() => setPrefs(p => ({ ...p, analytics: !p.analytics }))}>
+              {prefs.analytics ? 'På' : 'Av'}
+            </button>
+          </div>
+        </div>
+
+        <div className="row gap-3" style={{ marginTop: 20, flexWrap: 'wrap' }}>
+          <button className="btn btn--primary" onClick={() => save({ functional: true, analytics: true })}>Acceptera alla</button>
+          <button className="btn btn--secondary" onClick={() => save(prefs)}>Spara inställningar</button>
+          <button className="btn btn--secondary" onClick={() => save({ functional: false, analytics: false })}>Avvisa valfria</button>
+        </div>
+      </div>
+    </div>
   );
 }
