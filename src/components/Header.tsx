@@ -29,6 +29,25 @@ export function Logo({ height = 30 }: { height?: number }) {
   );
 }
 
+/* 原站二级导航的真实图标（直接从 www.mathem.se 的 svg path 抓取，1:1） */
+const NAV_ICONS: Record<string, string> = {
+  Kategorier: 'M15.6 21q-2.25 0-3.825-1.575T10.2 15.6t1.575-3.825T15.6 10.2t3.825 1.575T21 15.6t-1.575 3.825T15.6 21m0-1.8q1.485 0 2.542-1.058Q19.2 17.086 19.2 15.6t-1.058-2.543Q17.086 12 15.6 12t-2.543 1.057T12 15.6t1.057 2.542Q14.115 19.2 15.6 19.2m-10.8 0q-.743 0-1.271-.529A1.73 1.73 0 0 1 3 17.4v-6.84q0-.18.034-.36.033-.18.101-.36l1.8-4.14H4.8a.87.87 0 0 1-.641-.259A.87.87 0 0 1 3.9 4.8v-.9a.87.87 0 0 1 .259-.641A.87.87 0 0 1 4.8 3h6.3a.87.87 0 0 1 .641.259A.87.87 0 0 1 12 3.9v.9a.87.87 0 0 1-.259.641.87.87 0 0 1-.641.259h-.135l1.485 3.42q-.427.225-.81.473a5 5 0 0 0-.72.562L9.03 5.7H6.87L4.8 10.56v6.84h3.825q.112.472.304.934.19.46.461.866zm10.8-9.9q-.945 0-1.598-.652a2.17 2.17 0 0 1-.652-1.598q0-.945.652-1.598A2.17 2.17 0 0 1 15.6 4.8z',
+  Extrapriser: 'M8.65 20H6q-.824 0-1.412-.587A1.93 1.93 0 0 1 4 18v-2.65L2.075 13.4q-.275-.3-.425-.662T1.5 12t.15-.738.425-.662L4 8.65V6q0-.824.588-1.412A1.93 1.93 0 0 1 6 4h2.65l1.95-1.925q.3-.275.662-.425T12 1.5t.738.15.662.425L15.35 4H18q.824 0 1.413.588Q20 5.175 20 6v2.65l1.925 1.95q.275.3.425.662t.15.738-.15.738-.425.662L20 15.35V18q0 .824-.587 1.413A1.93 1.93 0 0 1 18 20h-2.65l-1.95 1.925q-.3.275-.662.425T12 22.5t-.738-.15a2.3 2.3 0 0 1-.662-.425zm.85-2 2.5 2.5 2.5-2.5H18v-3.5l2.5-2.5L18 9.5V6h-3.5L12 3.5 9.5 6H6v3.5L3.5 12 6 14.5V18z',
+  Recept: 'M7.6 9.3V3.9q0-.383.25-.641A.82.82 0 0 1 8.466 3q.368 0 .617.259.25.258.25.641v5.4h.866V3.9q0-.383.25-.641A.82.82 0 0 1 11.066 3q.368 0 .617.259.25.258.25.641v5.4q0 1.26-.748 2.205-.747.945-1.853 1.26V20.1a.9.9 0 0 1-.249.641.82.82 0 0 1-.617.259.82.82 0 0 1-.618-.259.9.9 0 0 1-.249-.641v-7.335q-1.105-.315-1.852-1.26T5 9.3V3.9q0-.383.25-.641A.82.82 0 0 1 5.866 3q.368 0 .617.259.25.258.25.641v5.4zm8.667 4.5h-1.734a.82.82 0 0 1-.617-.259.9.9 0 0 1-.25-.641V7.5q0-1.575 1.117-3.037Q15.898 3 17.09 3a.81.81 0 0 1 .65.315q.26.315.26.743V20.1a.9.9 0 0 1-.25.641.82.82 0 0 1-.617.259.82.82 0 0 1-.617-.259.9.9 0 0 1-.25-.641z',
+  'Köp presentkort': 'M4 17v2h16v-2zM4 6h2.2a1.4 1.4 0 0 1-.163-.475A3.5 3.5 0 0 1 6 5q0-1.25.875-2.125A2.9 2.9 0 0 1 9 2q.75 0 1.387.388.638.387 1.113.962L12 4l.5-.65q.45-.6 1.1-.975T15 2q1.25 0 2.125.875T18 5q0 .274-.038.525-.037.25-.162.475H20q.824 0 1.413.588Q22 7.175 22 8v11q0 .824-.587 1.413A1.93 1.93 0 0 1 20 21H4q-.824 0-1.412-.587A1.93 1.93 0 0 1 2 19V8q0-.824.587-1.412A1.93 1.93 0 0 1 4 6m0 8h16V8h-5.1l1.5 2.05q.25.35.2.737a.9.9 0 0 1-.4.638.97.97 0 0 1-.737.188.98.98 0 0 1-.638-.388L12 7.4l-2.825 3.825a.98.98 0 0 1-.638.388.97.97 0 0 1-.737-.188.95.95 0 0 1-.412-.638.97.97 0 0 1 .187-.737L9.05 8H4z',
+  Jul: 'M12.575 21.4q-.6.6-1.425.6t-1.425-.6l-7.15-7.15A1.92 1.92 0 0 1 2 12.838q0-.838.575-1.413l8.8-8.825q.275-.276.65-.437a2 2 0 0 1 .8-.163h7.15q.825 0 1.412.587.588.588.588 1.413v7.15q0 .425-.163.8-.162.375-.437.65zm4.9-13.4q.625 0 1.063-.437.437-.438.437-1.063t-.437-1.062A1.45 1.45 0 0 0 17.475 5q-.625 0-1.062.438a1.45 1.45 0 0 0-.438 1.062q0 .624.438 1.063.436.437 1.062.437M11.15 20l8.825-8.85V4h-7.15L4 12.85z',
+  'För företag': 'M4 21q-.824 0-1.412-.587A1.93 1.93 0 0 1 2 19V8q0-.824.587-1.412A1.93 1.93 0 0 1 4 6h4V4q0-.824.588-1.412A1.93 1.93 0 0 1 10 2h4q.825 0 1.412.587Q16 3.176 16 4v2h4q.824 0 1.413.588Q22 7.175 22 8v11q0 .824-.587 1.413A1.93 1.93 0 0 1 20 21zm0-2h16V8H4zm6-13h4V4h-4z',
+};
+
+function NavIcon({ d }: { d?: string }) {
+  if (!d) return null;
+  return (
+    <span className="header__navicon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width={20} height={20} role="presentation"><path d={d} /></svg>
+    </span>
+  );
+}
+
 /* ---------------------------------------------------------------- 搜索框 */
 function SearchBox({ compact }: { compact?: boolean }) {
   useMeta();
@@ -58,7 +77,7 @@ function SearchBox({ compact }: { compact?: boolean }) {
         onChange={e => { setQ(e.target.value); setOpen(true); warmSearchIndex(); }}
         onFocus={() => { setFocus(true); setOpen(true); warmSearchIndex(); loadIndex(); }}
         onBlur={() => setTimeout(() => { setOpen(false); setFocus(false); }, 180)}
-        placeholder="Sök bland 11 000+ varor"
+        placeholder="Sök"
         aria-label="Sök"
         enterKeyHint="search"
       />
@@ -309,20 +328,26 @@ export function Header() {
                 <span>{formatSek(totals.amount)}</span>
                 {totals.count > 0 && <span className="header__cart-count">{totals.count}</span>}
               </button>
+              {/* 原站右上角是橙色的「Skapa konto」按钮（k-button--small k-button--primary） */}
+              <Link className="btn btn--primary btn--sm header__signup hide-mobile" to="/register/">Skapa konto</Link>
             </nav>
           </div>
           <div className="show-mobile" style={{ paddingBottom: 10 }}><SearchBox /></div>
           <nav className="header__nav">
             <button
-              className="row gap-1"
-              style={{ background: 'none', border: 0, cursor: 'pointer', fontWeight: 700 }}
+              className="header__navitem"
               onMouseEnter={() => setMegaOpen(true)}
               onClick={() => setMegaOpen(o => !o)}
             >
-              Kategorier <IconChevronDown size={16} />
+              <NavIcon d={NAV_ICONS['Kategorier']} />
+              <span>Kategorier</span>
+              <IconChevronDown size={16} />
             </button>
             {TOP_NAV.filter(n => !n.cats).map(n => (
-              <Link key={n.to} to={n.to} onMouseEnter={() => setMegaOpen(false)}>{n.label}</Link>
+              <Link key={n.to} to={n.to} className="header__navitem" onMouseEnter={() => setMegaOpen(false)}>
+                {NAV_ICONS[n.label] && <NavIcon d={NAV_ICONS[n.label]} />}
+                <span>{n.label}</span>
+              </Link>
             ))}
             <span className="grow" />
             <Link to="/register/" style={{ color: 'var(--color-semantic-text-interactive)' }}>Ny kund? Gratis leverans i 3 månader</Link>

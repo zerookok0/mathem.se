@@ -1,0 +1,15 @@
+P2 修复（第三批）：顶部导航栏 1:1 还原
+
+按用户指出的三点（导航图标 / 搜索框 / 右侧 Logga in + 橙色 Skapa konto）逐项对照原站实现：
+
+1) 二级导航 6 项补回原站真实图标 —— 直接从 www.mathem.se 的 svg path 抓取后内嵌：
+   Kategorier / Extrapriser / Recept / Köp presentkort / Jul / För företag
+   （实测 6 项全部渲染出图标）
+
+2) 搜索框：占位符由「Sök bland 11 000+ varor」改回原站的「Sök」，
+   宽度收窄为原站的短圆角矩形（max-width 460px，实测 460px；此前是通栏 flex）
+
+3) 右上角补回橙色「Skapa konto」按钮（对应原站 k-button--small k-button--primary，
+   → /register/；实测背景 rgb(255,164,36)、高 36px），与 Logga in / Favoriter / 购物车并列
+
+自检：体检 50/0 · 契约 true · 结账 14/14 · 冒烟 54/54 · 审计 31/31 · 质量巡检桌面 18/18 · 移动 18/18

@@ -368,6 +368,15 @@ body { padding-bottom: 64px; }
 .skeleton { background: linear-gradient(90deg, #f3eee6 25%, #faf7f0 37%, #f3eee6 63%); background-size: 400% 100%; animation: shimmer 1.4s ease infinite; border-radius: var(--border-radius-small); }
 @keyframes shimmer { 0% { background-position: 100% 50%; } 100% { background-position: 0 50%; } }
 
+/* ---------- 头部：二级导航图标 / Skapa konto 按钮 ---------- */
+.header__navitem { display: inline-flex; align-items: center; gap: 8px; background: none; border: 0; cursor: pointer;
+  font-weight: 400; color: var(--color-semantic-text-default); text-decoration: none; padding: 4px 2px; min-height: 32px; }
+.header__navitem:hover { text-decoration: underline; }
+.header__navicon { display: inline-flex; width: 20px; height: 20px; color: var(--color-semantic-text-default); }
+.header__navicon svg { fill: currentColor; }
+/* 原站右上角橙色「Skapa konto」（对应 k-button--small k-button--primary） */
+.header__signup { padding: 7px 14px; font-size: 14px; font-weight: 600; white-space: nowrap; }
+
 /* ---------- 页脚：App 栏 / 支付图标 / 客服悬浮按钮 ---------- */
 .footer__cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 24px; }
 .footer__apps h4 { margin: 0 0 8px; }
@@ -385,3 +394,6 @@ body { padding-bottom: 64px; }
   align-items: center; justify-content: center; box-shadow: 0 6px 18px rgba(23, 0, 30, .25); text-decoration: none; }
 .support-fab:hover { filter: brightness(.94); }
 @media (max-width: 767px) { .support-fab { bottom: 76px; } }
+
+/* 原站顶部搜索框是短圆角矩形（约 460px），不是通栏 */
+.header .searchbar { max-width: 460px; width: 100%; }
