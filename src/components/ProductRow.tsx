@@ -17,18 +17,21 @@ const CLS_ICON_KEY: Record<string, string> = {
   ekologisk: 'eko',
 };
 
-export function ProductRowCard({ p }: { p: ProductSummary }) {
+export function ProductRowCard({ p, showPercent = false }: { p: ProductSummary; showPercent?: boolean }) {
   const { addItem, cart, setQty, showToast } = useShop();
   const line = cart.items.find(i => i.id === p.id);
   const qty = line ? line.qty : 0;
   const disc = p.disc && p.disc.was != null;
   const pill = (p.pillList || []).find(x => /extrapris|klipp|pris/i.test(x.label)) || (p.pillList || [])[0] || null;
+  const pct = disc && p.disc ? Math.round(((p.disc.was! - p.disc.price) / p.disc.was!) * 100) : 0;
 
   return (
     <div className="kcard">
       <article className="prow">
         <div className="prow__media">
           {pill && <span className="prow__pill">{disc ? 'Extrapris' : pill.label}</span>}
+          {/* 折扣券专区需要一眼看出折扣幅度：用原站角标同一套样式与配色（sale 红）再补一枚 -N% */}
+          {showPercent && pct > 0 && <span className="prow__pill prow__pill--pct" style={{ left: 8, top: 32 }}>-{pct}%</span>}
           {p.thumb || p.img
             ? <img src={(p.thumb || p.img) as string} alt={p.name} width={89} height={89} loading="lazy" />
             : <span className="prow__ph" aria-hidden="true" />}
@@ -75,10 +78,10 @@ export function ProductRowCard({ p }: { p: ProductSummary }) {
 }
 
 /** 商品行网格：xl 3 列 / lg 2 列 / 移动 1 列（与原站 k-grid-span-4 / 6 一致） */
-export function ProductRowGrid({ products, columns = 3 }: { products: ProductSummary[]; columns?: number }) {
+export function ProductRowGrid({ products, columns = 3, showPercent = false }: { products: ProductSummary[]; columns?: number; showPercent?: boolean }) {
   return (
     <div className={'prow-grid' + (columns === 2 ? ' prow-grid--2' : '')}>
-      {products.map(p => <ProductRowCard key={p.id} p={p} />)}
+      {products.map(p => <ProductRowCard key={p.id} p={p} showPercent={showPercent} />)}
     </div>
   );
 }

@@ -111,3 +111,6 @@
 /* ---------- 顶部通知条（原站 lettuce 底色） ---------- */
 .noticebar { background: var(--color-semantic-surface-brand-lettuce, #eef7d8); }
 .noticebar__inner { display: flex; align-items: center; justify-content: center; gap: 6px; padding: 8px 0; font-size: 14px; text-align: center; color: var(--color-semantic-text-default); }
+
+/* 折扣券专区的 -N% 角标：沿用原站角标样式，红底白字（sale 配色） */
+.prow__pill--pct { background: var(--color-semantic-surface-sale); color: #fff; }

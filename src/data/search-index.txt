@@ -1,6 +1,6 @@
 1	doftljus vanilla dream 1 st inicio	2795
 2	glasstarta choklad gb glace 650 ml viennetta	2645
-12	chorizo salami skivad 150 g gol	3213
+12	chorizo salami skivad 150 g gol	1928
 15	fiskfond 180 ml bong touch of taste	3550
 29	knackebrod havre brod 300 g wasa	2995
 38	hot pepper sauce 85 ml santa maria	1795
@@ -318,7 +318,7 @@
 2206	baristamjolk latte art 2,6% eko/krav 1 l arla®	2550
 2209	flytande tval refill lemon verbena 750 ml gunry	3395
 2211	speltbrod knacke 550 g pyramidbageriet	5631
-2212	bacon tarnat 140 g garant	1695
+2212	bacon tarnat 140 g garant	1017
 2220	kamben ca 500 g scan	5295
 2225	fruktdryck paron koncentrat 200 ml kiviks musteri	942
 2227	orkidenaring flytande 300 ml blomstra	5995
@@ -867,7 +867,7 @@
 3325	batteri horapparat 312 8 st varta	5950
 3329	matlagningsgradde 10% laktosfri 3 dl valio	2035
 3331	grekisk yoghurt 0% laktosfri 500 g salakis	2650
-3332	chorizo kotthalt 86% 5-p 600 g sorunda korvfabrik	5495
+3332	chorizo kotthalt 86% 5-p 600 g sorunda korvfabrik	3297
 3333	morotssoppa med apelsin, dragon & kokos fryst eko/krav 3,75 dl kalf & hansen	8195
 3335	standard mjolkdryck laktosfri 3% 1 l garant	1595
 3338	insektsspray 300 ml raid	8995
@@ -901,7 +901,7 @@
 3391	potatisgratang 2 kg peka	6195
 3394	parmigiano reggiano 22m 200 g zeta	8750
 3395	kycklingsteak ca 900 g kronfagel	10900
-3396	kvarg vanilj laktosfri 0,2% 150 g lindahls	1250
+3396	kvarg vanilj laktosfri 0,2% 150 g lindahls	750
 3397	tuc kex sourcream & onion 100 g tuc	1095
 3398	paranotter eko 200 g superfruit foods	10979
 3399	kvarg hallon 0,2% utan tillsatt socker 500 g lindahls	2695
@@ -4429,7 +4429,7 @@
 9255	marmelad plommontomat 140 g olof viktors	5201
 9258	chips medelhavssalt 150 g torres	5674
 9259	chips svart tryffel 125 g torres	5674
-9262	gyros kebab 275 g schysst kak	4750
+9262	gyros kebab 275 g schysst kak	2850
 9267	havregrot mild & naturell +6m 16 portioner, 480 g semper	4995
 9271	prast® mellanlagrad skivad 31% 300 g arla ko®	5595
 9274	next generation bryggkaffe morkrost eko 450 g lofbergs	7950
@@ -5929,7 +5929,7 @@
 12870	thai panaeng curry mild 400 ml mrs cheng´s	3795
 12886	brunkal 1 kg lecora	4750
 12893	c-vitamin abce 20 st friggs	3095
-12936	agg frigaende m/l 10 st kronagg	3970
+12936	agg frigaende m/l 10 st kronagg	2382
 12977	adventskalender choklad osorterade 50 g asba	1895
 13164	fullkornsvalling med havre, vete & rag +12m 4x5l 2900 g semper	18834
 13185	rektallosning natriumcitrat/natriumlauryl sulfoacetat 4x5ml microlax 4 st microlax®	6395
@@ -5988,7 +5988,7 @@
 16657	grillolja allround 270 ml santa maria	2551
 16668	a-fil jordgubb & vanilj 3% 1000 g skanemejerier	2595
 16688	pucko ljus chokladmjolk 1 l cocio	2795
-16822	farsk lattmjolk 0,5% 1 l skanemejerier	1450
+16822	farsk lattmjolk 0,5% 1 l skanemejerier	870
 16905	fruktgrot fullkorn mild 8m 480 g semper	5550
 16909	glutenfri vaffelmix 500 g mixwell	4254
 16943	anti-colic diflaska osorterade farger 1 st mam	6995
@@ -7082,7 +7082,7 @@
 63034	varmrokt lax hel ca 1200 g lillangshamnens	19900
 63043	pesto genovese 135 g costa ligure	6620
 63045	vitost tarnad orter & kryddor 265 g apetina®	3750
-63047	grekisk matyoghurt 10% 500 g arla®	2050
+63047	grekisk matyoghurt 10% 500 g arla®	1230
 63051	havssalt smor & raps 82% 350 g bregott®	3900
 63062	pave ljus vallmo 4-p 300 g garant	2050
 63064	kombucha hallon & citrontimjan eko 330 ml roots	3118
@@ -10477,7 +10477,7 @@
 68783	farfalle 500 g de cecco	2595
 68787	roslagsgradde 40% eko/krav 5 dl roslagsmjolk	3695
 68788	roslagsyoghurt mild naturell laktosfri 3% eko/krav 1000 g roslagsmjolk	2250
-68789	roslagsyoghurt vanilj 3% eko/krav 1000 g roslagsmjolk	2295
+68789	roslagsyoghurt vanilj 3% eko/krav 1000 g roslagsmjolk	1377
 68791	roslags crème fraiche 32% eko/krav 2 dl roslagsmjolk	1500
 68792	roslags graddfil 12% eko/krav 3 dl roslagsmjolk	1495
 68793	varrullar flask char siu chili fryst 250 g beijing8	4595
@@ -10742,7 +10742,7 @@
 69088	minutfile 600 g kronfagel	8650
 69089	minutbitar kycklingfile 550 g kronfagel	8495
 69090	minutstrimlor kycklingfile 550 g kronfagel	8495
-69091	krispy panerad kycklingschnitzel 450 g kronfagel	8495
+69091	krispy panerad kycklingschnitzel 450 g kronfagel	5097
 69092	kycklinglarfile 900 g kronfagel	13500
 69093	krispy panerad innerfile bbq style 450 g kronfagel	8495
 69094	kycklinglarfile 450 g kronfagel	8295
@@ -11288,7 +11288,7 @@
 69743	pecorino romano 150 g latteria sociale mantova	4395
 69744	mozzarella riven ost 500 g delivida	4795
 69745	tex mex riven ost 200 g delivida	2295
-69746	mjolkdryck choklad 1,6% 400 ml muller	1595
+69746	mjolkdryck choklad 1,6% 400 ml muller	957
 69747	mjolkdryck banan 1,4% 400 ml muller	1595
 69748	mjolkdryck jordgubb 1,4% 400 ml muller	1595
 69749	pepsi original taste 6x33cl 198 cl pepsi	4850

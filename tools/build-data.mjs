@@ -16,6 +16,15 @@ const OUT_PRODUCTS = path.join(OUT, 'products');
 
 const CHUNK_SIZE = 500;
 
+/* ----------------------------------------------------------------------------
+ * 运营指定的「6 折专区」商品（原价的 60% ⇒ 支付 6 折 = -40%）
+ * 这是**刻意的本地价格夹具**：上游抓取数据里这些商品本来没有原价/折扣，
+ * 这里把它们的当前普通价当原价，折后价取 60%，并让比较价同比例缩放，
+ * 目的就是按操作者要求做一个只含这 11 件商品的 40 % 折扣专区。
+ * 顺序即专区里的展示顺序。
+ * -------------------------------------------------------------------------- */
+const SIX_FOLD_IDS = new Set([12936, 69746, 16822, 63047, 68789, 3396, 12, 69091, 3332, 9262, 2212]);
+
 const readJson = (f, fb) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return fb; } };
 /* 抓来的文案里含原始 HTML（<br /> 之类）与实体 —— 统一清洗成纯文本；
    截断时按词边界收尾，避免出现 "...ingår i Mathems koncept - recept m" 这种半个词（用户实测过）。 */
@@ -296,16 +305,24 @@ for (const p of products) {
   const thumbRaw = imgRawOf(imgWrap, 'thumb');
   /* 折扣：原站 discount 对象里**没有**折后价字段 —— gross_price 就是现价，
      undiscounted_gross_price 才是原价。 */
-  const nowPrice = toOre(p.gross_price);
-  const isDisc = !!(p.discount && p.discount.is_discounted);
-  const wasPrice = isDisc ? toOre(p.discount.undiscounted_gross_price) : null;
+  const nowPrice0 = toOre(p.gross_price);
+
+  /* 运营指定的本地价格夹具：这 11 件改为「原价的 6 折」（=支付 60%，即 -40%）。
+     做法：把它们的当前普通价当作原价，折后价 = 原价 × 0.6，比较价（kr/kg 等）同比例缩放。
+     这是操作者要求的价格覆盖，与上游抓取数据无关（上游这些商品没有原价/折扣）。 */
+  const SIX_FOLD = SIX_FOLD_IDS.has(p.id) && nowPrice0 != null && nowPrice0 > 0;
+  const basePrice = SIX_FOLD ? Math.round(nowPrice0 * 0.6) : nowPrice0;
+
+  const isDisc = SIX_FOLD ? true : !!(p.discount && p.discount.is_discounted);
+  const wasPrice = SIX_FOLD ? nowPrice0 : (isDisc ? toOre(p.discount.undiscounted_gross_price) : null);
+  const nowPrice = basePrice;
   const disc = (isDisc && wasPrice != null && nowPrice != null && wasPrice > nowPrice) ? {
-    id: p.discount.discount_id ?? null,
-    type: p.discount.discount_type || null,
+    id: SIX_FOLD ? 'fixture-six-fold' : (p.discount.discount_id ?? null),
+    type: SIX_FOLD ? 'shared_discount' : (p.discount.discount_type || null),
     price: nowPrice,                 // 现价（= gross_price）
     was: wasPrice,                   // 原价（划线价）
     percent: Math.round(((wasPrice - nowPrice) / wasPrice) * 100),
-    text: p.discount.description_short || null,
+    text: SIX_FOLD ? '40 % rabatt' : (p.discount.description_short || null),
   } : null;
   /* 角标：原站结构是 {type:'badge', placement, item:{label, variant, size, accessibility_text}} */
   const pillList = [];
@@ -346,8 +363,8 @@ for (const p of products) {
     brand: p.brand || null,
     brandId: p.brand_id ?? null,
     brandSlug: p.brand_slug || null,
-    price: toOre(p.gross_price),
-    unitPrice: toOre(p.gross_unit_price),
+    price: basePrice,
+    unitPrice: SIX_FOLD && toOre(p.gross_unit_price) > 0 ? Math.round(toOre(p.gross_unit_price) * 0.6) : toOre(p.gross_unit_price),
     unitAbbr: p.unit_price_quantity_abbreviation || null,
     unitName: p.unit_price_quantity_name || null,
     disc,
@@ -650,7 +667,12 @@ const homeModules = {
 console.log(`homeModules: hero ${homeModules.hero ? homeModules.hero.images.length + ' 图' : '-'} · job ${homeModules.job ? homeModules.job.images.length + ' 图' : '-'} · allt ${homeModules.allt.cards.length} 卡 · redo ${homeModules.redo && homeModules.redo.image ? '有图' : '无图'} · fler ${homeModules.fler ? homeModules.fler.items.length : 0} 项`);
 
 // 首页专用：Extrapris 的商品行（原站首页第二块）
-const homeDeals = summaries.filter(p => p.disc && p.disc.was != null).sort((a, b) => (b.disc?.percent || 0) - (a.disc?.percent || 0)).slice(0, 36).map(lightRowOf);
+/* Extrapris 模块：真实站折扣商品（排除 6 折专区那 11 件，避免两个区块重复） */
+const homeDeals = summaries.filter(p => p.disc && p.disc.was != null && !SIX_FOLD_IDS.has(p.id))
+  .sort((a, b) => (b.disc?.percent || 0) - (a.disc?.percent || 0)).slice(0, 36).map(lightRowOf);
+
+/* 首页「40 % rabatt」专区（= 原价 6 折）：按 SIX_FOLD_IDS 的顺序输出这 11 件 */
+const homeSix = [...SIX_FOLD_IDS].map(id => summaries.find(p => p.id === id)).filter(Boolean).map(lightRowOf);
 
 // ---------------------------------------------------------------- 搜索索引（独立、可流式解析）
 // 行格式：id \t 归一化搜索串 \t 价格(öre)
@@ -677,6 +699,7 @@ const catalog = {
   homeProducts,
   homeModules,
   homeDeals,
+  homeSix,
   quickCats,
   legal: legalOut,
   recipeTags: [...recipeTags.entries()].sort((a, b) => b[1] - a[1]).slice(0, 60).map(([name, count]) => ({ name, count })),

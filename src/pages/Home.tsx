@@ -1,4 +1,4 @@
-﻿/**
+/**
  * 首页 —— 严格照原站真实模块顺序与结构（2026-12-05 实测，非臆造）：
  *   ① hero（12 栏 5/7 分栏：左 h1 + 正文 + 大按钮；右 4:3 图，不轮播、无箭头）
  *   ② Extrapris（h2 + "Utforska vårt sortiment"；横向商品行网格）
@@ -50,6 +50,8 @@ export function Home() {
   const cat = useMeta();
   const hm: Mods = (cat as any).homeModules || {};
   const deals: ProductSummary[] = unpackRows((cat as any).homeDeals || []);
+  // 首页「40 % rabatt」专区（= 原价 6 折）：运营指定的 11 件商品
+  const six: ProductSummary[] = unpackRows((cat as any).homeSix || []);
   const recipes: Recipe[] = ((cat as any).homeRecipes || []).map((r: any) => ({
     id: r.id, slug: r.slug, url: r.url, title: r.title, image: r.image,
     difficulty: r.difficulty, totalDuration: r.totalDuration, cookingDuration: r.cookingDuration,
@@ -82,6 +84,18 @@ export function Home() {
               <Link className="sec-link" to="/products/">Utforska vårt sortiment <IconChevronRight size={16} /></Link>
             </div>
             <ProductRowGrid products={deals.slice(0, 36)} columns={3} />
+          </section>
+        )}
+
+        {/* ②b 「40 % rabatt」专区（原价 6 折）：沿用原站同一套模块样式与配色（sec-head + 行卡网格） */}
+        {!!six.length && (
+          <section className="mod">
+            <div className="sec-head">
+              <Link to="/products/discounts/"><h2 className="sec-title">40 % rabatt</h2></Link>
+              <Link className="sec-link" to="/products/discounts/">Se alla fynd <IconChevronRight size={16} /></Link>
+            </div>
+            <p className="split__lead" style={{ margin: '0 0 12px' }}>Vi har sänkt priset till 60 % av ordinarie pris — du betalar alltså 6 av 10.</p>
+            <ProductRowGrid products={six} columns={3} showPercent />
           </section>
         )}
 

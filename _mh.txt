@@ -1,0 +1,32 @@
+﻿按用户指定：11 件商品改为原价 6 折（-40%）+ 首页新增「40 % rabatt」专区（含手机版验证）
+
+一、指定的 11 件商品（URL 里的 id）
+12936 Ägg Frigående M/L · 69746 Mjölkdryck Choklad 1,6% · 16822 Färsk Lättmjölk 0,5% ·
+63047 Grekisk Matyoghurt 10% · 68789 Roslagsyoghurt Vanilj 3% EKO/KRAV · 3396 Kvarg Vanilj Laktosfri 0,2% ·
+12 Chorizo Salami Skivad · 69091 Krispy Panerad Kycklingschnitzel · 3332 Chorizo Kötthalt 86% 5-p ·
+9262 Gyros Kebab · 2212 Bacon Tärnat
+
+这些商品在上游数据里**本来没有原价**（都是普通价），所以按操作者要求把「当前普通价」当作原价，
+折后价取 60%（即 -40%），比较价（kr/st、kr/l、kr/kg）同比例缩放。
+
+二、实现
+- tools/build-data.mjs：新增 SIX_FOLD_IDS 夹具表 + 价格覆盖逻辑
+  price = round(原价 × 0.6)、unitPrice 同比例、disc = { was: 原价, percent: 40, text: '40 % rabatt', id: 'fixture-six-fold' }
+  并输出 homeSix（这 11 件的行数据）；同时把它们从 homeDeals（Extrapris 模块）里排除，避免两个区块重复
+- 详情分块（/data/products/N.json）本就由 summaries 生成 ⇒ 覆盖自动传导，详情页价格与列表一致
+- src/pages/Home.tsx：Extrapris 之后新增专区，沿用原站同一套模块样式与配色
+  标题 "40 % rabatt" + 副标题（已按"去掉库存文案"的要求删掉 "Så länge lagret räcker"）
+  卡片用 ProductRowGrid（与原站 Extrapris 同一套行卡）+ 新增 showPercent 选项
+- src/components/ProductRow.tsx：新增 showPercent（行卡原本只显示原站那枚角标，不显示折扣百分比）
+- src/styles/home.css：新增 .prow__pill--pct（沿用原站角标样式 + sale 红底白字）
+
+三、验证（桌面 + 手机 + 平板）
+- 首页专区：11 张卡；桌面 3 列（卡宽 420）/ 手机 1 列（333）/ 平板 1 列（695）；三档均无横向溢出；11/11 图片加载
+- 角标集合 = ["-40%", "Extrapris"]；价格样例 Ägg 23,82 kr（原 39,70）、Mjölkdryck 9,57（原 15,95）、Lättmjölk 8,70（原 14,50）
+- 详情页 16822：显示 8,70 kr + 原价 14,50 划线 + -40% 角标 ✔
+- 搜索页 lättmjölk：8,70 kr + 原价 + -40% ✔
+- 数据层：11 件的索引行与原价/折扣一致；homeSix=11、homeDeals=36（已排除这 11 件）
+
+四、自检
+体检 50/50 · 引用审计 31/31 · 全站 49/49 · 手机 49/49 · 交互 13/13 · 几何 34/34（桌面+手机）·
+质量 18/18（桌面+手机）· 契约运行时 13/13 · 结账 14/14 · 冒烟 54/54 · head 顺序 true
