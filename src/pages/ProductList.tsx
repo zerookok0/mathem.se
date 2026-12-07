@@ -1,4 +1,4 @@
-﻿import React, { useMemo, useState } from 'react';
+import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ProductGrid, ProductTile } from '../components/ProductTile';
 import { ProductRowGrid } from '../components/ProductRow';
@@ -24,8 +24,10 @@ export function ProductListPage({ kind }: { kind?: 'discounts' | 'news' }) {
     const rows = rawProducts();
     if (kind === 'discounts') return rows.filter(p => p.discWas != null).map(toSummary);
     if (kind === 'news') {
-      // 原站「Nyheter」= 分类「Nytt hos oss」(940)；此前把整库倒序当新品，页面会写着 11739 varor
-      const news = rows.filter(r => String(r[11] || '').split('|').includes('940'));
+      // 原站「Nyheter」= 分类「Nytt hos oss」(940)。注意 rawProducts() 返回的是对象，
+      // 不是索引行数组 —— 之前写成 String(r[11]) 取不到值，导致条件恒为空、
+      // 回落到「最后 600 个商品」，页面因此显示 600 varor（真实应为 508）。
+      const news = rows.filter(r => r.cats.includes(940));
       const src = news.length ? news : rows.slice(-600);
       return src.slice().reverse().map(toSummary);
     }

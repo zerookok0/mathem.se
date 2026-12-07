@@ -81,7 +81,7 @@ export function Home() {
               <Link to="/products/discounts/"><h2 className="sec-title">Extrapris</h2></Link>
               <Link className="sec-link" to="/products/">Utforska vårt sortiment <IconChevronRight size={16} /></Link>
             </div>
-            <ProductRowGrid products={deals.slice(0, 12)} columns={3} />
+            <ProductRowGrid products={deals.slice(0, 36)} columns={3} />
           </section>
         )}
 

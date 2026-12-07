@@ -1,4 +1,4 @@
-// ============================================================================
+﻿// ============================================================================
 // 由抓取结果生成站点目录数据：src/data/**（构建时运行，npm run build 会先执行）
 // ============================================================================
 import fs from 'node:fs';
@@ -643,7 +643,7 @@ const homeModules = {
 console.log(`homeModules: hero ${homeModules.hero ? homeModules.hero.images.length + ' 图' : '-'} · job ${homeModules.job ? homeModules.job.images.length + ' 图' : '-'} · allt ${homeModules.allt.cards.length} 卡 · redo ${homeModules.redo && homeModules.redo.image ? '有图' : '无图'} · fler ${homeModules.fler ? homeModules.fler.items.length : 0} 项`);
 
 // 首页专用：Extrapris 的商品行（原站首页第二块）
-const homeDeals = summaries.filter(p => p.disc && p.disc.was != null).sort((a, b) => (b.disc?.percent || 0) - (a.disc?.percent || 0)).slice(0, 24).map(lightRowOf);
+const homeDeals = summaries.filter(p => p.disc && p.disc.was != null).sort((a, b) => (b.disc?.percent || 0) - (a.disc?.percent || 0)).slice(0, 36).map(lightRowOf);
 
 // ---------------------------------------------------------------- 搜索索引（独立、可流式解析）
 // 行格式：id \t 归一化搜索串 \t 价格(öre)
