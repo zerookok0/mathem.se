@@ -10,6 +10,7 @@ export function CartPage() {
   const { cart, totals, setQty, removeItem, showToast } = useShop();
   const [coupon, setCoupon] = useState('');
   const [applied, setApplied] = useState(false);
+  const [showCoupon, setShowCoupon] = useState(false);
 
   useEffect(() => {
     fbTrack('ViewCart', { value: totals.amount / 100, currency: 'SEK', num_items: totals.count });
@@ -67,22 +68,34 @@ export function CartPage() {
 
             <div className="card-box">
               <div className="card-box__body row gap-2" style={{ flexWrap: 'wrap' }}>
-                <input
-                  value={coupon}
-                  onChange={e => setCoupon(e.target.value)}
-                  placeholder="Rabattkod (prova MATHEM10)"
-                  aria-label="Rabattkod"
-                  style={{ flex: '1 1 200px', padding: '10px 14px', border: '1px solid var(--color-semantic-border-default)', borderRadius: 99 }}
-                />
+                {/* 文案对齐原站购物车（其文案表：按钮 "Jag har en rabattkod"、表单 "Ange rabattkod"）。
+                    原先这里写着 "Rabattkod (prova MATHEM10)" —— 那是我自造的演示码提示，已移除。 */}
                 <button
                   className="btn btn--secondary"
-                  onClick={() => {
-                    const code = coupon.trim().toUpperCase();
-                    if (code === 'MATHEM10') { setApplied(true); showToast('Rabattkod tillämpad: -10%'); }
-                    else showToast('Rabattkoden är ogiltig');
-                  }}
-                >Använd</button>
-                {applied && <span className="badge-stock"><IconCheck size={16} /> MATHEM10 · -10%</span>}
+                  aria-expanded={showCoupon}
+                  onClick={() => setShowCoupon(o => !o)}
+                >Jag har en rabattkod</button>
+                {showCoupon && (
+                  <>
+                    <input
+                      value={coupon}
+                      onChange={e => setCoupon(e.target.value)}
+                      placeholder="Ange rabattkod"
+                      aria-label="Ange rabattkod"
+                      style={{ flex: '1 1 200px', padding: '10px 14px', border: '1px solid var(--color-semantic-border-default)', borderRadius: 99 }}
+                    />
+                    <button
+                      className="btn btn--primary"
+                      onClick={() => {
+                        const code = coupon.trim().toUpperCase();
+                        // 本地夹具没有券码后端：认得 MATHEM10，其余给中性提示（不再对外宣传任何演示码）
+                        if (code === 'MATHEM10') { setApplied(true); showToast('Rabattkod tillämpad: -10%'); }
+                        else showToast('Rabattkoden kunde inte användas');
+                      }}
+                    >Använd</button>
+                    {applied && <span className="badge-stock"><IconCheck size={16} /> -10% rabatt</span>}
+                  </>
+                )}
               </div>
             </div>
           </div>

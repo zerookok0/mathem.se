@@ -1,0 +1,31 @@
+﻿全站文案排查（demo / test / 占位 / 中文残留）+ 修掉唯一一处自造演示码
+
+新增两个排查工具：
+- tools/copy-audit.mjs        源码 + 数据层扫描（商品名/分类/食谱/文章/内容页文案字段）
+- tools/copy-audit-pages.mjs  渲染页面扫描 42 条路由：真实可见文本里的 demo/test/mock/dummy/lorem/asdf/TODO，
+                              以及**中日文字符残留**，并汇总所有表单 placeholder
+
+一、结果
+- **数据层 0 命中**：11 739 商品 / 1 148 分类 / 1 373 品牌 / 5 885 食谱 / 329 文章，名称与文案里没有 demo/test 字样
+- **渲染页面 42/42 通过**：无 demo/test 关键词、**无中日文残留**（首轮 2 处 "test" 经查是原站真实瑞典语—— 
+  "…och testa du med"、"Hur vi testar vår webbplats…manuella tester"，已收窄规则避免误报）
+- 源码命中多为误报：`.test(` 正则方法、`till exempel`（瑞典语"例如"）、`bar`（瑞典语"莓"）、CSS 变量名等
+
+二、查出并修掉的一处（真问题）
+购物车优惠码区此前写着我自造的演示码提示：`placeholder="Rabattkod (prova MATHEM10)"`，
+应用后还显示 "MATHEM10 · -10%"。
+去原站购物车核对其文案表（cart.claim-coupon.*）后按其文案改写：
+  按钮 "Jag har en rabattkod"（原站原文）｜ 输入框 "Ange rabattkod"（原站原文）｜ 折扣标 "-10% rabatt"（不再显示码）
+实测：默认收起 → 点按钮展开 → 输入码后应用成功；页面上再无任何演示码字样（MATHEM10 仅作为本地夹具的可用码保留，不再对外宣传）
+
+三、仍在的示例值（都不是 demo/test 字样，说明来源）
+- 注册/结账表单占位符 Anna Andersson / anna@example.se / 070-123 45 67 / Storgatan 12 / 114 51 / Stockholm
+  → **原站注册页的原样占位符**（此前实测对比过），保留
+- 结账卡号占位符 1234 5678 9012 3456 / MM/ÅÅ / 123 → 我填的示例值；connector 本会填自己那套本地化占位符，
+  如需要可改为不写占位符、交给 connector 填
+- /bp/README.md 等面板包文档：/bp/ 必须逐字节保持原样（契约要求），其中 README 含 mock/test 命令说明，
+  线上可通过 /bp/README.md 访问。要不要在部署时排除它？请指示（排除会与"逐字节原样"冲突，故先问）
+
+四、自检
+全站 49/49 · 手机 49/49 · 交互 13/13 · 几何 34/34（桌面+手机）· 质量 18/18（桌面+手机）·
+契约运行时 13/13 · 结账 14/14 · 冒烟 54/54 · 审计 31/31 · 体检 50/50 · 文案 42/42
