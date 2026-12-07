@@ -177,6 +177,21 @@ const rows = [];
       if (c && c.big > 0) issues.push(`认证角标过大 ${c.big}/${c.icons} 个（>20px，会盖住商品图）`);
       if (c && c.broken > 0) issues.push(`认证角标破图 ${c.broken} 个`);
     }
+    // 项目要求：站内不再有任何库存属性/库存限制（文案与禁用状态都不允许出现）
+    if (route === '/' || route === '/products/discounts/' || route === '/categories/78-mejeri-ost-juice/' ||
+        route === '/products/16822-skanemejerier-farsk-lattmjolk-05/' || route === '/products/' || route === '/search/?q=ost') {
+      const stock = await send('Runtime.evaluate', {
+        expression: `(() => {
+          const txt = document.body.innerText.replace(/\\s+/g, ' ');
+          const hits = ['kvar i lager','Slut i lager','Tillfälligt slut','Slut hos leverantör','Lagerstatus','Slut'].filter(k => txt.includes(k));
+          const disabledAdds = [...document.querySelectorAll('.btn-add, .prow__add, #p-add-to-cart, .pdp__buy button')].filter(b => b.disabled).length;
+          return { hits, disabledAdds };
+        })()`, returnByValue: true,
+      }, sid);
+      const s = stock.result && stock.result.result ? stock.result.result.value : null;
+      if (s && s.hits.length) issues.push(`出现库存文案: ${s.hits.join(' / ')}`);
+      if (s && s.disabledAdds > 0) issues.push(`有 ${s.disabledAdds} 个加购按钮被禁用（不应再有库存限制）`);
+    }
     // 数据文件 404 视为硬失败；图片 404 单独提示
     const dataFails = netFails.filter(f => f.includes('/data/'));
     const otherFails = netFails.filter(f => !f.includes('/data/') && !f.includes('/img/'));

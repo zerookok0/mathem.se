@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { IconHeart, IconPlus, IconMinus, IconCheck } from './Icons';
-import { formatSek, productUrl, ProductSummary, ProductFull, stockInfo } from '../lib/catalog';
+import { formatSek, productUrl, ProductSummary, ProductFull } from '../lib/catalog';
 import { useShop } from '../lib/shop';
 
 /* 图片：数据里已经是 images.mathem.se 的**带签名永久 URL**（width 写死在签名里，
@@ -50,7 +50,8 @@ const PILL_CLASS: Record<string, string> = {
 export function Pills({ p, max = 3 }: { p: ProductSummary; max?: number }) {
   const pills: { text: string; cls: string }[] = [];
 
-  // ① 原站角标（保真：Prismatch / Extrapris / Noga utvald / Nyhet / 2 för 30 kr / Slut i lager …）
+  // ① 原站角标（保真：Prismatch / Extrapris / Noga utvald / Nyhet / 2 för 30 kr …）
+  //    库存类（Slut i lager / Tillfälligt slut）已按要求全部移除，不再显示任何库存状态
   for (const pl of (p.pillList || [])) {
     pills.push({ text: pl.label, cls: PILL_CLASS[pl.variant || ''] || 'pill--neutral' });
   }
@@ -58,7 +59,7 @@ export function Pills({ p, max = 3 }: { p: ProductSummary; max?: number }) {
   if (p.disc && p.disc.percent && !pills.some(x => /-?\d+%/.test(x.text))) {
     pills.push({ text: `-${p.disc.percent}%`, cls: 'pill--sale' });
   }
-  if (!p.avail && !pills.some(x => /slut/i.test(x.text))) pills.push({ text: 'Tillfälligt slut', cls: 'pill--soldout' });
+  // 库存状态已整体移除：不再补「Tillfälligt slut」角标
 
   const uniq = pills.filter((x, i) => pills.findIndex(y => y.text === x.text) === i);
   return <>{uniq.slice(0, max).map((x, i) => <span key={i} className={'pill ' + x.cls}>{x.text}</span>)}</>;
@@ -69,7 +70,6 @@ export function ProductTile({ p, source = '', compact = false }: { p: ProductSum
   const inCart = cart.items.find(i => i.id === p.id);
   const fav = favorites.includes(p.id);
   const sizes = 'tile__media';
-  const stock = stockInfo(p);
 
   const handleAdd = (e: React.MouseEvent) => {
     e.preventDefault();
@@ -109,11 +109,6 @@ export function ProductTile({ p, source = '', compact = false }: { p: ProductSum
         )}
         <Price p={p} size={compact ? 'sm' : 'md'} />
         {p.unitPrice != null && <span className="tile__unit">Jämförpris {formatSek(p.unitPrice)}{p.unitAbbr ? ' /' + p.unitAbbr : ''}</span>}
-        {!compact && (
-          <span className={'badge-stock' + (stock.state === 'low' ? ' badge-stock--low' : '')} style={{ marginTop: 4 }}>
-            <span className="dot" />{stock.label}
-          </span>
-        )}
         <div className="tile__cta">
           {inCart ? (
             <span className="stepper" style={{ width: '100%', justifyContent: 'space-between' }}>
@@ -122,8 +117,8 @@ export function ProductTile({ p, source = '', compact = false }: { p: ProductSum
               <button onClick={(e) => { e.preventDefault(); setQty(p.id, inCart.qty + 1); }} aria-label="Öka"><IconPlus size={16} /></button>
             </span>
           ) : (
-            <button className="btn-add" onClick={handleAdd} disabled={!p.avail}>
-              <IconPlus size={18} /> {p.avail ? 'Lägg till' : 'Slut'}
+            <button className="btn-add" onClick={handleAdd}>
+              <IconPlus size={18} /> Lägg till
             </button>
           )}
         </div>

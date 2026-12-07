@@ -1,4 +1,4 @@
-/* ==========================================================================
+﻿/* ==========================================================================
    目录数据层
    数据来源：/data/catalog.json（分类/品牌/首页元数据）
             /data/index-light.json（全量商品列表，压缩数组）
@@ -641,11 +641,8 @@ export function reviewsFor(productId: number, count = 6): { avg: number; total: 
 }
 
 /* ---------- 库存/活动进度（稳定伪随机，纯展示） ---------- */
-export function stockInfo(p: { id: number; avail: boolean }) {
-  const r = rng(p.id + 991);
-  if (!p.avail) return { state: 'out' as const, left: 0, label: 'Tillfälligt slut', percent: 0 };
-  const left = 3 + Math.floor(r() * 40);
-  const percent = Math.min(100, Math.round((left / 45) * 100));
-  if (left <= 8) return { state: 'low' as const, left, label: `Endast ${left} kvar i lager`, percent };
-  return { state: 'ok' as const, left, label: `I lager · ${left} st`, percent };
+/* 库存已按要求整体移除：不再生成任何库存数量 / 售罄文案（原站实测也没有 "kvar i lager"）。
+   保留函数签名，label 恒为空串，调用处会因此不渲染。 */
+export function stockInfo(_p: { id: number; avail: boolean }) {
+  return { state: 'ok' as const, left: 0, label: '', percent: 0 };
 }

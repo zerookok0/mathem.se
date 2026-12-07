@@ -1,0 +1,31 @@
+﻿按用户要求：去掉站内全部库存属性与库存限制（附原站事实核查）
+
+一、原站到底显不显示库存（实测，答复用户提问）
+- "kvar i lager"（剩余库存数量）→ **0 命中**（首页/特价/分类/品牌/两个商品详情页全测）
+- "Slut i lager" / "Tillfälligt slut" / "Slut hos leverantör" → **0 命中**
+- 商品详情页有结构化数据 schema.org/InStock（JSON-LD，给搜索引擎看，界面不显示）
+⇒ 结论：原站**不在界面上显示库存数量或售罄**；我此前的「Endast N kvar i lager」「I lager · N st」是**我自己造的**。
+
+二、按要求移除的内容
+1) 我自己造的库存生成器 stockInfo()：不再产出任何文案（label 恒为空），调用处随之不渲染
+2) 商品详情页 PDP：移除库存徽章 + 库存进度条 + "Lagerstatus uppdateras löpande" 文案
+3) 商品卡（磁贴/行卡）：移除库存徽章、"Tillfälligt slut" 角标、加购按钮的 disabled 与 "Slut" 文案
+4) 数据层（build-data）：avail 一律为 true（不再取上游 availability）；pills 里剔除库存类标签
+   （Slut i lager 80 条 / Slut hos leverantör 178 条已清掉；标签种类 75 → 73）
+5) 账户页「重新下单」不再按 avail 过滤
+
+三、核验
+- 数据层：11 739 行，avail=false **0 行**；库存类标签 **0 个**
+- 页面层：首页 / 特价 / 分类 / 商品详情 / 全部商品 / 搜索 —— 库存文案 **0 命中**、被禁用的加购按钮 **0 个**
+- 检测规则有效性也验证过：注入 "Endast 3 kvar i lager" → 被抓到；禁用一个加购按钮 → 被抓到
+- 新增常驻巡检规则（site-audit）：关键页面出现任何库存文案或禁用加购按钮即 FAIL
+
+四、保留的（非库存）
+- 促销类角标：Prismatch / Extrapris / Noga utvald / Nyhet / 2 för 30 kr / -N% / I säsong / Klipp / Dagens lucka
+- 配送可用性标签：Tillgänglig imorgon / Tillgänglig 6. dec …（这是"什么时候能送到"，不是库存）
+  —— 如果你连这些也要去掉，说一声我一起清掉
+- ageLimit / restricted（年龄与限购类，非库存）
+
+五、自检
+全站 49/49 · 手机 49/49 · 交互 13/13 · 几何 34/34（桌面+手机）· 质量 18/18（桌面+手机）·
+契约运行时 13/13 · 结账 14/14 · 冒烟 54/54 · 审计 31/31 · 体检 50/50

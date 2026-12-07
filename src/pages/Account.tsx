@@ -26,7 +26,7 @@ export function Account() {
     let added = 0;
     for (const it of o.items) {
       const p = productOf(Number(it.id));
-      if (p && p.avail) { addItem(p, it.qty || 1); added++; }
+      if (p) { addItem(p, it.qty || 1); added++; }
     }
     showToast(added ? `${added} varor tillagda – köp igen!` : 'Varorna är tyvärr slut just nu');
   };

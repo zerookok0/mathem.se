@@ -3,7 +3,7 @@ import { Link, useParams } from 'react-router-dom';
 import { imgUrl, ProductTile, Pills, Price } from '../components/ProductTile';
 import { IconPlus, IconMinus, IconHeart, IconStar, IconTruck, IconClock, IconShield, IconTag, IconInfo } from '../components/Icons';
 import {
-  loadProduct, ProductFull, byId, categoryById, categoryUrl, reviewsFor, stockInfo,
+  loadProduct, ProductFull, byId, categoryById, categoryUrl, reviewsFor,
   productsInCategory, formatSek, useCatalog, brandById,
 } from '../lib/catalog';
 import { useShop } from '../lib/shop';
@@ -37,7 +37,6 @@ export function ProductPage() {
   }, [p && p.id]);
 
   const rev = useMemo(() => (p ? reviewsFor(p.id, 6) : null), [p && p.id]);
-  const stock = useMemo(() => (p ? stockInfo(p) : null), [p && p.id]);
   const inCart = cart.items.find(i => i.id === (p && p.id));
 
   if (loading) {
@@ -142,17 +141,7 @@ export function ProductPage() {
           </div>
           {p.disc && p.disc.text && <p style={{ color: 'var(--color-semantic-text-sale)', fontWeight: 700, marginTop: 4 }}>{p.disc.text}</p>}
 
-          {stock && (
-            <div style={{ marginTop: 12 }}>
-              <span className={'badge-stock' + (stock.state === 'low' ? ' badge-stock--low' : '')}><span className="dot" /> {stock.label}</span>
-              {stock.state !== 'out' && (
-                <div style={{ marginTop: 6, maxWidth: 320 }}>
-                  <div className="progress"><div className="progress__bar" style={{ width: stock.percent + '%', background: stock.state === 'low' ? 'var(--color-semantic-surface-sale)' : undefined }} /></div>
-                  <div style={{ fontSize: 12, color: 'var(--color-semantic-text-subdued)', marginTop: 4 }}>Lagerstatus uppdateras löpande</div>
-                </div>
-              )}
-            </div>
-          )}
+          {/* 库存显示已按要求整体移除（库存数量 / 进度条 / Lagerstatus 文案都不再出现） */}
 
           <div className="pdp__buy">
             {inCart ? (
@@ -168,8 +157,8 @@ export function ProductPage() {
                   <span className="stepper__qty" style={{ minWidth: 40 }}>{qty}</span>
                   <button onClick={() => setQty(q => Math.min(99, q + 1))} aria-label="Öka"><IconPlus /></button>
                 </span>
-                <button className="btn btn--primary btn--lg grow" onClick={addToCart} disabled={!p.avail}>
-                  {p.avail ? 'Lägg till i varukorgen' : 'Tillfälligt slut'}
+                <button className="btn btn--primary btn--lg grow" onClick={addToCart}>
+                  Lägg till i varukorgen
                 </button>
               </>
             )}

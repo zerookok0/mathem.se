@@ -1,4 +1,4 @@
-﻿// ============================================================================
+// ============================================================================
 // 由抓取结果生成站点目录数据：src/data/**（构建时运行，npm run build 会先执行）
 // ============================================================================
 import fs from 'node:fs';
@@ -324,7 +324,13 @@ for (const p of products) {
   }
   const pills = [];
   const seenPill = new Set();
+  /* 库存属性已按要求全部去掉：
+     - 数据里不再保留「库存/可售性受限」类标签（Slut i lager / Slut hos leverantör 等）
+     - 用户可见文案里也不再出现任何库存数量或售罄提示
+     保留下来的都是非库存类（Prismatch / Extrapris / Noga utvald / Nyhet / 2 för 30 kr / -N% / I säsong …）。 */
+  const STOCK_PILL = /slut\s+(i|hos)|^slut$|i\s*lager|lager\s*saldo|utgått|utgången/i;
   for (const x of pillList) {
+    if (STOCK_PILL.test(x.label || '')) continue;
     const k = x.label.toLowerCase();
     if (seenPill.has(k)) continue;
     seenPill.add(k);
@@ -350,7 +356,8 @@ for (const p of products) {
     cats,
     img: bigRaw,
     thumb: thumbRaw,
-    avail: p.availability ? !!p.availability.is_available : true,
+    // 库存已整体移除：不再从上游的 availability 取值，所有商品一律可售、无库存限制
+    avail: true,
     restricted: !!p.is_restricted,
     // 商品卡左下角那排认证/产地图标（瑞典国旗、KRAV、MSC、保鲜期…）：轻索引行要用到
     classifiers: (p.client_classifiers || [])

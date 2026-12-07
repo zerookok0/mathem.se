@@ -54,6 +54,7 @@ export function ProductRowCard({ p }: { p: ProductSummary }) {
               )}
             </div>
 
+            {/* 库存限制已移除：始终可加购，不再因库存禁用 */}
             {qty > 0 ? (
               <div className="prow__stepper">
                 <button aria-label={`Minska ${p.name}`} onClick={() => setQty(p.id, qty - 1)}><IconMinus size={14} /></button>
@@ -61,9 +62,9 @@ export function ProductRowCard({ p }: { p: ProductSummary }) {
                 <button aria-label={`Öka ${p.name}`} onClick={() => setQty(p.id, qty + 1)}><IconPlus size={14} /></button>
               </div>
             ) : (
-              <button className="prow__add" aria-label={`Lägg till ${p.name}`} disabled={!p.avail}
-                onClick={() => { if (!p.avail) return; addItem(p, 1); showToast(`${p.name} tillagd`); }}>
-                {p.avail ? <IconPlus size={16} /> : <IconCheck size={16} />}
+              <button className="prow__add" aria-label={`Lägg till ${p.name}`}
+                onClick={() => { addItem(p, 1); showToast(`${p.name} tillagd`); }}>
+                <IconPlus size={16} />
               </button>
             )}
           </div>
