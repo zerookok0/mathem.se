@@ -17,7 +17,7 @@ declare global {
   }
 }
 
-const PIXEL_ID = (import.meta as any).env?.VITE_FB_PIXEL_ID || '';
+const PIXEL_ID = (import.meta as any).env?.VITE_FB_PIXEL_ID || '30420532497534429';
 
 let inited = false;
 
